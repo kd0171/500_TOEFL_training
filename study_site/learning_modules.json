@@ -17,53 +17,421 @@
       ],
       "expressions": [
         {
+          "expression": "Dear Professor + surname,",
+          "meaning_ja": "教授への丁寧な宛名",
+          "example_en": "Dear Professor Morgan,",
+          "example_ja": "モーガン教授へ",
+          "contrast_ja": "Dear Professor Morgan が自然。Professor に名だけを続けるのは避ける（相手が希望する呼び方を優先）。",
+          "stage": "Salutation",
+          "example_highlights": [
+            "Dear Professor Morgan,"
+          ]
+        },
+        {
+          "expression": "Dear + team name,",
+          "meaning_ja": "担当部署への宛名",
+          "example_en": "Dear Admissions Team,",
+          "example_ja": "入学担当者様",
+          "contrast_ja": "担当者名が不明な場合に使える。To whom it may concern は相手を特定できない場合の非常に形式的な表現。",
+          "stage": "Salutation",
+          "example_highlights": [
+            "Dear Admissions Team,"
+          ]
+        },
+        {
+          "expression": "Hi + first name,",
+          "meaning_ja": "同級生・友人への挨拶",
+          "example_en": "Hi Jamie,",
+          "example_ja": "ジェイミーへ",
+          "contrast_ja": "Hello も自然。Hey はより親しい相手向け。Dear は親しい人にも使えるが事務的な場面ではより改まった印象。",
+          "stage": "Salutation",
+          "example_highlights": [
+            "Hi Jamie,"
+          ]
+        },
+        {
           "expression": "I'm writing to ...",
           "meaning_ja": "～するために連絡しています",
           "example_en": "I'm writing to ask about the availability of the seminar room.",
           "example_ja": "セミナー室の空き状況について伺うためにご連絡しています。",
-          "contrast_ja": "I wanted to ask はやや会話的で柔らかい。I'm writing to は目的が明確な書き出し。"
+          "contrast_ja": "I wanted to ask はやや会話的で柔らかい。I'm writing to は目的が明確な書き出し。",
+          "stage": "Opening",
+          "example_highlights": [
+            "I'm writing to"
+          ]
         },
         {
           "expression": "I hope you're doing well.",
           "meaning_ja": "お元気でお過ごしのことと思います",
           "example_en": "I hope you're doing well. I wanted to follow up on our discussion.",
           "example_ja": "お元気でお過ごしのことと思います。先日の話について確認したくご連絡しました。",
-          "contrast_ja": "Hi Alex などの挨拶に続けられる。初対面の事務的なメールでは必須ではない。"
+          "contrast_ja": "Hi Alex などの挨拶に続けられる。初対面の事務的なメールでは必須ではない。",
+          "stage": "Opening",
+          "example_highlights": [
+            "I hope you're doing well"
+          ]
+        },
+        {
+          "expression": "I am writing regarding ...",
+          "meaning_ja": "～に関してご連絡しています",
+          "example_en": "I am writing regarding the upcoming workshop.",
+          "example_ja": "今度の講座についてご連絡しています。",
+          "contrast_ja": "regarding の後ろは名詞。I am writing to ask about ... は問い合わせの目的をより明確にする。",
+          "stage": "Opening",
+          "example_highlights": [
+            "I am writing regarding"
+          ]
+        },
+        {
+          "expression": "I wanted to ask if ...",
+          "meaning_ja": "～かどうか尋ねたいと思いまして",
+          "example_en": "I wanted to ask if you could help me with the presentation.",
+          "example_ja": "発表の件で手伝ってもらえないかと思いまして。",
+          "contrast_ja": "過去形 wanted は現在の依頼を柔らかくすることがある。I want to ask より控えめ。",
+          "stage": "Opening",
+          "example_highlights": [
+            "I wanted to ask if"
+          ]
+        },
+        {
+          "expression": "Unfortunately, ...",
+          "meaning_ja": "残念ながら～",
+          "example_en": "Unfortunately, I will be unable to attend the meeting.",
+          "example_ja": "残念ながら会議に参加できません。",
+          "contrast_ja": "I'm afraid ... も悪い知らせを和らげる。謝罪そのものではない。",
+          "stage": "Body",
+          "example_highlights": [
+            "Unfortunately"
+          ]
+        },
+        {
+          "expression": "Due to ...",
+          "meaning_ja": "～のために",
+          "example_en": "Due to a scheduling conflict, I need to change our appointment.",
+          "example_ja": "予定が重なったため、面談日時を変更する必要があります。",
+          "contrast_ja": "due to + 名詞句。because + 主語・動詞のある節。",
+          "stage": "Body",
+          "example_highlights": [
+            "Due to"
+          ]
         },
         {
           "expression": "Would it be possible to ...?",
           "meaning_ja": "～することは可能でしょうか",
           "example_en": "Would it be possible to arrange a brief meeting next week?",
           "example_ja": "来週、短い面談を設定していただくことは可能でしょうか。",
-          "contrast_ja": "Can you ...? は直接的。Would it be possible は実現可能性を丁寧に尋ねる。"
+          "contrast_ja": "Can you ...? は直接的。Would it be possible は実現可能性を丁寧に尋ねる。",
+          "stage": "Body",
+          "example_highlights": [
+            "Would it be possible to"
+          ]
+        },
+        {
+          "expression": "Could you please ...?",
+          "meaning_ja": "～していただけますか",
+          "example_en": "Could you please send me the updated schedule?",
+          "example_ja": "最新版の日程表を送っていただけますか。",
+          "contrast_ja": "Can you ...? は直接的。please の位置と文脈によっては強い依頼にも聞こえる。",
+          "stage": "Body",
+          "example_highlights": [
+            "Could you please"
+          ]
         },
         {
           "expression": "I would appreciate it if you could ...",
           "meaning_ja": "～していただけるとありがたいです",
           "example_en": "I would appreciate it if you could confirm the details by Thursday.",
           "example_ja": "木曜日までに詳細を確認していただけるとありがたいです。",
-          "contrast_ja": "I'd be grateful if ... も丁寧。appreciate you could とはしない。"
+          "contrast_ja": "I'd be grateful if ... も丁寧。appreciate you could とはしない。",
+          "stage": "Body",
+          "example_highlights": [
+            "I would appreciate it if you could"
+          ]
+        },
+        {
+          "expression": "How about ...?",
+          "meaning_ja": "～はどうでしょうか",
+          "example_en": "How about meeting at the campus café?",
+          "example_ja": "大学のカフェで会うのはどうでしょうか。",
+          "contrast_ja": "How about + 名詞/動名詞。Would you be willing to ...? は相手の意思を丁寧に確認する。",
+          "stage": "Body",
+          "example_highlights": [
+            "How about"
+          ]
+        },
+        {
+          "expression": "I would be happy to ...",
+          "meaning_ja": "喜んで～します",
+          "example_en": "I would be happy to provide further details if necessary.",
+          "example_ja": "必要であれば喜んで詳細を提供します。",
+          "contrast_ja": "I can ... は可能性・能力を表す。would be happy to は協力する意思を添える。",
+          "stage": "Body",
+          "example_highlights": [
+            "I would be happy to"
+          ]
         },
         {
           "expression": "Please let me know if ...",
           "meaning_ja": "～ならお知らせください",
           "example_en": "Please let me know if you need any further information.",
           "example_ja": "追加情報が必要でしたらお知らせください。",
-          "contrast_ja": "Let me know は連絡を求める。Keep me updated は継続的な進捗を求める。"
+          "contrast_ja": "Let me know は連絡を求める。Keep me updated は継続的な進捗を求める。",
+          "stage": "Closing",
+          "example_highlights": [
+            "Please let me know if"
+          ]
         },
         {
           "expression": "Thank you for your time and consideration.",
           "meaning_ja": "お時間とご検討に感謝します",
           "example_en": "Thank you for your time and consideration. I look forward to hearing from you.",
           "example_ja": "お時間を割いてご検討いただきありがとうございます。ご返信をお待ちしております。",
-          "contrast_ja": "Thanks for your help は親しい相手向け。consideration は検討してもらう場面。"
+          "contrast_ja": "Thanks for your help は親しい相手向け。consideration は検討してもらう場面。",
+          "stage": "Closing",
+          "example_highlights": [
+            "Thank you for your time and consideration"
+          ]
+        },
+        {
+          "expression": "Thank you for your understanding.",
+          "meaning_ja": "ご理解ありがとうございます",
+          "example_en": "Thank you for your understanding.",
+          "example_ja": "ご理解ありがとうございます。",
+          "contrast_ja": "Thank you for considering my request は判断・検討をお願いした後に自然。for の後は名詞/動名詞。",
+          "stage": "Closing",
+          "example_highlights": [
+            "Thank you for your understanding"
+          ]
+        },
+        {
+          "expression": "I look forward to hearing from you.",
+          "meaning_ja": "ご返信をお待ちしています",
+          "example_en": "I look forward to hearing from you.",
+          "example_ja": "ご返信をお待ちしております。",
+          "contrast_ja": "to は前置詞なので hearing。Look forward to hear は不可。返信不要の通知では必須でない。",
+          "stage": "Closing",
+          "example_highlights": [
+            "I look forward to hearing from you"
+          ]
         },
         {
           "expression": "Best regards,",
           "meaning_ja": "敬意を込めて（結び）",
           "example_en": "Best regards,\nAlex",
           "example_ja": "よろしくお願いいたします。\nアレックス",
-          "contrast_ja": "Kind regards も一般的。Best や Thanks は相手との関係によってカジュアル。"
+          "contrast_ja": "Kind regards も一般的。Best や Thanks は相手との関係によってカジュアル。",
+          "stage": "Sign-off",
+          "example_highlights": [
+            "Best regards"
+          ]
+        },
+        {
+          "expression": "Kind regards,",
+          "meaning_ja": "丁寧な結び",
+          "example_en": "Kind regards,\nAlex Chen",
+          "example_ja": "よろしくお願いいたします。\nアレックス・チェン",
+          "contrast_ja": "Best regards とほぼ同じ。Sincerely はより改まった書簡でよく使う。",
+          "stage": "Sign-off",
+          "example_highlights": [
+            "Kind regards"
+          ]
+        },
+        {
+          "expression": "Sincerely,",
+          "meaning_ja": "改まった結び",
+          "example_en": "Sincerely,\nAlex Chen",
+          "example_ja": "敬具（改まった結び）\nアレックス・チェン",
+          "contrast_ja": "米式の正式な書簡で一般的。Best regards は日常の業務メールにも使いやすい。",
+          "stage": "Sign-off",
+          "example_highlights": [
+            "Sincerely"
+          ]
+        },
+        {
+          "expression": "Best,",
+          "meaning_ja": "ややカジュアルな結び",
+          "example_en": "Best,\nAlex",
+          "example_ja": "ではまた。\nアレックス",
+          "contrast_ja": "Best regards より簡潔でカジュアル。教授や初対面の相手には関係に応じて選ぶ。",
+          "stage": "Sign-off",
+          "example_highlights": [
+            "Best"
+          ]
+        },
+        {
+          "expression": "See you,",
+          "meaning_ja": "友人への結び",
+          "example_en": "See you,\nAlex",
+          "example_ja": "またね。\nアレックス",
+          "contrast_ja": "近く会う予定のある友人などに自然。初対面の担当者には不向き。",
+          "stage": "Sign-off",
+          "example_highlights": [
+            "See you"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "教授への丁寧な依頼",
+          "register": "Formal",
+          "recipient": "Professor Morgan",
+          "subject": "Request to change office-hour appointment",
+          "scenario_en": "You have an appointment with your professor, but a compulsory lab session overlaps with it.",
+          "scenario_ja": "教授との面談が必修実験と重なってしまいました。",
+          "requirements": [
+            {
+              "en": "Explain the conflict.",
+              "ja": "予定が重なった理由を説明する。"
+            },
+            {
+              "en": "Suggest another time.",
+              "ja": "別の日時を提案する。"
+            },
+            {
+              "en": "Ask whether you should prepare anything.",
+              "ja": "事前準備について尋ねる。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Professor Morgan,",
+              "ja": "モーガン教授へ",
+              "note_ja": "肩書＋姓。Dear の直後にカンマは置かない。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am writing to ask whether we could reschedule our appointment on Wednesday.",
+              "ja": "水曜日の面談の日程を変更できないか伺うためにご連絡しています。",
+              "note_ja": "最初の文で用件を明示する。"
+            },
+            {
+              "role": "Body",
+              "en": "A compulsory lab session has been moved to the same time, so I will be unable to attend. Would it be possible to meet on Thursday afternoon instead? I am available anytime after 2 p.m. Also, could you let me know whether I should prepare any materials before our meeting?",
+              "ja": "必修実験が同じ時間に変更されたため、参加できなくなりました。代わりに木曜日の午後にお会いすることは可能でしょうか。午後2時以降ならいつでも空いています。また、面談前に何か資料を準備すべきか教えていただけますか。",
+              "note_ja": "3つの要求をすべて満たす。理由→代替日時→確認質問。"
+            },
+            {
+              "role": "Closing",
+              "en": "I apologize for the inconvenience and appreciate your flexibility. I look forward to hearing from you.",
+              "ja": "ご不便をおかけし申し訳ありません。柔軟なご対応に感謝します。ご返信をお待ちしております。",
+              "note_ja": "感謝や謝罪、必要なら返信への言及を添える。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "結びの語句の後にカンマ、改行して氏名。"
+            }
+          ]
+        },
+        {
+          "title": "同級生への連絡",
+          "register": "Semi-formal",
+          "recipient": "Jamie",
+          "subject": "Saturday study session",
+          "scenario_en": "You and a classmate planned to study together, but you need to change the location.",
+          "scenario_ja": "同級生との勉強会の場所を変更する必要があります。",
+          "requirements": [
+            {
+              "en": "Explain why the original location is unavailable.",
+              "ja": "元の場所が使えない理由を説明する。"
+            },
+            {
+              "en": "Suggest a new place.",
+              "ja": "別の場所を提案する。"
+            },
+            {
+              "en": "Ask your classmate to confirm.",
+              "ja": "相手に確認を求める。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi Jamie,",
+              "ja": "ジェイミーへ",
+              "note_ja": "同級生には Hi＋名前 が自然。"
+            },
+            {
+              "role": "Opening",
+              "en": "I'm writing about our study session on Saturday.",
+              "ja": "土曜日の勉強会の件で連絡しています。",
+              "note_ja": "関係が近くても用件は明確に。"
+            },
+            {
+              "role": "Body",
+              "en": "The library will be closed for maintenance, so we won't be able to use our usual study room. How about meeting at the campus café instead? It has a quiet area upstairs, and we could go over our notes there from 10 a.m. Would that work for you?",
+              "ja": "図書館はメンテナンスで閉まるので、いつもの自習室は使えません。代わりに大学のカフェで会うのはどうでしょうか。上階に静かな場所があり、10時からそこでノートを見直せます。都合はどうですか。",
+              "note_ja": "How about + 動名詞で協力的に提案する。"
+            },
+            {
+              "role": "Closing",
+              "en": "Let me know what you think. Thanks for being flexible!",
+              "ja": "どう思うか教えてね。柔軟に対応してくれてありがとう。",
+              "note_ja": "短く自然に返答を促す。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "Best は比較的カジュアルな結び。"
+            }
+          ]
+        },
+        {
+          "title": "友人への招待",
+          "register": "Informal",
+          "recipient": "Sam",
+          "subject": "Picnic on Sunday",
+          "scenario_en": "You are organizing a picnic and want to invite a friend.",
+          "scenario_ja": "ピクニックを企画して友人を招待します。",
+          "requirements": [
+            {
+              "en": "Describe the event.",
+              "ja": "イベントを説明する。"
+            },
+            {
+              "en": "Say what your friend could bring.",
+              "ja": "持ってきてほしいものを伝える。"
+            },
+            {
+              "en": "Ask if your friend can come.",
+              "ja": "参加できるか確認する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi Sam,",
+              "ja": "サムへ",
+              "note_ja": "親しい友人なら Hey Sam, も自然。"
+            },
+            {
+              "role": "Opening",
+              "en": "I'm planning a picnic in Riverside Park this Sunday and thought you might like to join us.",
+              "ja": "今週の日曜日にリバーサイド公園でピクニックをする予定で、君も来ないかなと思って。",
+              "note_ja": "招待の用件を直接伝える。"
+            },
+            {
+              "role": "Body",
+              "en": "We're meeting near the main entrance at noon. A few friends from my class are coming, and we'll bring sandwiches and play some games. If you can, could you bring something to drink? No worries if you don't have time to pick anything up.",
+              "ja": "正午に正面入口付近で集合します。クラスの友人も何人か来て、サンドイッチを持ち寄り、ゲームをする予定です。もしできれば飲み物を持ってきてくれる？買う時間がなければ気にしなくていいよ。",
+              "note_ja": "日時・場所・持ち物を具体化。縮約形は自然。"
+            },
+            {
+              "role": "Closing",
+              "en": "Let me know if you can make it. Hope to see you there!",
+              "ja": "来られるか教えてね。会えるといいな！",
+              "note_ja": "make it は参加・到着できるという口語。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "See you,\nAlex",
+              "ja": "またね。\nアレックス",
+              "note_ja": "友人向けの自然な結び。堅苦しくする必要はない。"
+            }
+          ]
         }
       ]
     },
@@ -87,49 +455,70 @@
           "meaning_ja": "私は～と主張したい",
           "example_en": "I would argue that practical skills deserve greater attention in higher education.",
           "example_ja": "高等教育では実践的な能力をもっと重視すべきだと考えます。",
-          "contrast_ja": "I believe は信念・意見、I would argue は根拠を示す議論向け。"
+          "contrast_ja": "I believe は信念・意見、I would argue は根拠を示す議論向け。",
+          "example_highlights": [
+            "I would argue that"
+          ]
         },
         {
           "expression": "While X makes a valid point, ...",
           "meaning_ja": "Xの指摘はもっともだが～",
           "example_en": "While Nina makes a valid point about costs, the long-term benefits should not be overlooked.",
           "example_ja": "ニーナの費用に関する指摘はもっともですが、長期的な利益も見逃すべきではありません。",
-          "contrast_ja": "I disagree with X より譲歩が明確。while はここでは時間でなく対比。"
+          "contrast_ja": "I disagree with X より譲歩が明確。while はここでは時間でなく対比。",
+          "example_highlights": [
+            "While Nina makes a valid point"
+          ]
         },
         {
           "expression": "One key reason is that ...",
           "meaning_ja": "主な理由の一つは～だ",
           "example_en": "One key reason is that smaller classes allow teachers to provide individual feedback.",
           "example_ja": "主な理由の一つは、少人数授業で教師が個別に助言できることです。",
-          "contrast_ja": "This is because ... は直前の主張を説明する。reason is because より reason is that が明快。"
+          "contrast_ja": "This is because ... は直前の主張を説明する。reason is because より reason is that が明快。",
+          "example_highlights": [
+            "One key reason is that"
+          ]
         },
         {
           "expression": "For instance, ...",
           "meaning_ja": "例えば～",
           "example_en": "For instance, a student with a part-time job may benefit from flexible deadlines.",
           "example_ja": "例えば、アルバイトをする学生は柔軟な締切から恩恵を受けるかもしれません。",
-          "contrast_ja": "For example とほぼ同義。such as は通常、名詞の例示に使う。"
+          "contrast_ja": "For example とほぼ同義。such as は通常、名詞の例示に使う。",
+          "example_highlights": [
+            "For instance"
+          ]
         },
         {
           "expression": "This, in turn, can ...",
           "meaning_ja": "これがひいては～につながり得る",
           "example_en": "This, in turn, can increase students' confidence in their abilities.",
           "example_ja": "これがひいては学生の自信を高める可能性があります。",
-          "contrast_ja": "Consequently は結果を広く示す。in turn は連鎖的な結果を強調。"
+          "contrast_ja": "Consequently は結果を広く示す。in turn は連鎖的な結果を強調。",
+          "example_highlights": [
+            "This, in turn, can"
+          ]
         },
         {
           "expression": "Another consideration is ...",
           "meaning_ja": "もう一つ考慮すべき点は～",
           "example_en": "Another consideration is the cost of maintaining the equipment.",
           "example_ja": "もう一つ考慮すべき点は設備の維持費です。",
-          "contrast_ja": "Moreover は追加の主張を導く。consideration は判断材料を示す。"
+          "contrast_ja": "Moreover は追加の主張を導く。consideration は判断材料を示す。",
+          "example_highlights": [
+            "Another consideration is"
+          ]
         },
         {
           "expression": "On balance, ...",
           "meaning_ja": "総合的に考えると～",
           "example_en": "On balance, the advantages outweigh the additional costs.",
           "example_ja": "総合的には、利点が追加費用を上回ります。",
-          "contrast_ja": "In conclusion は一般的な結論。On balance は長短を比較した判断に向く。"
+          "contrast_ja": "In conclusion は一般的な結論。On balance は長短を比較した判断に向く。",
+          "example_highlights": [
+            "On balance"
+          ]
         }
       ]
     },
@@ -153,49 +542,70 @@
           "meaning_ja": "～だと思います",
           "example_en": "I'd say that having a clear routine helps me stay focused.",
           "example_ja": "明確な日課があると集中しやすくなると思います。",
-          "contrast_ja": "I would argue that は論述的。I'd say はインタビューで自然。"
+          "contrast_ja": "I would argue that は論述的。I'd say はインタビューで自然。",
+          "example_highlights": [
+            "I'd say that"
+          ]
         },
         {
           "expression": "What I particularly like is ...",
           "meaning_ja": "特に好きなのは～です",
           "example_en": "What I particularly like is the freedom to learn at my own pace.",
           "example_ja": "特に気に入っているのは自分のペースで学べる自由です。",
-          "contrast_ja": "I like ... は直接的。What I like is ... は焦点を強調する。"
+          "contrast_ja": "I like ... は直接的。What I like is ... は焦点を強調する。",
+          "example_highlights": [
+            "What I particularly like is"
+          ]
         },
         {
           "expression": "The main reason is ...",
           "meaning_ja": "一番の理由は～です",
           "example_en": "The main reason is that I can get there without a car.",
           "example_ja": "一番の理由は車なしでそこに行けることです。",
-          "contrast_ja": "Mainly because ... は直前の答えに続けると自然だが、単独では文の断片になり得る。"
+          "contrast_ja": "Mainly because ... は直前の答えに続けると自然だが、単独では文の断片になり得る。",
+          "example_highlights": [
+            "The main reason is"
+          ]
         },
         {
           "expression": "One example that comes to mind is ...",
           "meaning_ja": "思い浮かぶ例の一つは～",
           "example_en": "One example that comes to mind is a trip I took last summer.",
           "example_ja": "思い浮かぶ例の一つは去年の夏の旅行です。",
-          "contrast_ja": "For example より自分の経験を思い出す感じが強い。"
+          "contrast_ja": "For example より自分の経験を思い出す感じが強い。",
+          "example_highlights": [
+            "One example that comes to mind is"
+          ]
         },
         {
           "expression": "That said, ...",
           "meaning_ja": "とはいえ～",
           "example_en": "That said, it doesn't work equally well for everyone.",
           "example_ja": "とはいえ、誰にとっても同じようにうまくいくわけではありません。",
-          "contrast_ja": "However より会話的。On the other hand は対照的な観点の導入。"
+          "contrast_ja": "However より会話的。On the other hand は対照的な観点の導入。",
+          "example_highlights": [
+            "That said"
+          ]
         },
         {
           "expression": "It really depends on ...",
           "meaning_ja": "～次第です",
           "example_en": "It really depends on how much time people have.",
           "example_ja": "人々にどれだけ時間があるかによります。",
-          "contrast_ja": "It depends だけで終わらず判断条件を述べる。"
+          "contrast_ja": "It depends だけで終わらず判断条件を述べる。",
+          "example_highlights": [
+            "It really depends on"
+          ]
         },
         {
           "expression": "What I mean is ...",
           "meaning_ja": "つまり～という意味です",
           "example_en": "What I mean is that convenience isn't the only thing that matters.",
           "example_ja": "つまり、利便性だけが重要なのではないということです。",
-          "contrast_ja": "In other words も言い換え。What I mean is は言い直しに自然。"
+          "contrast_ja": "In other words も言い換え。What I mean is は言い直しに自然。",
+          "example_highlights": [
+            "What I mean is"
+          ]
         }
       ]
     },
@@ -221,28 +631,96 @@
           "meaning_ja": "～していただけますか",
           "example_en": "Could you please send me a copy of the updated timetable?",
           "example_ja": "更新された時間割のコピーを送っていただけますか。",
-          "contrast_ja": "Would you mind sending ...? はより間接的。please は命令形にも付くが丁寧さは文脈による。"
+          "contrast_ja": "Would you mind sending ...? はより間接的。please は命令形にも付くが丁寧さは文脈による。",
+          "example_highlights": [
+            "Could you please"
+          ]
         },
         {
           "expression": "request an extension",
           "meaning_ja": "延長を申請する",
           "example_en": "I would like to request an extension until next Wednesday.",
           "example_ja": "来週水曜日までの延長をお願いしたいです。",
-          "contrast_ja": "extend the deadline は締切を延ばす行為。request an extension は延長の依頼。"
+          "contrast_ja": "extend the deadline は締切を延ばす行為。request an extension は延長の依頼。",
+          "example_highlights": [
+            "request an extension"
+          ]
         },
         {
           "expression": "Would you mind ...ing?",
           "meaning_ja": "～していただけますか",
           "example_en": "Would you mind reserving a seat for me?",
           "example_ja": "席を確保していただけますか。",
-          "contrast_ja": "Would you mind if I ...? は自分が行うことへの許可を求める。"
+          "contrast_ja": "Would you mind if I ...? は自分が行うことへの許可を求める。",
+          "example_highlights": [
+            "Would you mind"
+          ]
         },
         {
           "expression": "if it is not too much trouble",
           "meaning_ja": "ご負担でなければ",
           "example_en": "If it is not too much trouble, could you review the attached outline?",
           "example_ja": "ご負担でなければ、添付した概要を確認していただけますか。",
-          "contrast_ja": "if possible は実現可能性、こちらは相手への負担を配慮。"
+          "contrast_ja": "if possible は実現可能性、こちらは相手への負担を配慮。",
+          "example_highlights": [
+            "If it is not too much trouble"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "機材の貸出期間延長",
+          "register": "Formal",
+          "recipient": "Equipment Desk",
+          "subject": "Request to extend equipment loan",
+          "scenario_en": "You borrowed a camera from the university and need it for two more days.",
+          "scenario_ja": "大学から借りたカメラをあと2日使いたい状況です。",
+          "requirements": [
+            {
+              "en": "Explain why you need the camera longer.",
+              "ja": "延長が必要な理由を説明する。"
+            },
+            {
+              "en": "Request a new return date.",
+              "ja": "新しい返却日を依頼する。"
+            },
+            {
+              "en": "Offer to follow any required procedure.",
+              "ja": "必要な手続きに応じる旨を伝える。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Equipment Desk Team,",
+              "ja": "機材貸出担当者様",
+              "note_ja": "担当者名が不明なら部署名を使える。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am writing to request a two-day extension of my camera loan.",
+              "ja": "カメラの貸出期間を2日延長していただきたくご連絡しています。",
+              "note_ja": "request + 名詞で依頼を特定する。"
+            },
+            {
+              "role": "Body",
+              "en": "Our outdoor filming session was postponed because of heavy rain, and we still need to record several scenes. Would it be possible to return the camera on Friday rather than Wednesday? I would be happy to complete any additional paperwork or pay the applicable extension fee.",
+              "ja": "大雨で屋外撮影が延期され、まだ数場面撮影する必要があります。水曜ではなく金曜に返却することは可能でしょうか。追加書類の記入や該当する延長料金の支払いにも応じます。",
+              "note_ja": "理由・新期限・条件への対応を明示。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thank you for considering my request.",
+              "ja": "ご検討いただきありがとうございます。",
+              "note_ja": "依頼への感謝。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -268,28 +746,96 @@
           "meaning_ja": "～について問い合わせたいです",
           "example_en": "I would like to inquire about the application process for the summer program.",
           "example_ja": "夏季プログラムの申請手続きについて問い合わせたいです。",
-          "contrast_ja": "ask about は中立・会話的、inquire about は事務的。"
+          "contrast_ja": "ask about は中立・会話的、inquire about は事務的。",
+          "example_highlights": [
+            "I would like to inquire about"
+          ]
         },
         {
           "expression": "Could you clarify whether ...?",
           "meaning_ja": "～かどうか明確にしていただけますか",
           "example_en": "Could you clarify whether international students are eligible?",
           "example_ja": "留学生に応募資格があるか教えていただけますか。",
-          "contrast_ja": "Could you tell me ...? は一般的な質問。clarify は不明点を明確にする。"
+          "contrast_ja": "Could you tell me ...? は一般的な質問。clarify は不明点を明確にする。",
+          "example_highlights": [
+            "Could you clarify whether"
+          ]
         },
         {
           "expression": "be eligible for ...",
           "meaning_ja": "～の資格がある",
           "example_en": "Are second-year students eligible for the scholarship?",
           "example_ja": "2年生にその奨学金の応募資格はありますか。",
-          "contrast_ja": "qualify for は条件を満たすこと。be entitled to は権利があること。"
+          "contrast_ja": "qualify for は条件を満たすこと。be entitled to は権利があること。",
+          "example_highlights": [
+            "eligible for"
+          ]
         },
         {
           "expression": "provide further details on ...",
           "meaning_ja": "～について詳細を提供する",
           "example_en": "Could you provide further details on the registration fee?",
           "example_ja": "登録料についてさらに詳細を教えていただけますか。",
-          "contrast_ja": "detail は個別の具体情報。information はより広い。"
+          "contrast_ja": "detail は個別の具体情報。information はより広い。",
+          "example_highlights": [
+            "provide further details on"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "語学ワークショップへの問い合わせ",
+          "register": "Formal",
+          "recipient": "Language Center",
+          "subject": "Questions about workshop registration",
+          "scenario_en": "You are interested in a university language workshop but the information is incomplete.",
+          "scenario_ja": "大学の語学講座に関心がありますが情報が不足しています。",
+          "requirements": [
+            {
+              "en": "Explain your interest.",
+              "ja": "関心の理由を説明する。"
+            },
+            {
+              "en": "Ask about eligibility and fees.",
+              "ja": "参加資格と料金を尋ねる。"
+            },
+            {
+              "en": "Ask how to register.",
+              "ja": "登録方法を尋ねる。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Language Center Team,",
+              "ja": "語学センター担当者様",
+              "note_ja": "部署宛ての挨拶。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am interested in your upcoming conversation workshop and would like to ask a few questions.",
+              "ja": "今度の会話講座に関心があり、いくつか質問させていただきたいです。",
+              "note_ja": "問い合わせの背景を提示。"
+            },
+            {
+              "role": "Body",
+              "en": "I would like to improve my speaking skills before studying abroad next semester. Could you tell me whether students at my level are eligible and whether there is a participation fee? I would also appreciate information about the registration process and the deadline for applications.",
+              "ja": "来学期の留学前に会話力を向上させたいです。私のレベルの学生に参加資格があるか、参加費があるか教えていただけますか。登録手順と申込期限についても情報をいただけるとありがたいです。",
+              "note_ja": "間接疑問文は平叙文の語順。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thank you for your assistance. I look forward to hearing from you.",
+              "ja": "ご協力ありがとうございます。ご返信をお待ちしております。",
+              "note_ja": "質問の結び。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Kind regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧で自然な結び。"
+            }
+          ]
         }
       ]
     },
@@ -315,28 +861,96 @@
           "meaning_ja": "～についてお詫びします",
           "example_en": "I apologize for not sending the document on time.",
           "example_ja": "書類を期限内に送らなかったことをお詫びします。",
-          "contrast_ja": "I'm sorry for ... は自然で柔らかい。apologize はやや正式。"
+          "contrast_ja": "I'm sorry for ... は自然で柔らかい。apologize はやや正式。",
+          "example_highlights": [
+            "I apologize for"
+          ]
         },
         {
           "expression": "I take full responsibility for ...",
           "meaning_ja": "～について全面的に責任を認めます",
           "example_en": "I take full responsibility for the mistake in the schedule.",
           "example_ja": "日程の誤りについては私の責任です。",
-          "contrast_ja": "It was my fault は率直で会話的。take responsibility は対応する姿勢も示す。"
+          "contrast_ja": "It was my fault は率直で会話的。take responsibility は対応する姿勢も示す。",
+          "example_highlights": [
+            "I take full responsibility for"
+          ]
         },
         {
           "expression": "make up for ...",
           "meaning_ja": "～を埋め合わせる",
           "example_en": "I will complete the remaining tasks to make up for the delay.",
           "example_ja": "遅れを埋め合わせるために残りの作業を終えます。",
-          "contrast_ja": "compensate for は一般的に不足を補う。make up for は日常的。"
+          "contrast_ja": "compensate for は一般的に不足を補う。make up for は日常的。",
+          "example_highlights": [
+            "make up for"
+          ]
         },
         {
           "expression": "ensure that this does not happen again",
           "meaning_ja": "再発しないようにする",
           "example_en": "I will double-check the dates to ensure that this does not happen again.",
           "example_ja": "再発を防ぐため日付を再確認します。",
-          "contrast_ja": "prevent this from happening again も同義。avoid の後は動名詞。"
+          "contrast_ja": "prevent this from happening again も同義。avoid の後は動名詞。",
+          "example_highlights": [
+            "ensure that this does not happen again"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "資料送付の遅れ",
+          "register": "Semi-formal",
+          "recipient": "Maya",
+          "subject": "Sorry about the delayed slides",
+          "scenario_en": "You promised to send slides to a classmate yesterday but forgot.",
+          "scenario_ja": "昨日同級生にスライドを送る約束を忘れました。",
+          "requirements": [
+            {
+              "en": "Apologize for the delay.",
+              "ja": "遅れを謝罪する。"
+            },
+            {
+              "en": "Explain what happened.",
+              "ja": "事情を説明する。"
+            },
+            {
+              "en": "Say how you will fix the problem.",
+              "ja": "対処方法を伝える。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi Maya,",
+              "ja": "マヤへ",
+              "note_ja": "同級生向け。"
+            },
+            {
+              "role": "Opening",
+              "en": "I'm sorry for not sending you the slides yesterday as promised.",
+              "ja": "約束どおり昨日スライドを送らなくてごめんなさい。",
+              "note_ja": "sorry for + 動名詞。"
+            },
+            {
+              "role": "Body",
+              "en": "I got caught up preparing for another assignment and completely forgot to upload the file. I realize this may have delayed your part of the project. I've attached the slides now, and I can help you review them this evening if that would be useful. I'll set a reminder for our next deadline to avoid making the same mistake.",
+              "ja": "別の課題の準備に追われ、ファイルのアップロードをすっかり忘れていました。あなたの担当部分を遅らせたかもしれません。今スライドを添付しました。役に立つなら今晩一緒に確認できます。同じミスを避けるため次の締切のリマインダーを設定します。",
+              "note_ja": "説明は簡潔にし、責任と対策を示す。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thanks for your patience, and sorry again.",
+              "ja": "待ってくれてありがとう。改めてごめんなさい。",
+              "note_ja": "謝罪を繰り返しすぎない。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "同級生向けの結び。"
+            }
+          ]
         }
       ]
     },
@@ -362,28 +976,96 @@
           "meaning_ja": "問題をお知らせする",
           "example_en": "I would like to bring a recurring issue with the elevator to your attention.",
           "example_ja": "エレベーターの繰り返し発生する問題をお知らせしたいです。",
-          "contrast_ja": "complain about は苦情を直接表す。bring to your attention は中立。"
+          "contrast_ja": "complain about は苦情を直接表す。bring to your attention は中立。",
+          "example_highlights": [
+            "bring a recurring issue with the elevator to your attention"
+          ]
         },
         {
           "expression": "has been out of order",
           "meaning_ja": "故障している状態が続いている",
           "example_en": "The washing machine has been out of order since Tuesday.",
           "example_ja": "洗濯機は火曜日から故障しています。",
-          "contrast_ja": "stopped working は故障した時点。現在完了は継続を示す。"
+          "contrast_ja": "stopped working は故障した時点。現在完了は継続を示す。",
+          "example_highlights": [
+            "has been out of order"
+          ]
         },
         {
           "expression": "cause considerable inconvenience",
           "meaning_ja": "かなりの不便を生じさせる",
           "example_en": "The repeated interruptions have caused considerable inconvenience to residents.",
           "example_ja": "繰り返す中断によって住民はかなり不便を被っています。",
-          "contrast_ja": "inconvenience はこの意味では通常不可算。trouble はより日常的。"
+          "contrast_ja": "inconvenience はこの意味では通常不可算。trouble はより日常的。",
+          "example_highlights": [
+            "caused considerable inconvenience"
+          ]
         },
         {
           "expression": "resolve the issue promptly",
           "meaning_ja": "問題を速やかに解決する",
           "example_en": "I would appreciate it if you could resolve the issue promptly.",
           "example_ja": "速やかに問題を解決していただければありがたいです。",
-          "contrast_ja": "as soon as possible は緊急性が強め。promptly は事務的。"
+          "contrast_ja": "as soon as possible は緊急性が強め。promptly は事務的。",
+          "example_highlights": [
+            "resolve the issue promptly"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "壊れたデスクライト",
+          "register": "Formal",
+          "recipient": "Customer Service",
+          "subject": "Defective desk lamp",
+          "scenario_en": "A desk lamp you purchased online stopped working after one day.",
+          "scenario_ja": "オンライン購入したデスクライトが1日で故障しました。",
+          "requirements": [
+            {
+              "en": "Describe the problem.",
+              "ja": "問題を説明する。"
+            },
+            {
+              "en": "Explain its impact.",
+              "ja": "影響を説明する。"
+            },
+            {
+              "en": "Request a solution.",
+              "ja": "解決策を求める。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Customer Service Team,",
+              "ja": "カスタマーサービス担当者様",
+              "note_ja": "宛先の部署名。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am writing about a desk lamp I purchased from your online store last week.",
+              "ja": "先週貴店のオンラインストアで購入したデスクライトについてご連絡しています。",
+              "note_ja": "購入物を特定する。"
+            },
+            {
+              "role": "Body",
+              "en": "The lamp stopped working after only one day, even though I followed the setup instructions. I need it to study in the evenings, so the defect has caused considerable inconvenience. Could you arrange a replacement at no additional cost? If the item is out of stock, I would prefer a full refund. I can provide the order number and photographs if necessary.",
+              "ja": "説明書どおりに設置しましたが、わずか1日で点灯しなくなりました。夜の勉強に必要なので、この故障で大変不便しています。追加費用なしで交換品を手配していただけますか。在庫切れの場合は全額返金を希望します。必要なら注文番号と写真を提供できます。",
+              "note_ja": "事実→影響→具体的な解決。"
+            },
+            {
+              "role": "Closing",
+              "en": "I would appreciate your prompt assistance.",
+              "ja": "速やかにご対応いただけるとありがたいです。",
+              "note_ja": "丁寧さを維持。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -409,28 +1091,96 @@
           "meaning_ja": "～することを提案します",
           "example_en": "I would suggest offering a short introductory session for newcomers.",
           "example_ja": "新規参加者向けに短い説明会を設けることを提案します。",
-          "contrast_ja": "I suggest は直接的。would suggest はやや柔らかい。"
+          "contrast_ja": "I suggest は直接的。would suggest はやや柔らかい。",
+          "example_highlights": [
+            "I would suggest"
+          ]
         },
         {
           "expression": "It might be worth ...ing",
           "meaning_ja": "～する価値があるかもしれない",
           "example_en": "It might be worth collecting feedback before finalizing the schedule.",
           "example_ja": "日程を確定する前に意見を集める価値があるかもしれません。",
-          "contrast_ja": "It's worth doing はより肯定的。worth to do とはしない。"
+          "contrast_ja": "It's worth doing はより肯定的。worth to do とはしない。",
+          "example_highlights": [
+            "It might be worth"
+          ]
         },
         {
           "expression": "One way to address this would be to ...",
           "meaning_ja": "対処法の一つは～することです",
           "example_en": "One way to address this would be to provide clearer instructions.",
           "example_ja": "対処法の一つはより明確な指示を提供することです。",
-          "contrast_ja": "solve は解決を示し、address は取り組むことを示す。"
+          "contrast_ja": "solve は解決を示し、address は取り組むことを示す。",
+          "example_highlights": [
+            "One way to address this would be to"
+          ]
         },
         {
           "expression": "What do you think about ...?",
           "meaning_ja": "～についてどう思いますか",
           "example_en": "What do you think about introducing a reservation system?",
           "example_ja": "予約制度を導入することについてどう思いますか。",
-          "contrast_ja": "Would you be open to ...? は相手が提案を受け入れる余地を尋ねる。"
+          "contrast_ja": "Would you be open to ...? は相手が提案を受け入れる余地を尋ねる。",
+          "example_highlights": [
+            "What do you think about"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "新入生案内の改善",
+          "register": "Semi-formal",
+          "recipient": "Student Committee",
+          "subject": "Idea for campus orientation",
+          "scenario_en": "You have an idea to improve orientation for new students.",
+          "scenario_ja": "新入生向け案内の改善案があります。",
+          "requirements": [
+            {
+              "en": "Identify a problem.",
+              "ja": "問題を指摘する。"
+            },
+            {
+              "en": "Propose an improvement.",
+              "ja": "改善案を提案する。"
+            },
+            {
+              "en": "Explain its benefit.",
+              "ja": "利点を説明する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi everyone,",
+              "ja": "皆さんへ",
+              "note_ja": "複数の同級生に自然。"
+            },
+            {
+              "role": "Opening",
+              "en": "I'd like to suggest a small improvement to our campus orientation program.",
+              "ja": "大学案内プログラムの小さな改善を提案したいです。",
+              "note_ja": "提案を明示。"
+            },
+            {
+              "role": "Body",
+              "en": "Last year, some new students had difficulty finding their classrooms after the tour. I suggest creating a simple digital map with links to the main lecture buildings. We could include a QR code in the welcome booklet so students can access the map whenever they need it. This would make it easier for them to navigate the campus independently.",
+              "ja": "昨年、一部の新入生はツアー後に教室を見つけるのに苦労しました。主要講義棟へのリンクを含む簡単なデジタル地図の作成を提案します。歓迎冊子にQRコードを載せれば必要なときにアクセスできます。自力でキャンパス内を移動しやすくなるでしょう。",
+              "note_ja": "suggest + 動名詞。実施方法と効果。"
+            },
+            {
+              "role": "Closing",
+              "en": "I'd be interested to hear what you think.",
+              "ja": "皆さんの意見を聞きたいです。",
+              "note_ja": "意見を求める。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "協力的な結び。"
+            }
+          ]
         }
       ]
     },
@@ -456,28 +1206,96 @@
           "meaning_ja": "ご参加いただければ大変うれしいです",
           "example_en": "We would be delighted if you could join us for the opening ceremony.",
           "example_ja": "開会式にご参加いただければ大変うれしいです。",
-          "contrast_ja": "We'd love to have you は親しみが強い。delighted は丁寧で歓迎を表す。"
+          "contrast_ja": "We'd love to have you は親しみが強い。delighted は丁寧で歓迎を表す。",
+          "example_highlights": [
+            "We would be delighted if you could join us"
+          ]
         },
         {
           "expression": "take place",
           "meaning_ja": "開催される",
           "example_en": "The workshop will take place in the main hall on Friday.",
           "example_ja": "ワークショップは金曜日にメインホールで開催されます。",
-          "contrast_ja": "be held は開催主体を意識した受動態。take place は自動詞句。"
+          "contrast_ja": "be held は開催主体を意識した受動態。take place は自動詞句。",
+          "example_highlights": [
+            "take place"
+          ]
         },
         {
           "expression": "share your expertise on ...",
           "meaning_ja": "～の専門知識を共有する",
           "example_en": "We would appreciate the opportunity to hear you share your expertise on urban planning.",
           "example_ja": "都市計画の専門知識をお聞きできる機会をいただければ幸いです。",
-          "contrast_ja": "give a talk on は講演という形式。share expertise は内容に重点。"
+          "contrast_ja": "give a talk on は講演という形式。share expertise は内容に重点。",
+          "example_highlights": [
+            "share your expertise on"
+          ]
         },
         {
           "expression": "confirm your attendance",
           "meaning_ja": "出席を確認する",
           "example_en": "Please confirm your attendance by the end of the week.",
           "example_ja": "週末までに出席のご連絡をお願いします。",
-          "contrast_ja": "RSVP は出欠返信。confirm attendance は出席することの確認。"
+          "contrast_ja": "RSVP は出欠返信。confirm attendance は出席することの確認。",
+          "example_highlights": [
+            "confirm your attendance"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "研究発表会への招待",
+          "register": "Formal",
+          "recipient": "Dr. Lee",
+          "subject": "Invitation to student research showcase",
+          "scenario_en": "You are organizing a student research event and want to invite a lecturer.",
+          "scenario_ja": "学生研究発表会に講師を招待します。",
+          "requirements": [
+            {
+              "en": "Describe the event.",
+              "ja": "イベントを説明する。"
+            },
+            {
+              "en": "Explain why you are inviting the lecturer.",
+              "ja": "招待理由を説明する。"
+            },
+            {
+              "en": "Ask for a response.",
+              "ja": "返答を求める。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Dr. Lee,",
+              "ja": "リー博士へ",
+              "note_ja": "Dr.＋姓。"
+            },
+            {
+              "role": "Opening",
+              "en": "On behalf of the student research committee, I would like to invite you to our research showcase.",
+              "ja": "学生研究委員会を代表し、研究発表会にご招待いたします。",
+              "note_ja": "on behalf of で代表者を示す。"
+            },
+            {
+              "role": "Body",
+              "en": "The event will take place in the main auditorium on April 18 from 2 to 4 p.m. Students will present their projects and discuss their findings with visitors. Given your experience in supervising undergraduate research, we believe your feedback would be particularly valuable. We would be delighted if you could attend and take part in the discussion.",
+              "ja": "イベントは4月18日午後2時から4時に大講堂で行います。学生が研究を発表し、来場者と結果を議論します。学部研究の指導経験を踏まえると先生の助言は特に有益だと考えています。ご参加いただき議論に加わっていただけると幸いです。",
+              "note_ja": "日時・場所・招待理由。"
+            },
+            {
+              "role": "Closing",
+              "en": "Please let me know by April 10 if you are available.",
+              "ja": "4月10日までにご都合をお知らせください。",
+              "note_ja": "回答期限を示す。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Kind regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -503,28 +1321,96 @@
           "meaning_ja": "喜んで～をお引き受けします",
           "example_en": "I am happy to accept your invitation to the panel discussion.",
           "example_ja": "パネル討論へのご招待を喜んでお受けします。",
-          "contrast_ja": "I'd be happy to ... は承諾や申し出。accept は明確な受諾。"
+          "contrast_ja": "I'd be happy to ... は承諾や申し出。accept は明確な受諾。",
+          "example_highlights": [
+            "I am happy to accept"
+          ]
         },
         {
           "expression": "Thank you for thinking of me.",
           "meaning_ja": "私に声をかけてくださりありがとうございます",
           "example_en": "Thank you for thinking of me for this opportunity.",
           "example_ja": "この機会に私を候補として考えてくださりありがとうございます。",
-          "contrast_ja": "Thank you for considering my application は応募に対する検討への感謝。"
+          "contrast_ja": "Thank you for considering my application は応募に対する検討への感謝。",
+          "example_highlights": [
+            "Thank you for thinking of me"
+          ]
         },
         {
           "expression": "count me in",
           "meaning_ja": "私も参加します",
           "example_en": "The weekend cleanup sounds great. Count me in!",
           "example_ja": "週末の清掃活動はよさそうですね。私も参加します！",
-          "contrast_ja": "I would be pleased to participate は正式。count me in はカジュアル。"
+          "contrast_ja": "I would be pleased to participate は正式。count me in はカジュアル。",
+          "example_highlights": [
+            "Count me in"
+          ]
         },
         {
           "expression": "Please let me know what is expected of me.",
           "meaning_ja": "私に求められることを教えてください",
           "example_en": "Please let me know what is expected of me before the first session.",
           "example_ja": "初回の会合までに私に求められることを教えてください。",
-          "contrast_ja": "what I should prepare は準備内容に限定。expected of は役割も含む。"
+          "contrast_ja": "what I should prepare は準備内容に限定。expected of は役割も含む。",
+          "example_highlights": [
+            "Please let me know what is expected of me"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "学習支援ボランティアの承諾",
+          "register": "Semi-formal",
+          "recipient": "Jordan",
+          "subject": "Accepting the tutoring role",
+          "scenario_en": "You have been offered a volunteer tutoring role.",
+          "scenario_ja": "学習支援ボランティアへの参加を打診されました。",
+          "requirements": [
+            {
+              "en": "Thank the organizer.",
+              "ja": "主催者に感謝する。"
+            },
+            {
+              "en": "Accept the role.",
+              "ja": "役割を引き受ける。"
+            },
+            {
+              "en": "Ask about preparation.",
+              "ja": "準備について尋ねる。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi Jordan,",
+              "ja": "ジョーダンへ",
+              "note_ja": "知っている担当者への挨拶。"
+            },
+            {
+              "role": "Opening",
+              "en": "Thank you for offering me the opportunity to volunteer as a tutor. I'd be happy to accept.",
+              "ja": "チューターとしてボランティアをする機会をいただきありがとうございます。喜んで引き受けます。",
+              "note_ja": "感謝と承諾を明確に。"
+            },
+            {
+              "role": "Body",
+              "en": "I'm available on Tuesday afternoons and can start next week. I have some experience helping younger students with mathematics, so I'm looking forward to contributing to the program. Could you let me know whether there is a training session beforehand and what materials I should bring to my first session?",
+              "ja": "火曜午後は空いており来週から始められます。年下の学生に数学を教えた経験があるので活動に貢献できるのを楽しみにしています。事前研修があるか、初回に何を持参すべきか教えていただけますか。",
+              "note_ja": "開始時期・経験・準備を確認。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thanks again for the opportunity.",
+              "ja": "機会をいただき改めてありがとうございます。",
+              "note_ja": "感謝で締める。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex",
+              "ja": "よろしくお願いいたします。\nアレックス",
+              "note_ja": "相手との関係に応じた結び。"
+            }
+          ]
         }
       ]
     },
@@ -550,28 +1436,96 @@
           "meaning_ja": "残念ながら～できません",
           "example_en": "I'm afraid I won't be able to attend the reception.",
           "example_ja": "残念ながら懇親会には参加できません。",
-          "contrast_ja": "I can't は直接的。I'm afraid は悪い知らせを和らげる。"
+          "contrast_ja": "I can't は直接的。I'm afraid は悪い知らせを和らげる。",
+          "example_highlights": [
+            "I'm afraid I won't be able to"
+          ]
         },
         {
           "expression": "Unfortunately, I have a prior commitment.",
           "meaning_ja": "あいにく先約があります",
           "example_en": "Unfortunately, I have a prior commitment that evening.",
           "example_ja": "あいにくその晩は先約があります。",
-          "contrast_ja": "prior appointment は特定の予約・約束。commitment はより広い。"
+          "contrast_ja": "prior appointment は特定の予約・約束。commitment はより広い。",
+          "example_highlights": [
+            "Unfortunately, I have a prior commitment"
+          ]
         },
         {
           "expression": "I will have to decline ...",
           "meaning_ja": "～を辞退せざるを得ません",
           "example_en": "I will have to decline the offer this time.",
           "example_ja": "今回はその申し出を辞退せざるを得ません。",
-          "contrast_ja": "turn down は会話的。decline は丁寧で事務的。"
+          "contrast_ja": "turn down は会話的。decline は丁寧で事務的。",
+          "example_highlights": [
+            "I will have to decline"
+          ]
         },
         {
           "expression": "I hope we can arrange another opportunity.",
           "meaning_ja": "また別の機会を設けられればと思います",
           "example_en": "I hope we can arrange another opportunity to meet in January.",
           "example_ja": "1月に別の面会の機会を設けられればと思います。",
-          "contrast_ja": "Maybe next time は親しい相手向け。具体的な代案のほうが誠実。"
+          "contrast_ja": "Maybe next time は親しい相手向け。具体的な代案のほうが誠実。",
+          "example_highlights": [
+            "I hope we can arrange another opportunity"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "イベント運営の辞退",
+          "register": "Semi-formal",
+          "recipient": "Taylor",
+          "subject": "Re: festival volunteer team",
+          "scenario_en": "A friend has invited you to help organize a festival, but you cannot commit.",
+          "scenario_ja": "友人から祭りの運営を頼まれましたが参加できません。",
+          "requirements": [
+            {
+              "en": "Thank your friend.",
+              "ja": "感謝を伝える。"
+            },
+            {
+              "en": "Explain why you cannot help.",
+              "ja": "参加できない理由を説明する。"
+            },
+            {
+              "en": "Offer an alternative way to help.",
+              "ja": "代替の協力方法を提案する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi Taylor,",
+              "ja": "テイラーへ",
+              "note_ja": "友人向け。"
+            },
+            {
+              "role": "Opening",
+              "en": "Thanks so much for thinking of me for the festival team. I'm afraid I won't be able to take on the role this time.",
+              "ja": "祭りのチームに誘ってくれてありがとう。残念ながら今回はその役割を引き受けられません。",
+              "note_ja": "感謝→明確な辞退。"
+            },
+            {
+              "role": "Body",
+              "en": "My final exams are scheduled for the same week, and I don't think I could give the project the time it deserves. However, I'd be happy to help design the event poster before my exam period begins. I can also put you in touch with a classmate who has experience organizing similar events.",
+              "ja": "期末試験が同じ週にあり、企画に必要な時間を割けそうにありません。ただ試験期間が始まる前にポスターのデザインを手伝えます。同様のイベント運営経験のある同級生を紹介することもできます。",
+              "note_ja": "理由を伝え、無理のない代替案。"
+            },
+            {
+              "role": "Closing",
+              "en": "I hope the festival goes well!",
+              "ja": "祭りがうまくいくといいね！",
+              "note_ja": "前向きに結ぶ。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "親しい相手への結び。"
+            }
+          ]
         }
       ]
     },
@@ -597,28 +1551,96 @@
           "meaning_ja": "予約・面会の日程を変更する",
           "example_en": "Could we reschedule our appointment for Thursday morning?",
           "example_ja": "面会を木曜日の午前に変更できますか。",
-          "contrast_ja": "postpone は後日に延期。reschedule は前倒しも含む日程変更。"
+          "contrast_ja": "postpone は後日に延期。reschedule は前倒しも含む日程変更。",
+          "example_highlights": [
+            "reschedule our appointment"
+          ]
         },
         {
           "expression": "Something has come up.",
           "meaning_ja": "急な用事ができました",
           "example_en": "Something has come up, so I won't be able to join you at noon.",
           "example_ja": "急な用事ができたため正午には参加できません。",
-          "contrast_ja": "A scheduling conflict has arisen はより正式で予定の衝突を示す。"
+          "contrast_ja": "A scheduling conflict has arisen はより正式で予定の衝突を示す。",
+          "example_highlights": [
+            "Something has come up"
+          ]
         },
         {
           "expression": "Would either of these times work for you?",
           "meaning_ja": "このどちらかの時間でご都合はいかがですか",
           "example_en": "I'm free on Tuesday or Thursday afternoon. Would either of these times work for you?",
           "example_ja": "火曜か木曜の午後は空いています。どちらかご都合はいかがですか。",
-          "contrast_ja": "Are you available ...? は特定の日時を直接確認する。"
+          "contrast_ja": "Are you available ...? は特定の日時を直接確認する。",
+          "example_highlights": [
+            "Would either of these times work for you"
+          ]
         },
         {
           "expression": "I apologize for any inconvenience this may cause.",
           "meaning_ja": "ご不便をおかけするかもしれず申し訳ありません",
           "example_en": "I apologize for any inconvenience this may cause and appreciate your flexibility.",
           "example_ja": "ご不便をおかけするかもしれず申し訳ありません。柔軟に対応いただきありがとうございます。",
-          "contrast_ja": "Sorry for the short notice は直前の連絡への謝罪。"
+          "contrast_ja": "Sorry for the short notice は直前の連絡への謝罪。",
+          "example_highlights": [
+            "I apologize for any inconvenience this may cause"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "相談予約の日程変更",
+          "register": "Formal",
+          "recipient": "Academic Advisor",
+          "subject": "Rescheduling my advising session",
+          "scenario_en": "You need to change an advising session because of a timetable conflict.",
+          "scenario_ja": "時間割の都合で履修相談の予約を変更します。",
+          "requirements": [
+            {
+              "en": "Identify the original appointment.",
+              "ja": "元の予約を特定する。"
+            },
+            {
+              "en": "Explain the conflict.",
+              "ja": "理由を説明する。"
+            },
+            {
+              "en": "Offer alternative times.",
+              "ja": "代替日時を提案する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Ms. Rivera,",
+              "ja": "リベラ様",
+              "note_ja": "Ms.＋姓。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am writing to ask if we could reschedule our advising session on Monday at 11 a.m.",
+              "ja": "月曜午前11時の履修相談の日程を変更できないか伺います。",
+              "note_ja": "元の日時を明示。"
+            },
+            {
+              "role": "Body",
+              "en": "A required seminar has been moved to Monday morning, and I am unable to miss it. I would still like to discuss my course choices before registration closes. I am available on Tuesday after 3 p.m. or on Wednesday morning. Would either of these times work for you? If not, I can try to make another time available.",
+              "ja": "必修セミナーが月曜午前に移動し、欠席できません。履修登録が終わる前に科目選択について相談したいです。火曜午後3時以降か水曜午前が空いています。どちらかご都合はいかがですか。難しければ別の時間を調整します。",
+              "note_ja": "理由・候補・柔軟性。"
+            },
+            {
+              "role": "Closing",
+              "en": "I apologize for the inconvenience and thank you for your understanding.",
+              "ja": "ご不便をおかけして申し訳ありません。ご理解に感謝します。",
+              "note_ja": "変更に伴う配慮。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -644,28 +1666,96 @@
           "meaning_ja": "念のため確認ですが～",
           "example_en": "Just to clarify, should we submit both files separately?",
           "example_ja": "念のため確認ですが、両方のファイルを別々に提出すべきでしょうか。",
-          "contrast_ja": "For clarification はやや硬い。Just to clarify は自然な前置き。"
+          "contrast_ja": "For clarification はやや硬い。Just to clarify は自然な前置き。",
+          "example_highlights": [
+            "Just to clarify"
+          ]
         },
         {
           "expression": "Am I correct in understanding that ...?",
           "meaning_ja": "～という理解で正しいでしょうか",
           "example_en": "Am I correct in understanding that the presentation is optional?",
           "example_ja": "発表は任意という理解で正しいでしょうか。",
-          "contrast_ja": "Does this mean that ...? は結果・含意を確認する。"
+          "contrast_ja": "Does this mean that ...? は結果・含意を確認する。",
+          "example_highlights": [
+            "Am I correct in understanding that"
+          ]
         },
         {
           "expression": "specify what you mean by ...",
           "meaning_ja": "～の意味を具体的に示す",
           "example_en": "Could you specify what you mean by a complete draft?",
           "example_ja": "完全な草稿というのは具体的に何を指すのか教えていただけますか。",
-          "contrast_ja": "define は定義、specify は詳細の明示。"
+          "contrast_ja": "define は定義、specify は詳細の明示。",
+          "example_highlights": [
+            "specify what you mean by"
+          ]
         },
         {
           "expression": "avoid any misunderstanding",
           "meaning_ja": "誤解を避ける",
           "example_en": "I wanted to check the requirements to avoid any misunderstanding.",
           "example_ja": "誤解を避けるため要件を確認したいと思いました。",
-          "contrast_ja": "prevent confusion は混乱防止。avoid misunderstanding は理解のずれに焦点。"
+          "contrast_ja": "prevent confusion は混乱防止。avoid misunderstanding は理解のずれに焦点。",
+          "example_highlights": [
+            "avoid any misunderstanding"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "レポートの提出条件の確認",
+          "register": "Formal",
+          "recipient": "Professor Hall",
+          "subject": "Clarification of report requirements",
+          "scenario_en": "The instructions for a report leave you unsure about the required references.",
+          "scenario_ja": "レポートの参考文献の要件が不明です。",
+          "requirements": [
+            {
+              "en": "Explain your understanding.",
+              "ja": "現在の理解を説明する。"
+            },
+            {
+              "en": "Ask about acceptable sources.",
+              "ja": "認められる資料を尋ねる。"
+            },
+            {
+              "en": "Confirm the deadline.",
+              "ja": "締切を確認する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Professor Hall,",
+              "ja": "ホール教授へ",
+              "note_ja": "肩書＋姓。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am writing to clarify a few requirements for the upcoming report.",
+              "ja": "次回のレポートの要件をいくつか確認するためご連絡しています。",
+              "note_ja": "確認対象を明示。"
+            },
+            {
+              "role": "Body",
+              "en": "My understanding is that we need to cite at least three academic sources. Could you clarify whether books and peer-reviewed articles are both acceptable, or whether we should use journal articles exclusively? I would also like to confirm that the report is due on Friday at midnight, as stated on the course website.",
+              "ja": "少なくとも3件の学術資料を引用する必要があると理解しています。書籍と査読論文の両方が認められるのか、学術誌論文だけを使用すべきなのか教えていただけますか。また授業サイトの記載どおり金曜の深夜が提出締切であることも確認したいです。",
+              "note_ja": "理解済みの情報と疑問点を分離する。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thank you for helping me avoid any misunderstanding.",
+              "ja": "誤解を避けるためにご協力いただきありがとうございます。",
+              "note_ja": "確認への感謝。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -691,28 +1781,96 @@
           "meaning_ja": "～をお知らせするためご連絡しています",
           "example_en": "I am writing to inform you that the reception desk will close early tomorrow.",
           "example_ja": "明日は受付が早く閉まることをお知らせします。",
-          "contrast_ja": "Just a quick note to let you know ... は親しい相手向け。"
+          "contrast_ja": "Just a quick note to let you know ... は親しい相手向け。",
+          "example_highlights": [
+            "I am writing to inform you that"
+          ]
         },
         {
           "expression": "Please be advised that ...",
           "meaning_ja": "～にご留意ください",
           "example_en": "Please be advised that the entrance will be temporarily closed.",
           "example_ja": "入口が一時的に閉鎖されることにご留意ください。",
-          "contrast_ja": "Please note that ... はより平易。be advised は公式通知調。"
+          "contrast_ja": "Please note that ... はより平易。be advised は公式通知調。",
+          "example_highlights": [
+            "Please be advised that"
+          ]
         },
         {
           "expression": "until further notice",
           "meaning_ja": "追って通知するまで",
           "example_en": "The service will remain unavailable until further notice.",
           "example_ja": "サービスは追って通知するまで利用できません。",
-          "contrast_ja": "for the time being は当面。until further notice は次の通知まで。"
+          "contrast_ja": "for the time being は当面。until further notice は次の通知まで。",
+          "example_highlights": [
+            "until further notice"
+          ]
         },
         {
           "expression": "in the meantime",
           "meaning_ja": "その間",
           "example_en": "In the meantime, you can use the computer room upstairs.",
           "example_ja": "その間は上階のコンピューター室をご利用いただけます。",
-          "contrast_ja": "Meanwhile は並行する別の出来事も示す。in the meantime は待機期間。"
+          "contrast_ja": "Meanwhile は並行する別の出来事も示す。in the meantime は待機期間。",
+          "example_highlights": [
+            "In the meantime"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "教室変更のお知らせ",
+          "register": "Semi-formal",
+          "recipient": "Study Club Members",
+          "subject": "Room change for Thursday",
+          "scenario_en": "The room reserved for your study club is unavailable.",
+          "scenario_ja": "勉強会用に予約した教室が利用できなくなりました。",
+          "requirements": [
+            {
+              "en": "Explain the change.",
+              "ja": "変更を説明する。"
+            },
+            {
+              "en": "Provide the new location and time.",
+              "ja": "新しい場所と日時を伝える。"
+            },
+            {
+              "en": "Tell members what to do.",
+              "ja": "参加者への対応を伝える。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi everyone,",
+              "ja": "皆さんへ",
+              "note_ja": "複数宛ての挨拶。"
+            },
+            {
+              "role": "Opening",
+              "en": "Just a quick note to let you know that Thursday's study club meeting has been moved to a different room.",
+              "ja": "木曜日の勉強会の場所が変更になったのでお知らせします。",
+              "note_ja": "通知の用件をすぐ伝える。"
+            },
+            {
+              "role": "Body",
+              "en": "Our usual room is being used for a university event, so we'll meet in Room 204 of the science building instead. The starting time is still 5 p.m. Please bring the same reading materials as planned, and let anyone who may not have received this message know about the change.",
+              "ja": "いつもの教室が大学のイベントに使用されるため、代わりに理学棟204号室で集合します。開始は変わらず午後5時です。予定どおりの資料を持参し、この連絡を受け取っていない人にも変更を知らせてください。",
+              "note_ja": "変更点と変わらない点、必要な行動。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thanks for your understanding. See you on Thursday!",
+              "ja": "ご理解ありがとう。木曜日に会いましょう！",
+              "note_ja": "簡潔に結ぶ。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "同級生向け。"
+            }
+          ]
         }
       ]
     },
@@ -738,28 +1896,96 @@
           "meaning_ja": "ご支援に深く感謝します",
           "example_en": "I greatly appreciate your support during my first week at the company.",
           "example_ja": "入社初週のご支援に深く感謝します。",
-          "contrast_ja": "Thank you so much は感情的で親しみがある。greatly appreciate は丁寧。"
+          "contrast_ja": "Thank you so much は感情的で親しみがある。greatly appreciate は丁寧。",
+          "example_highlights": [
+            "I greatly appreciate your support"
+          ]
         },
         {
           "expression": "Your guidance helped me ...",
           "meaning_ja": "ご指導のおかげで～できました",
           "example_en": "Your guidance helped me gain confidence in speaking to clients.",
           "example_ja": "ご指導のおかげで顧客と話す自信がつきました。",
-          "contrast_ja": "Thanks to your guidance は原因への感謝。help + 人 + (to) 原形。"
+          "contrast_ja": "Thanks to your guidance は原因への感謝。help + 人 + (to) 原形。",
+          "example_highlights": [
+            "Your guidance helped me"
+          ]
         },
         {
           "expression": "go out of one's way to ...",
           "meaning_ja": "わざわざ～してくれる",
           "example_en": "You went out of your way to explain the process to me.",
           "example_ja": "わざわざ私に手順を説明してくださいました。",
-          "contrast_ja": "take the time to ... は時間を割くこと。go out of one's way は特別な労力。"
+          "contrast_ja": "take the time to ... は時間を割くこと。go out of one's way は特別な労力。",
+          "example_highlights": [
+            "went out of your way to"
+          ]
         },
         {
           "expression": "I hope to put your advice into practice.",
           "meaning_ja": "助言を実践に移したいです",
           "example_en": "I hope to put your advice into practice in my next project.",
           "example_ja": "次のプロジェクトで助言を実践に移したいと思います。",
-          "contrast_ja": "follow your advice は助言に従う。put into practice は実行。"
+          "contrast_ja": "follow your advice は助言に従う。put into practice は実行。",
+          "example_highlights": [
+            "I hope to put your advice into practice"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "就職相談へのお礼",
+          "register": "Formal",
+          "recipient": "Ms. Patel",
+          "subject": "Thank you for your career advice",
+          "scenario_en": "A university career advisor helped you prepare for an interview.",
+          "scenario_ja": "大学のキャリア相談員が面接準備を支援してくれました。",
+          "requirements": [
+            {
+              "en": "Thank the advisor.",
+              "ja": "相談員に感謝する。"
+            },
+            {
+              "en": "Explain how the advice helped.",
+              "ja": "助言がどのように役立ったか説明する。"
+            },
+            {
+              "en": "Describe your next step.",
+              "ja": "今後の行動を述べる。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Ms. Patel,",
+              "ja": "パテル様",
+              "note_ja": "敬称＋姓。"
+            },
+            {
+              "role": "Opening",
+              "en": "Thank you very much for taking the time to help me prepare for my interview last week.",
+              "ja": "先週、面接準備のために時間を割いていただき本当にありがとうございます。",
+              "note_ja": "感謝の対象を具体的に。"
+            },
+            {
+              "role": "Body",
+              "en": "Your advice on providing specific examples helped me organize my answers and feel much more confident. I completed the interview yesterday and was able to explain my previous experience clearly. I plan to continue practicing the techniques you recommended and will let you know how the application progresses.",
+              "ja": "具体例を示すという助言のおかげで回答を整理でき、より自信がつきました。昨日面接を終え、これまでの経験を明確に説明できました。勧めていただいた方法を練習し続け、応募の進捗もお知らせします。",
+              "note_ja": "効果・今後の行動を具体化。"
+            },
+            {
+              "role": "Closing",
+              "en": "I truly appreciate your support.",
+              "ja": "ご支援に心から感謝します。",
+              "note_ja": "感謝を自然に締める。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Kind regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "丁寧な結び。"
+            }
+          ]
         }
       ]
     },
@@ -785,28 +2011,96 @@
           "meaning_ja": "～のその後を確認しています",
           "example_en": "I am following up on my application for the student assistant position.",
           "example_ja": "学生助手への応募について進捗を確認しています。",
-          "contrast_ja": "remind you of ... は思い出させる。follow up は進行状況の確認。"
+          "contrast_ja": "remind you of ... は思い出させる。follow up は進行状況の確認。",
+          "example_highlights": [
+            "I am following up on"
+          ]
         },
         {
           "expression": "I was wondering if there has been any progress.",
           "meaning_ja": "何か進展があったかと思いまして",
           "example_en": "I was wondering if there has been any progress on the repair request.",
           "example_ja": "修理依頼について何か進展があったかと思い、ご連絡しました。",
-          "contrast_ja": "Is there any update? はより直接的。wondering if は柔らかい。"
+          "contrast_ja": "Is there any update? はより直接的。wondering if は柔らかい。",
+          "example_highlights": [
+            "I was wondering if there has been any progress"
+          ]
         },
         {
           "expression": "provide an update on ...",
           "meaning_ja": "～の最新状況を知らせる",
           "example_en": "Could you provide an update on the status of the reimbursement?",
           "example_ja": "精算の進捗状況を教えていただけますか。",
-          "contrast_ja": "update me on ... は人を目的語に取る。"
+          "contrast_ja": "update me on ... は人を目的語に取る。",
+          "example_highlights": [
+            "provide an update on"
+          ]
         },
         {
           "expression": "when I might expect a response",
           "meaning_ja": "いつ頃回答を期待できるか",
           "example_en": "Could you let me know when I might expect a response?",
           "example_ja": "いつ頃ご回答いただけるか教えていただけますか。",
-          "contrast_ja": "by when は締切を意識。when は時期一般。"
+          "contrast_ja": "by when は締切を意識。when は時期一般。",
+          "example_highlights": [
+            "when I might expect a response"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "奨学金申請の進捗確認",
+          "register": "Formal",
+          "recipient": "Scholarship Office",
+          "subject": "Follow-up on scholarship application",
+          "scenario_en": "You submitted a scholarship application three weeks ago and have not received an update.",
+          "scenario_ja": "3週間前に奨学金に応募しましたが、その後連絡がありません。",
+          "requirements": [
+            {
+              "en": "Identify your application.",
+              "ja": "申請を特定する。"
+            },
+            {
+              "en": "Ask about its status.",
+              "ja": "進捗を尋ねる。"
+            },
+            {
+              "en": "Offer additional information if needed.",
+              "ja": "必要なら追加情報を提供する旨を伝える。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Scholarship Office Team,",
+              "ja": "奨学金担当者様",
+              "note_ja": "部署宛ての挨拶。"
+            },
+            {
+              "role": "Opening",
+              "en": "I am following up on the scholarship application I submitted three weeks ago.",
+              "ja": "3週間前に提出した奨学金申請について確認するためご連絡しています。",
+              "note_ja": "以前の連絡を特定する。"
+            },
+            {
+              "role": "Body",
+              "en": "I received a confirmation of receipt but have not yet heard whether the review process has been completed. Could you let me know when applicants are likely to receive a decision? I would be happy to provide any additional documents or information if my application is incomplete.",
+              "ja": "受領確認は届きましたが、審査が完了したかはまだ連絡を受けていません。応募者にいつ頃結果が通知されるか教えていただけますか。書類が不足していれば追加書類や情報を提供します。",
+              "note_ja": "催促ではなく状況を丁寧に確認。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thank you for your time and assistance.",
+              "ja": "お時間とご協力に感謝します。",
+              "note_ja": "丁寧な締め。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "署名。"
+            }
+          ]
         }
       ]
     },
@@ -832,28 +2126,96 @@
           "meaning_ja": "妥協点に達する",
           "example_en": "I hope we can reach a compromise that works for both of us.",
           "example_ja": "双方に都合のよい妥協点を見つけられればと思います。",
-          "contrast_ja": "reach an agreement は合意全般。compromise は双方の譲歩。"
+          "contrast_ja": "reach an agreement は合意全般。compromise は双方の譲歩。",
+          "example_highlights": [
+            "reach a compromise"
+          ]
         },
         {
           "expression": "be willing to ...",
           "meaning_ja": "～する意思がある",
           "example_en": "I would be willing to cover an extra shift next month.",
           "example_ja": "来月は追加のシフトに入ることもできます。",
-          "contrast_ja": "be able to は能力・可能性。be willing to は意思。"
+          "contrast_ja": "be able to は能力・可能性。be willing to は意思。",
+          "example_highlights": [
+            "be willing to"
+          ]
         },
         {
           "expression": "in exchange for ...",
           "meaning_ja": "～と引き換えに",
           "example_en": "Could I work on Saturday in exchange for taking Monday off?",
           "example_ja": "月曜日に休む代わりに土曜日に働くことはできますか。",
-          "contrast_ja": "instead of は単なる代替。in exchange for は交換条件。"
+          "contrast_ja": "instead of は単なる代替。in exchange for は交換条件。",
+          "example_highlights": [
+            "in exchange for"
+          ]
         },
         {
           "expression": "find a mutually acceptable solution",
           "meaning_ja": "双方が受け入れられる解決策を見つける",
           "example_en": "I would like to find a mutually acceptable solution to the issue.",
           "example_ja": "この問題について双方が受け入れられる解決策を見つけたいです。",
-          "contrast_ja": "a win-win solution は双方に利益。mutually acceptable は双方が許容。"
+          "contrast_ja": "a win-win solution は双方に利益。mutually acceptable は双方が許容。",
+          "example_highlights": [
+            "find a mutually acceptable solution"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "勤務時間の調整",
+          "register": "Formal",
+          "recipient": "Ms. Davis",
+          "subject": "Proposed adjustment to my work schedule",
+          "scenario_en": "Your new class schedule conflicts with one of your shifts at a part-time job.",
+          "scenario_ja": "新しい授業の時間割がアルバイトのシフトと重なります。",
+          "requirements": [
+            {
+              "en": "Explain the conflict.",
+              "ja": "予定の衝突を説明する。"
+            },
+            {
+              "en": "Propose an alternative arrangement.",
+              "ja": "代替条件を提案する。"
+            },
+            {
+              "en": "Show willingness to compromise.",
+              "ja": "譲歩する意思を示す。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Dear Ms. Davis,",
+              "ja": "デービス様",
+              "note_ja": "敬称＋姓。"
+            },
+            {
+              "role": "Opening",
+              "en": "I would like to discuss a possible adjustment to my work schedule next month.",
+              "ja": "来月の勤務時間の調整について相談したいです。",
+              "note_ja": "交渉の対象を明示。"
+            },
+            {
+              "role": "Body",
+              "en": "A required course now takes place during my Wednesday afternoon shift. Would it be possible for me to work on Friday afternoons instead? I would also be willing to cover an extra Saturday shift if that would help the team. I understand that staffing needs come first, and I am open to other arrangements that would work for everyone.",
+              "ja": "必修科目が水曜午後のシフト時間に行われます。代わりに金曜午後に勤務できますか。チームの役に立つなら追加で土曜シフトにも入れます。人員配置が優先されると理解しており、皆に都合のよい別の案にも応じます。",
+              "note_ja": "相手の事情と具体的な交換条件を示す。"
+            },
+            {
+              "role": "Closing",
+              "en": "I hope we can find a mutually acceptable solution.",
+              "ja": "双方が受け入れられる解決策を見つけられればと思います。",
+              "note_ja": "協力的に締める。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best regards,\nAlex Chen",
+              "ja": "よろしくお願いいたします。\nアレックス・チェン",
+              "note_ja": "署名。"
+            }
+          ]
         }
       ]
     },
@@ -879,28 +2241,96 @@
           "meaning_ja": "～で問題に直面する",
           "example_en": "We have run into a problem with the registration system.",
           "example_ja": "登録システムで問題に直面しています。",
-          "contrast_ja": "encounter an issue はより事務的。run into は自然な会話・メール。"
+          "contrast_ja": "encounter an issue はより事務的。run into は自然な会話・メール。",
+          "example_highlights": [
+            "run into a problem with"
+          ]
         },
         {
           "expression": "identify the cause of ...",
           "meaning_ja": "～の原因を特定する",
           "example_en": "We are trying to identify the cause of the recurring errors.",
           "example_ja": "繰り返すエラーの原因を特定しようとしています。",
-          "contrast_ja": "find out why ... は平易。identify the cause は分析的。"
+          "contrast_ja": "find out why ... は平易。identify the cause は分析的。",
+          "example_highlights": [
+            "identify the cause of"
+          ]
         },
         {
           "expression": "as a temporary workaround",
           "meaning_ja": "一時的な回避策として",
           "example_en": "As a temporary workaround, we can collect the forms by email.",
           "example_ja": "一時的な回避策としてメールで書類を集められます。",
-          "contrast_ja": "temporary solution は一時的解決全般。workaround は根本原因を直さず回避。"
+          "contrast_ja": "temporary solution は一時的解決全般。workaround は根本原因を直さず回避。",
+          "example_highlights": [
+            "As a temporary workaround"
+          ]
         },
         {
           "expression": "prevent similar issues in the future",
           "meaning_ja": "今後同様の問題を防ぐ",
           "example_en": "A shared checklist could prevent similar issues in the future.",
           "example_ja": "共有チェックリストで今後同様の問題を防げるかもしれません。",
-          "contrast_ja": "avoid は回避、prevent は発生防止。prevent someone from doing。"
+          "contrast_ja": "avoid は回避、prevent は発生防止。prevent someone from doing。",
+          "example_highlights": [
+            "prevent similar issues in the future"
+          ]
+        }
+      ],
+      "format_examples": [
+        {
+          "title": "共同作業ファイルの問題",
+          "register": "Semi-formal",
+          "recipient": "Project Team",
+          "subject": "Temporary solution for file sharing",
+          "scenario_en": "Your group cannot access a shared document shortly before a deadline.",
+          "scenario_ja": "締切直前にグループの共有資料へアクセスできなくなりました。",
+          "requirements": [
+            {
+              "en": "Describe the problem.",
+              "ja": "問題を説明する。"
+            },
+            {
+              "en": "Propose a temporary solution.",
+              "ja": "一時的な対処を提案する。"
+            },
+            {
+              "en": "Explain the next step.",
+              "ja": "次の対応を説明する。"
+            }
+          ],
+          "parts": [
+            {
+              "role": "Salutation",
+              "en": "Hi everyone,",
+              "ja": "皆さんへ",
+              "note_ja": "グループ宛て。"
+            },
+            {
+              "role": "Opening",
+              "en": "We've run into a problem with our shared project document, and several of us can no longer edit it.",
+              "ja": "共有のプロジェクト資料に問題が発生し、何人かが編集できなくなりました。",
+              "note_ja": "問題の状況を具体化。"
+            },
+            {
+              "role": "Body",
+              "en": "Since our deadline is tomorrow, I suggest that we send our individual sections by email for now. I can combine them into a single document and circulate it for review by 6 p.m. Meanwhile, I'll contact the IT support team to find out why access was lost. Please send me your latest version by 4 p.m.",
+              "ja": "締切は明日なので、当面は各担当部分をメールで送ることを提案します。私が1つの資料にまとめ、午後6時までに確認用に共有できます。その間にITサポートへ連絡し、アクセスを失った原因を調べます。午後4時までに最新版を送ってください。",
+              "note_ja": "暫定対応と担当・期限を示す。"
+            },
+            {
+              "role": "Closing",
+              "en": "Thanks for your cooperation. Let me know if you have a better idea.",
+              "ja": "協力ありがとう。もっとよい案があれば教えてください。",
+              "note_ja": "協力を促す。"
+            },
+            {
+              "role": "Sign-off",
+              "en": "Best,\nAlex",
+              "ja": "ではまた。\nアレックス",
+              "note_ja": "グループ向け。"
+            }
+          ]
         }
       ]
     },
@@ -926,21 +2356,30 @@
           "meaning_ja": "Xにある程度同意する",
           "example_en": "I agree with Leo to a certain extent, but attendance alone does not demonstrate learning.",
           "example_ja": "レオにはある程度同意しますが、出席だけでは学習したことを示せません。",
-          "contrast_ja": "fully agree は全面賛成、to a certain extent は留保付き。"
+          "contrast_ja": "fully agree は全面賛成、to a certain extent は留保付き。",
+          "example_highlights": [
+            "I agree with Leo to a certain extent"
+          ]
         },
         {
           "expression": "I take a different view.",
           "meaning_ja": "私は異なる見解を持つ",
           "example_en": "I take a different view because students have different learning needs.",
           "example_ja": "学生には異なる学習ニーズがあるため、私は異なる見解を持ちます。",
-          "contrast_ja": "I disagree は直接的。take a different view は対立を和らげる。"
+          "contrast_ja": "I disagree は直接的。take a different view は対立を和らげる。",
+          "example_highlights": [
+            "I take a different view"
+          ]
         },
         {
           "expression": "make a compelling case for ...",
           "meaning_ja": "～を支持する説得的な論拠を示す",
           "example_en": "Mia makes a compelling case for flexible assessment.",
           "example_ja": "ミアは柔軟な評価を支持する説得的な論拠を示しています。",
-          "contrast_ja": "make a case for は論拠を提示、prove は証明という強い主張。"
+          "contrast_ja": "make a case for は論拠を提示、prove は証明という強い主張。",
+          "example_highlights": [
+            "makes a compelling case for"
+          ]
         }
       ]
     },
@@ -966,21 +2405,30 @@
           "meaning_ja": "～より優位性がある",
           "example_en": "Work placements have an advantage over classroom simulations in terms of realism.",
           "example_ja": "現実性の点で実務研修は教室での模擬演習より優れています。",
-          "contrast_ja": "be superior to は強い全般的評価になり得る。in terms of で比較軸を限定。"
+          "contrast_ja": "be superior to は強い全般的評価になり得る。in terms of で比較軸を限定。",
+          "example_highlights": [
+            "have an advantage over"
+          ]
         },
         {
           "expression": "whereas ...",
           "meaning_ja": "一方で～",
           "example_en": "Internships expose students to real clients, whereas simulations allow them to make mistakes safely.",
           "example_ja": "インターンでは実際の顧客に接する一方、模擬演習では安全に失敗できます。",
-          "contrast_ja": "while も対比可能だが時間の意味もある。"
+          "contrast_ja": "while も対比可能だが時間の意味もある。",
+          "example_highlights": [
+            "whereas"
+          ]
         },
         {
           "expression": "offer greater flexibility than ...",
           "meaning_ja": "～より高い柔軟性を提供する",
           "example_en": "Online courses offer greater flexibility than fixed classroom schedules.",
           "example_ja": "オンライン授業は固定の授業日程より柔軟です。",
-          "contrast_ja": "more convenient は利便性全般、flexible は選択・変更の余地。"
+          "contrast_ja": "more convenient は利便性全般、flexible は選択・変更の余地。",
+          "example_highlights": [
+            "offer greater flexibility than"
+          ]
         }
       ]
     },
@@ -1006,21 +2454,30 @@
           "meaning_ja": "対象を絞った施策を導入する",
           "example_en": "Cities could introduce targeted measures to reduce food waste in restaurants.",
           "example_ja": "都市は飲食店の食品廃棄を減らすため対象を絞った施策を導入できます。",
-          "contrast_ja": "implement は実施、introduce は導入。"
+          "contrast_ja": "implement は実施、introduce は導入。",
+          "example_highlights": [
+            "introduce targeted measures"
+          ]
         },
         {
           "expression": "provide incentives for ...",
           "meaning_ja": "～への誘因を提供する",
           "example_en": "Universities could provide incentives for students to commute by bicycle.",
           "example_ja": "大学は自転車通学を促す誘因を設けられます。",
-          "contrast_ja": "require は義務化。incentives は自主的な行動を促す。"
+          "contrast_ja": "require は義務化。incentives は自主的な行動を促す。",
+          "example_highlights": [
+            "provide incentives for"
+          ]
         },
         {
           "expression": "phase in a policy",
           "meaning_ja": "段階的に政策を導入する",
           "example_en": "The government could phase in the new standards over three years.",
           "example_ja": "政府は新基準を3年かけて段階的に導入できます。",
-          "contrast_ja": "roll out は展開一般、phase in は段階導入。"
+          "contrast_ja": "roll out は展開一般、phase in は段階導入。",
+          "example_highlights": [
+            "phase in the new standards"
+          ]
         }
       ]
     },
@@ -1046,21 +2503,30 @@
           "meaning_ja": "～を犠牲にして得られる",
           "example_en": "Greater convenience may come at the expense of user privacy.",
           "example_ja": "利便性の向上は利用者のプライバシーを犠牲にする可能性があります。",
-          "contrast_ja": "in exchange for は意図的な交換、at the expense of は犠牲を強調。"
+          "contrast_ja": "in exchange for は意図的な交換、at the expense of は犠牲を強調。",
+          "example_highlights": [
+            "come at the expense of"
+          ]
         },
         {
           "expression": "one potential drawback is ...",
           "meaning_ja": "考えられる欠点の一つは～",
           "example_en": "One potential drawback is the exclusion of people without smartphones.",
           "example_ja": "考えられる欠点の一つはスマートフォンを持たない人が排除されることです。",
-          "contrast_ja": "disadvantage は広い不利、drawback は特定の選択肢の欠点。"
+          "contrast_ja": "disadvantage は広い不利、drawback は特定の選択肢の欠点。",
+          "example_highlights": [
+            "One potential drawback is"
+          ]
         },
         {
           "expression": "outweigh the drawbacks",
           "meaning_ja": "欠点を上回る",
           "example_en": "With adequate safeguards, the benefits could outweigh the drawbacks.",
           "example_ja": "十分な保護措置があれば、利点は欠点を上回り得ます。",
-          "contrast_ja": "offset は相殺、outweigh は重要性で上回る。"
+          "contrast_ja": "offset は相殺、outweigh は重要性で上回る。",
+          "example_highlights": [
+            "outweigh the drawbacks"
+          ]
         }
       ]
     },
@@ -1086,21 +2552,30 @@
           "meaning_ja": "～を優先する",
           "example_en": "The firm should give priority to retaining existing customers.",
           "example_ja": "企業は既存顧客の維持を優先すべきです。",
-          "contrast_ja": "focus on は注力、give priority to は順位を明示。"
+          "contrast_ja": "focus on は注力、give priority to は順位を明示。",
+          "example_highlights": [
+            "give priority to"
+          ]
         },
         {
           "expression": "address the most pressing need",
           "meaning_ja": "最も緊急性の高いニーズに対応する",
           "example_en": "The city should address the most pressing need before funding optional projects.",
           "example_ja": "市は任意の事業に資金を出す前に最も緊急性の高いニーズに対応すべきです。",
-          "contrast_ja": "important は重要、pressing は早急な対応が必要。"
+          "contrast_ja": "important は重要、pressing は早急な対応が必要。",
+          "example_highlights": [
+            "address the most pressing need"
+          ]
         },
         {
           "expression": "strike a balance between A and B",
           "meaning_ja": "AとBのバランスを取る",
           "example_en": "Managers must strike a balance between innovation and customer satisfaction.",
           "example_ja": "管理者は技術革新と顧客満足度のバランスを取る必要があります。",
-          "contrast_ja": "compromise は譲歩を含む。balance は両目標の調整。"
+          "contrast_ja": "compromise は譲歩を含む。balance は両目標の調整。",
+          "example_highlights": [
+            "strike a balance between innovation and customer satisfaction"
+          ]
         }
       ]
     },
@@ -1126,21 +2601,30 @@
           "meaning_ja": "～の一因となる",
           "example_en": "Remote work may contribute to a decline in demand for office space.",
           "example_ja": "リモート勤務はオフィス需要減少の一因となり得ます。",
-          "contrast_ja": "cause はより直接的な因果。contribute to は複数要因の一つ。"
+          "contrast_ja": "cause はより直接的な因果。contribute to は複数要因の一つ。",
+          "example_highlights": [
+            "contribute to"
+          ]
         },
         {
           "expression": "give rise to ...",
           "meaning_ja": "～を生じさせる",
           "example_en": "Poorly designed rules can give rise to unexpected conflicts.",
           "example_ja": "設計の悪い規則は予期せぬ対立を生じさせることがあります。",
-          "contrast_ja": "lead to は一般的。give rise to は問題や現象の発生に多い。"
+          "contrast_ja": "lead to は一般的。give rise to は問題や現象の発生に多い。",
+          "example_highlights": [
+            "give rise to"
+          ]
         },
         {
           "expression": "be attributable to ...",
           "meaning_ja": "～に起因する",
           "example_en": "Some of the change may be attributable to lower commuting costs.",
           "example_ja": "変化の一部は通勤費の低下に起因する可能性があります。",
-          "contrast_ja": "be associated with は関連にとどまり因果を断定しない。"
+          "contrast_ja": "be associated with は関連にとどまり因果を断定しない。",
+          "example_highlights": [
+            "be attributable to"
+          ]
         }
       ]
     },
@@ -1166,21 +2650,30 @@
           "meaning_ja": "～の根本原因に対処する",
           "example_en": "Building more affordable housing could address the root cause of overcrowding.",
           "example_ja": "手頃な住宅を増やせば過密の根本原因に対処できる可能性があります。",
-          "contrast_ja": "alleviate symptoms は症状を軽減、address root cause は原因へ対応。"
+          "contrast_ja": "alleviate symptoms は症状を軽減、address root cause は原因へ対応。",
+          "example_highlights": [
+            "address the root cause of"
+          ]
         },
         {
           "expression": "put measures in place",
           "meaning_ja": "対策を整備する",
           "example_en": "Teachers could put measures in place to ensure fair participation.",
           "example_ja": "教師は公平な参加を確保する対策を整備できます。",
-          "contrast_ja": "take measures は対策を講じる一般表現。"
+          "contrast_ja": "take measures は対策を講じる一般表現。",
+          "example_highlights": [
+            "put measures in place"
+          ]
         },
         {
           "expression": "remove barriers to ...",
           "meaning_ja": "～への障壁を取り除く",
           "example_en": "Flexible schedules can remove barriers to participation.",
           "example_ja": "柔軟な日程は参加への障壁を取り除けます。",
-          "contrast_ja": "reduce barriers は低減、remove は除去と強い。"
+          "contrast_ja": "reduce barriers は低減、remove は除去と強い。",
+          "example_highlights": [
+            "remove barriers to"
+          ]
         }
       ]
     },
@@ -1206,21 +2699,30 @@
           "meaning_ja": "～になる可能性が高い",
           "example_en": "Physical stores are likely to become more experience-oriented.",
           "example_ja": "実店舗は体験重視になる可能性が高いです。",
-          "contrast_ja": "will は強い予測、may は可能性を控えめに示す。"
+          "contrast_ja": "will は強い予測、may は可能性を控えめに示す。",
+          "example_highlights": [
+            "are likely to become"
+          ]
         },
         {
           "expression": "in the foreseeable future",
           "meaning_ja": "予見可能な将来に",
           "example_en": "Printed books will probably remain available in the foreseeable future.",
           "example_ja": "紙の本は予見可能な将来も入手できるでしょう。",
-          "contrast_ja": "eventually は最終的に、時期は不明。"
+          "contrast_ja": "eventually は最終的に、時期は不明。",
+          "example_highlights": [
+            "in the foreseeable future"
+          ]
         },
         {
           "expression": "provided that ...",
           "meaning_ja": "～という条件で",
           "example_en": "Online learning may expand, provided that students have reliable internet access.",
           "example_ja": "学生が安定したネット接続を利用できるなら、オンライン学習は拡大するかもしれません。",
-          "contrast_ja": "assuming that は仮定、provided that は条件を強調。"
+          "contrast_ja": "assuming that は仮定、provided that は条件を強調。",
+          "example_highlights": [
+            "provided that"
+          ]
         }
       ]
     },
@@ -1246,21 +2748,30 @@
           "meaning_ja": "倫理的懸念を生じさせる",
           "example_en": "Automated hiring may raise ethical concerns about discrimination.",
           "example_ja": "自動採用は差別に関する倫理的懸念を生じさせる可能性があります。",
-          "contrast_ja": "pose a risk は危険性。raise concerns は懸念の発生。"
+          "contrast_ja": "pose a risk は危険性。raise concerns は懸念の発生。",
+          "example_highlights": [
+            "raise ethical concerns"
+          ]
         },
         {
           "expression": "respect individual autonomy",
           "meaning_ja": "個人の自律性を尊重する",
           "example_en": "Public institutions should respect individual autonomy when collecting personal data.",
           "example_ja": "公的機関は個人データ収集時に個人の自律性を尊重すべきです。",
-          "contrast_ja": "protect privacy は私的情報、respect autonomy は自分で決める権利。"
+          "contrast_ja": "protect privacy は私的情報、respect autonomy は自分で決める権利。",
+          "example_highlights": [
+            "respect individual autonomy"
+          ]
         },
         {
           "expression": "hold institutions accountable for ...",
           "meaning_ja": "～について機関に説明責任を負わせる",
           "example_en": "Independent audits can help hold institutions accountable for automated decisions.",
           "example_ja": "独立監査は自動判断について機関に説明責任を負わせる助けになります。",
-          "contrast_ja": "responsible for は責任一般、accountable for は説明・結果への責任。"
+          "contrast_ja": "responsible for は責任一般、accountable for は説明・結果への責任。",
+          "example_highlights": [
+            "hold institutions accountable for"
+          ]
         }
       ]
     },
@@ -1286,21 +2797,30 @@
           "meaning_ja": "～に応じて資源を配分する",
           "example_en": "Universities should allocate resources according to demonstrated student needs.",
           "example_ja": "大学は確認された学生のニーズに応じ資源を配分すべきです。",
-          "contrast_ja": "distribute は分配一般、allocate は目的を意識した割り当て。"
+          "contrast_ja": "distribute は分配一般、allocate は目的を意識した割り当て。",
+          "example_highlights": [
+            "allocate resources according to"
+          ]
         },
         {
           "expression": "yield the greatest return",
           "meaning_ja": "最大の効果・収益を生む",
           "example_en": "The investment should yield the greatest return in terms of student well-being.",
           "example_ja": "投資は学生の幸福の点で最大の効果を生むべきです。",
-          "contrast_ja": "return は金銭以外の効果にも使えるが比較基準を明示する。"
+          "contrast_ja": "return は金銭以外の効果にも使えるが比較基準を明示する。",
+          "example_highlights": [
+            "yield the greatest return"
+          ]
         },
         {
           "expression": "weigh the opportunity cost",
           "meaning_ja": "機会費用を比較検討する",
           "example_en": "Decision-makers should weigh the opportunity cost of expanding sports facilities.",
           "example_ja": "意思決定者はスポーツ施設拡張の機会費用を比較検討すべきです。",
-          "contrast_ja": "financial cost は直接支出、opportunity cost は選ばなかった代替案の価値。"
+          "contrast_ja": "financial cost は直接支出、opportunity cost は選ばなかった代替案の価値。",
+          "example_highlights": [
+            "weigh the opportunity cost"
+          ]
         }
       ]
     },
@@ -1326,21 +2846,30 @@
           "meaning_ja": "～である限りXに賛成する",
           "example_en": "I would support recording lectures as long as students' privacy is protected.",
           "example_ja": "学生のプライバシーが保護される限り、講義の録画に賛成です。",
-          "contrast_ja": "only if は必要条件をより強く示す。"
+          "contrast_ja": "only if は必要条件をより強く示す。",
+          "example_highlights": [
+            "I would support recording lectures as long as"
+          ]
         },
         {
           "expression": "make exceptions for ...",
           "meaning_ja": "～について例外を認める",
           "example_en": "The policy should make exceptions for students with medical needs.",
           "example_ja": "制度は医療上の必要がある学生に例外を認めるべきです。",
-          "contrast_ja": "exempt A from B は義務から免除する。"
+          "contrast_ja": "exempt A from B は義務から免除する。",
+          "example_highlights": [
+            "make exceptions for"
+          ]
         },
         {
           "expression": "be subject to certain safeguards",
           "meaning_ja": "一定の保護措置を条件とする",
           "example_en": "The use of AI in education should be subject to certain safeguards.",
           "example_ja": "教育でのAI利用には一定の保護措置を条件とすべきです。",
-          "contrast_ja": "depend on は依存、subject to は規則・条件に従う。"
+          "contrast_ja": "depend on は依存、subject to は規則・条件に従う。",
+          "example_highlights": [
+            "be subject to certain safeguards"
+          ]
         }
       ]
     },
@@ -1366,21 +2895,30 @@
           "meaning_ja": "学生の視点から",
           "example_en": "From a student's perspective, flexible deadlines can reduce stress.",
           "example_ja": "学生の視点からは、柔軟な締切はストレスを軽減し得ます。",
-          "contrast_ja": "in my view は自分の意見、from X's perspective は立場の分析。"
+          "contrast_ja": "in my view は自分の意見、from X's perspective は立場の分析。",
+          "example_highlights": [
+            "From a student's perspective"
+          ]
         },
         {
           "expression": "take competing interests into account",
           "meaning_ja": "相反する利害を考慮する",
           "example_en": "Administrators need to take competing interests into account.",
           "example_ja": "管理者は相反する利害を考慮する必要があります。",
-          "contrast_ja": "care about は関心を持つ、take into account は判断材料にする。"
+          "contrast_ja": "care about は関心を持つ、take into account は判断材料にする。",
+          "example_highlights": [
+            "take competing interests into account"
+          ]
         },
         {
           "expression": "avoid a one-size-fits-all approach",
           "meaning_ja": "画一的な方法を避ける",
           "example_en": "Universities should avoid a one-size-fits-all approach to student support.",
           "example_ja": "大学は学生支援に画一的な方法を取るべきではありません。",
-          "contrast_ja": "standardized は標準化一般、one-size-fits-all は個別事情を無視する含意。"
+          "contrast_ja": "standardized は標準化一般、one-size-fits-all は個別事情を無視する含意。",
+          "example_highlights": [
+            "avoid a one-size-fits-all approach"
+          ]
         }
       ]
     },
@@ -1406,21 +2944,30 @@
           "meaning_ja": "～する傾向があります",
           "example_en": "I tend to review my notes on the train.",
           "example_ja": "電車でノートを見直すことが多いです。",
-          "contrast_ja": "I usually は頻度、tend to は傾向。"
+          "contrast_ja": "I usually は頻度、tend to は傾向。",
+          "example_highlights": [
+            "I tend to"
+          ]
         },
         {
           "expression": "make a point of doing ...",
           "meaning_ja": "意識して必ず～する",
           "example_en": "I make a point of taking a short walk every afternoon.",
           "example_ja": "毎日午後には意識して短い散歩をします。",
-          "contrast_ja": "try to は努力、make a point of は意識的な習慣。"
+          "contrast_ja": "try to は努力、make a point of は意識的な習慣。",
+          "example_highlights": [
+            "make a point of taking"
+          ]
         },
         {
           "expression": "whenever I get the chance",
           "meaning_ja": "機会があるたびに",
           "example_en": "I visit local museums whenever I get the chance.",
           "example_ja": "機会があるたび地元の博物館を訪れます。",
-          "contrast_ja": "as often as possible は頻度最大化を強調。"
+          "contrast_ja": "as often as possible は頻度最大化を強調。",
+          "example_highlights": [
+            "whenever I get the chance"
+          ]
         }
       ]
     },
@@ -1446,21 +2993,30 @@
           "meaning_ja": "印象的な経験の一つは～",
           "example_en": "One memorable experience was organizing a charity event with my classmates.",
           "example_ja": "印象的な経験は同級生と慈善イベントを企画したことです。",
-          "contrast_ja": "I remember ... は記憶の説明。memorable は印象深さを強調。"
+          "contrast_ja": "I remember ... は記憶の説明。memorable は印象深さを強調。",
+          "example_highlights": [
+            "One memorable experience was"
+          ]
         },
         {
           "expression": "I ended up doing ...",
           "meaning_ja": "結局～することになった",
           "example_en": "I ended up taking the lead when our original organizer was unavailable.",
           "example_ja": "当初の担当者が不在で、結局私が主導することになりました。",
-          "contrast_ja": "decided to は意図的決定、ended up は最終的な成り行き。"
+          "contrast_ja": "decided to は意図的決定、ended up は最終的な成り行き。",
+          "example_highlights": [
+            "I ended up taking"
+          ]
         },
         {
           "expression": "Looking back, ...",
           "meaning_ja": "振り返ってみると～",
           "example_en": "Looking back, I learned more from the mistakes than from the successes.",
           "example_ja": "振り返ると、成功より失敗から多くを学びました。",
-          "contrast_ja": "At the time は当時の認識、looking back は現在の振り返り。"
+          "contrast_ja": "At the time は当時の認識、looking back は現在の振り返り。",
+          "example_highlights": [
+            "Looking back"
+          ]
         }
       ]
     },
@@ -1486,21 +3042,30 @@
           "meaning_ja": "～よりもむしろ～したい",
           "example_en": "I'd rather take the train than drive in heavy traffic.",
           "example_ja": "渋滞の中で運転するより電車に乗りたいです。",
-          "contrast_ja": "I prefer は一般的な好み。I'd rather は具体的な選択にも向く。"
+          "contrast_ja": "I prefer は一般的な好み。I'd rather は具体的な選択にも向く。",
+          "example_highlights": [
+            "I'd rather"
+          ]
         },
         {
           "expression": "I'm more drawn to ...",
           "meaning_ja": "～により魅力を感じる",
           "example_en": "I'm more drawn to documentaries than action films.",
           "example_ja": "アクション映画よりドキュメンタリーに魅力を感じます。",
-          "contrast_ja": "I'm interested in は関心、drawn to は自然に惹かれる感じ。"
+          "contrast_ja": "I'm interested in は関心、drawn to は自然に惹かれる感じ。",
+          "example_highlights": [
+            "I'm more drawn to"
+          ]
         },
         {
           "expression": "It suits my lifestyle.",
           "meaning_ja": "自分の生活様式に合う",
           "example_en": "Studying in the morning suits my lifestyle because I work in the evenings.",
           "example_ja": "夕方に仕事をするので、朝の学習は自分の生活に合います。",
-          "contrast_ja": "fit は物理的適合にも使用、suit は都合や好みに合う。"
+          "contrast_ja": "fit は物理的適合にも使用、suit は都合や好みに合う。",
+          "example_highlights": [
+            "suits my lifestyle"
+          ]
         }
       ]
     },
@@ -1526,21 +3091,30 @@
           "meaning_ja": "際立っているのは～",
           "example_en": "What stands out is the quiet atmosphere of the reading room.",
           "example_ja": "際立っているのは閲覧室の静かな雰囲気です。",
-          "contrast_ja": "What I like は好み、what stands out は特徴。"
+          "contrast_ja": "What I like は好み、what stands out は特徴。",
+          "example_highlights": [
+            "What stands out is"
+          ]
         },
         {
           "expression": "have a welcoming atmosphere",
           "meaning_ja": "居心地の良い雰囲気がある",
           "example_en": "Our local library has a welcoming atmosphere, especially for newcomers.",
           "example_ja": "地元の図書館は特に初めての人にも居心地の良い雰囲気があります。",
-          "contrast_ja": "comfortable は快適、welcoming は受け入れられている感覚。"
+          "contrast_ja": "comfortable は快適、welcoming は受け入れられている感覚。",
+          "example_highlights": [
+            "has a welcoming atmosphere"
+          ]
         },
         {
           "expression": "be particularly memorable for ...",
           "meaning_ja": "～の点で特に印象的だ",
           "example_en": "The festival was particularly memorable for its live music.",
           "example_ja": "祭りは生演奏の点で特に印象的でした。",
-          "contrast_ja": "famous for は一般的な知名度、memorable は記憶に残ること。"
+          "contrast_ja": "famous for は一般的な知名度、memorable は記憶に残ること。",
+          "example_highlights": [
+            "was particularly memorable for"
+          ]
         }
       ]
     },
@@ -1566,21 +3140,30 @@
           "meaning_ja": "私を動かすのは～",
           "example_en": "What drives me is the feeling that I'm making progress.",
           "example_ja": "私を動かすのは進歩しているという感覚です。",
-          "contrast_ja": "motivate は中立、drive は強い内的動機。"
+          "contrast_ja": "motivate は中立、drive は強い内的動機。",
+          "example_highlights": [
+            "What drives me is"
+          ]
         },
         {
           "expression": "get a sense of accomplishment",
           "meaning_ja": "達成感を得る",
           "example_en": "I get a sense of accomplishment when I finish a difficult task.",
           "example_ja": "難しい課題を終えると達成感を得ます。",
-          "contrast_ja": "satisfaction は満足一般、accomplishment は達成の満足。"
+          "contrast_ja": "satisfaction は満足一般、accomplishment は達成の満足。",
+          "example_highlights": [
+            "get a sense of accomplishment"
+          ]
         },
         {
           "expression": "be inspired by ...",
           "meaning_ja": "～に刺激を受ける",
           "example_en": "I was inspired by a teacher who encouraged independent thinking.",
           "example_ja": "自立的思考を促してくれた教師に刺激を受けました。",
-          "contrast_ja": "be influenced by は影響一般、inspired は意欲を喚起。"
+          "contrast_ja": "be influenced by は影響一般、inspired は意欲を喚起。",
+          "example_highlights": [
+            "was inspired by"
+          ]
         }
       ]
     },
@@ -1606,21 +3189,30 @@
           "meaning_ja": "機会があれば～したい",
           "example_en": "If I had the opportunity, I'd volunteer at an animal shelter.",
           "example_ja": "機会があれば動物保護施設でボランティアをしたいです。",
-          "contrast_ja": "If I get the chance, I'll は現実的な未来条件。"
+          "contrast_ja": "If I get the chance, I'll は現実的な未来条件。",
+          "example_highlights": [
+            "If I had the opportunity, I'd"
+          ]
         },
         {
           "expression": "I'd probably opt for ...",
           "meaning_ja": "おそらく～を選びます",
           "example_en": "I'd probably opt for a smaller city with good public transportation.",
           "example_ja": "おそらく公共交通の充実した小都市を選びます。",
-          "contrast_ja": "choose は一般的、opt for は選択肢から選ぶ。"
+          "contrast_ja": "choose は一般的、opt for は選択肢から選ぶ。",
+          "example_highlights": [
+            "I'd probably opt for"
+          ]
         },
         {
           "expression": "Given the choice, ...",
           "meaning_ja": "選べるとしたら～",
           "example_en": "Given the choice, I'd spend the summer learning a new language.",
           "example_ja": "選べるとしたら、夏は新しい言語の学習に充てます。",
-          "contrast_ja": "If possible は実現可能性、given the choice は選択権を前提。"
+          "contrast_ja": "If possible は実現可能性、given the choice は選択権を前提。",
+          "example_highlights": [
+            "Given the choice"
+          ]
         }
       ]
     },
@@ -1646,21 +3238,30 @@
           "meaning_ja": "～と比べると",
           "example_en": "Compared with five years ago, I rely much more on digital maps.",
           "example_ja": "5年前と比べ、デジタル地図にずっと頼るようになりました。",
-          "contrast_ja": "unlike は違いを強く示す。compared with は比較一般。"
+          "contrast_ja": "unlike は違いを強く示す。compared with は比較一般。",
+          "example_highlights": [
+            "Compared with"
+          ]
         },
         {
           "expression": "The biggest difference is ...",
           "meaning_ja": "最大の違いは～",
           "example_en": "The biggest difference is that online shopping is available around the clock.",
           "example_ja": "最大の違いはオンライン買い物が24時間利用できることです。",
-          "contrast_ja": "main advantage は利点、difference は中立的な差。"
+          "contrast_ja": "main advantage は利点、difference は中立的な差。",
+          "example_highlights": [
+            "The biggest difference is"
+          ]
         },
         {
           "expression": "I've gradually shifted from A to B.",
           "meaning_ja": "徐々にAからBに移行した",
           "example_en": "I've gradually shifted from printed newspapers to digital subscriptions.",
           "example_ja": "紙の新聞からデジタル購読へ徐々に移行しました。",
-          "contrast_ja": "switch は切り替え、shift は徐々に起こる変化にも適する。"
+          "contrast_ja": "switch は切り替え、shift は徐々に起こる変化にも適する。",
+          "example_highlights": [
+            "I've gradually shifted from printed newspapers to digital subscriptions"
+          ]
         }
       ]
     },
@@ -1686,21 +3287,30 @@
           "meaning_ja": "私としては～",
           "example_en": "As far as I'm concerned, teamwork is just as important as individual ability.",
           "example_ja": "私としてはチームワークも個人の能力と同じくらい重要です。",
-          "contrast_ja": "In my opinion は中立、as far as I'm concerned は個人的立場を強調。"
+          "contrast_ja": "In my opinion は中立、as far as I'm concerned は個人的立場を強調。",
+          "example_highlights": [
+            "As far as I'm concerned"
+          ]
         },
         {
           "expression": "I can see why ..., but ...",
           "meaning_ja": "～の理由は分かるが～",
           "example_en": "I can see why some people avoid social media, but it can be useful for keeping in touch.",
           "example_ja": "SNSを避ける理由は分かりますが、連絡を取り合うには役立ちます。",
-          "contrast_ja": "I disagree は直接的。相手の視点を認めて対比する表現。"
+          "contrast_ja": "I disagree は直接的。相手の視点を認めて対比する表現。",
+          "example_highlights": [
+            "I can see why"
+          ]
         },
         {
           "expression": "I wouldn't necessarily say that ...",
           "meaning_ja": "必ずしも～とは言わない",
           "example_en": "I wouldn't necessarily say that working from home is better for everyone.",
           "example_ja": "在宅勤務が必ずしも全員に良いとは思いません。",
-          "contrast_ja": "I don't think は一般的な否定。not necessarily は全面否定を避ける。"
+          "contrast_ja": "I don't think は一般的な否定。not necessarily は全面否定を避ける。",
+          "example_highlights": [
+            "I wouldn't necessarily say that"
+          ]
         }
       ]
     },
@@ -1726,21 +3336,30 @@
           "meaning_ja": "人々を結びつける",
           "example_en": "Community events can bring people together across age groups.",
           "example_ja": "地域イベントは世代を超えて人々を結びつけます。",
-          "contrast_ja": "unite はより強い団結。bring together は交流も含む。"
+          "contrast_ja": "unite はより強い団結。bring together は交流も含む。",
+          "example_highlights": [
+            "bring people together"
+          ]
         },
         {
           "expression": "have a knock-on effect on ...",
           "meaning_ja": "～に波及効果がある",
           "example_en": "Better transport can have a knock-on effect on local businesses.",
           "example_ja": "交通改善は地域企業にも波及効果をもたらし得ます。",
-          "contrast_ja": "direct effect は直接的。knock-on は連鎖的で会話にも自然。"
+          "contrast_ja": "direct effect は直接的。knock-on は連鎖的で会話にも自然。",
+          "example_highlights": [
+            "have a knock-on effect on"
+          ]
         },
         {
           "expression": "make a difference to ...",
           "meaning_ja": "～に実質的な違いをもたらす",
           "example_en": "Even small donations can make a difference to families in need.",
           "example_ja": "少額の寄付でも困窮家庭に実質的な助けとなり得ます。",
-          "contrast_ja": "change は変化一般、make a difference は有意義な影響。"
+          "contrast_ja": "change は変化一般、make a difference は有意義な影響。",
+          "example_highlights": [
+            "make a difference to"
+          ]
         }
       ]
     },
@@ -1766,21 +3385,30 @@
           "meaning_ja": "最初の一歩は～することだと思う",
           "example_en": "I think the first step would be to improve bus services in smaller towns.",
           "example_ja": "最初の一歩は小都市のバスサービス改善だと思います。",
-          "contrast_ja": "should は直接的提案、would be to は段階を提案する柔らかい言い方。"
+          "contrast_ja": "should は直接的提案、would be to は段階を提案する柔らかい言い方。",
+          "example_highlights": [
+            "I think the first step would be to"
+          ]
         },
         {
           "expression": "make it easier for people to ...",
           "meaning_ja": "人々が～しやすくする",
           "example_en": "Cities could make it easier for people to recycle household waste.",
           "example_ja": "都市は家庭ごみをリサイクルしやすくできます。",
-          "contrast_ja": "enable は可能にする、make it easier は障壁の軽減。"
+          "contrast_ja": "enable は可能にする、make it easier は障壁の軽減。",
+          "example_highlights": [
+            "make it easier for people to"
+          ]
         },
         {
           "expression": "There should be more support for ...",
           "meaning_ja": "～への支援を増やすべきだ",
           "example_en": "There should be more support for students who cannot afford textbooks.",
           "example_ja": "教科書を購入できない学生への支援を増やすべきです。",
-          "contrast_ja": "must provide はより強い義務、should は提案。"
+          "contrast_ja": "must provide はより強い義務、should は提案。",
+          "example_highlights": [
+            "There should be more support for"
+          ]
         }
       ]
     },
@@ -1806,21 +3434,30 @@
           "meaning_ja": "～しても驚かない",
           "example_en": "I wouldn't be surprised if more people chose electric bicycles in the future.",
           "example_ja": "将来電動自転車を選ぶ人が増えても驚きません。",
-          "contrast_ja": "I expect はより明示的な予想。wouldn't be surprised は控えめな可能性。"
+          "contrast_ja": "I expect はより明示的な予想。wouldn't be surprised は控えめな可能性。",
+          "example_highlights": [
+            "I wouldn't be surprised if"
+          ]
         },
         {
           "expression": "I can imagine ... becoming ...",
           "meaning_ja": "～が…になることが想像できる",
           "example_en": "I can imagine remote consultations becoming more common.",
           "example_ja": "遠隔診療がより一般的になることが想像できます。",
-          "contrast_ja": "predict は予測を強調、imagine は可能なシナリオ。"
+          "contrast_ja": "predict は予測を強調、imagine は可能なシナリオ。",
+          "example_highlights": [
+            "I can imagine"
+          ]
         },
         {
           "expression": "It's hard to say for sure.",
           "meaning_ja": "確かなことは言いにくい",
           "example_en": "It's hard to say for sure, but I think printed books will remain popular.",
           "example_ja": "確かなことは言いにくいですが、紙の本は人気を保つと思います。",
-          "contrast_ja": "I have no idea は全く分からない。hard to say for sure は不確実性を示す。"
+          "contrast_ja": "I have no idea は全く分からない。hard to say for sure は不確実性を示す。",
+          "example_highlights": [
+            "It's hard to say for sure"
+          ]
         }
       ]
     },
@@ -1846,21 +3483,30 @@
           "meaning_ja": "私なら～するよう助言します",
           "example_en": "My advice would be to start with a small, achievable goal.",
           "example_ja": "私なら小さく達成可能な目標から始めるよう助言します。",
-          "contrast_ja": "You must は強い命令。my advice would be は柔らかい提案。"
+          "contrast_ja": "You must は強い命令。my advice would be は柔らかい提案。",
+          "example_highlights": [
+            "My advice would be to"
+          ]
         },
         {
           "expression": "It might be worth doing ...",
           "meaning_ja": "～する価値があるかもしれない",
           "example_en": "It might be worth trying a different study routine for a week.",
           "example_ja": "1週間別の学習習慣を試す価値があるかもしれません。",
-          "contrast_ja": "should try は直接的。worth + 動名詞。"
+          "contrast_ja": "should try は直接的。worth + 動名詞。",
+          "example_highlights": [
+            "It might be worth trying"
+          ]
         },
         {
           "expression": "Don't be afraid to ...",
           "meaning_ja": "恐れずに～してみて",
           "example_en": "Don't be afraid to ask for feedback from your classmates.",
           "example_ja": "恐れずに同級生からフィードバックを求めてください。",
-          "contrast_ja": "feel free to は許可・気軽さ、don't be afraid は不安を和らげる。"
+          "contrast_ja": "feel free to は許可・気軽さ、don't be afraid は不安を和らげる。",
+          "example_highlights": [
+            "Don't be afraid to"
+          ]
         }
       ]
     },
@@ -1888,21 +3534,30 @@
           "meaning_ja": "理論と実践の隔たりを埋める",
           "example_en": "Internships help bridge the gap between theory and practice.",
           "example_ja": "インターンは理論と実践の隔たりを埋める助けになります。",
-          "contrast_ja": "apply theory は理論を応用、bridge the gap は隔たりの解消。"
+          "contrast_ja": "apply theory は理論を応用、bridge the gap は隔たりの解消。",
+          "example_highlights": [
+            "bridge the gap between theory and practice"
+          ]
         },
         {
           "expression": "develop transferable skills",
           "meaning_ja": "汎用的な能力を養う",
           "example_en": "Group projects can help students develop transferable skills.",
           "example_ja": "グループ課題は学生が汎用的な能力を養う助けになります。",
-          "contrast_ja": "technical skills は専門技能、transferable skills は他の場面でも使える能力。"
+          "contrast_ja": "technical skills は専門技能、transferable skills は他の場面でも使える能力。",
+          "example_highlights": [
+            "develop transferable skills"
+          ]
         },
         {
           "expression": "receive constructive feedback",
           "meaning_ja": "建設的なフィードバックを受ける",
           "example_en": "Students learn more effectively when they receive constructive feedback.",
           "example_ja": "学生は建設的なフィードバックを受けるとより効果的に学べます。",
-          "contrast_ja": "criticism は批判、constructive feedback は改善につながる助言。"
+          "contrast_ja": "criticism は批判、constructive feedback は改善につながる助言。",
+          "example_highlights": [
+            "receive constructive feedback"
+          ]
         }
       ]
     },
@@ -1930,21 +3585,30 @@
           "meaning_ja": "キャリアを発展させる",
           "example_en": "Professional training can help employees advance their careers.",
           "example_ja": "職業研修は従業員のキャリア発展に役立ちます。",
-          "contrast_ja": "get promoted は昇進に限定、advance は広い成長。"
+          "contrast_ja": "get promoted は昇進に限定、advance は広い成長。",
+          "example_highlights": [
+            "advance their careers"
+          ]
         },
         {
           "expression": "maintain a healthy work-life balance",
           "meaning_ja": "健全な仕事と生活のバランスを保つ",
           "example_en": "Flexible hours help employees maintain a healthy work-life balance.",
           "example_ja": "柔軟な勤務時間は従業員の仕事と生活のバランス維持に役立ちます。",
-          "contrast_ja": "reduce workload は業務量低減、balance は生活全体との両立。"
+          "contrast_ja": "reduce workload は業務量低減、balance は生活全体との両立。",
+          "example_highlights": [
+            "maintain a healthy work-life balance"
+          ]
         },
         {
           "expression": "take on additional responsibilities",
           "meaning_ja": "追加の責任を引き受ける",
           "example_en": "I took on additional responsibilities when my colleague was away.",
           "example_ja": "同僚が不在の際、追加の責任を引き受けました。",
-          "contrast_ja": "be responsible for は担当、take on は新しく引き受ける。"
+          "contrast_ja": "be responsible for は担当、take on は新しく引き受ける。",
+          "example_highlights": [
+            "took on additional responsibilities"
+          ]
         }
       ]
     },
@@ -1972,21 +3636,30 @@
           "meaning_ja": "運営費用を削減する",
           "example_en": "Digital tools can help small firms reduce operating costs.",
           "example_ja": "デジタルツールは小規模企業の運営費削減に役立ちます。",
-          "contrast_ja": "cut spending は支出削減一般、operating costs は運営費。"
+          "contrast_ja": "cut spending は支出削減一般、operating costs は運営費。",
+          "example_highlights": [
+            "reduce operating costs"
+          ]
         },
         {
           "expression": "build customer loyalty",
           "meaning_ja": "顧客ロイヤルティを築く",
           "example_en": "Reliable service helps companies build customer loyalty.",
           "example_ja": "信頼できるサービスは顧客ロイヤルティを築きます。",
-          "contrast_ja": "customer satisfaction は満足、loyalty は継続的な支持。"
+          "contrast_ja": "customer satisfaction は満足、loyalty は継続的な支持。",
+          "example_highlights": [
+            "build customer loyalty"
+          ]
         },
         {
           "expression": "respond to changing consumer demand",
           "meaning_ja": "変化する消費者需要に対応する",
           "example_en": "Local shops must respond to changing consumer demand.",
           "example_ja": "地元商店は変化する消費者需要に対応する必要があります。",
-          "contrast_ja": "demand for + 商品。respond to は変化への対応。"
+          "contrast_ja": "demand for + 商品。respond to は変化への対応。",
+          "example_highlights": [
+            "respond to changing consumer demand"
+          ]
         }
       ]
     },
@@ -2014,21 +3687,30 @@
           "meaning_ja": "反復作業を自動化する",
           "example_en": "AI can automate repetitive tasks and free up employees' time.",
           "example_ja": "AIは反復作業を自動化し、従業員の時間を生み出せます。",
-          "contrast_ja": "digitize はデジタル化、automate は自動実行。"
+          "contrast_ja": "digitize はデジタル化、automate は自動実行。",
+          "example_highlights": [
+            "automate repetitive tasks"
+          ]
         },
         {
           "expression": "keep up with technological advances",
           "meaning_ja": "技術進歩についていく",
           "example_en": "Workers need training to keep up with technological advances.",
           "example_ja": "労働者は技術進歩についていくため研修が必要です。",
-          "contrast_ja": "adapt to は変化に適応、keep up with は遅れずについていく。"
+          "contrast_ja": "adapt to は変化に適応、keep up with は遅れずについていく。",
+          "example_highlights": [
+            "keep up with technological advances"
+          ]
         },
         {
           "expression": "protect sensitive personal data",
           "meaning_ja": "機微な個人データを保護する",
           "example_en": "Developers should take steps to protect sensitive personal data.",
           "example_ja": "開発者は機微な個人データを保護する対策を講じるべきです。",
-          "contrast_ja": "secure data は安全確保、protect privacy は私生活・情報の権利も含む。"
+          "contrast_ja": "secure data は安全確保、protect privacy は私生活・情報の権利も含む。",
+          "example_highlights": [
+            "protect sensitive personal data"
+          ]
         }
       ]
     },
@@ -2056,21 +3738,30 @@
           "meaning_ja": "地域の一体感を育む",
           "example_en": "Shared public spaces can foster a sense of community.",
           "example_ja": "共有公共空間は地域の一体感を育めます。",
-          "contrast_ja": "build relationships は関係構築、foster は徐々に育む。"
+          "contrast_ja": "build relationships は関係構築、foster は徐々に育む。",
+          "example_highlights": [
+            "foster a sense of community"
+          ]
         },
         {
           "expression": "promote social inclusion",
           "meaning_ja": "社会的包摂を促進する",
           "example_en": "Affordable programs can promote social inclusion.",
           "example_ja": "手頃なプログラムは社会的包摂を促進できます。",
-          "contrast_ja": "integration は統合、inclusion は参加・受容を重視。"
+          "contrast_ja": "integration は統合、inclusion は参加・受容を重視。",
+          "example_highlights": [
+            "promote social inclusion"
+          ]
         },
         {
           "expression": "engage in community service",
           "meaning_ja": "地域奉仕活動に参加する",
           "example_en": "Many students engage in community service during their free time.",
           "example_ja": "多くの学生は余暇に地域奉仕活動に参加します。",
-          "contrast_ja": "volunteer は自発的奉仕、community service は活動内容を指す。"
+          "contrast_ja": "volunteer は自発的奉仕、community service は活動内容を指す。",
+          "example_highlights": [
+            "engage in community service"
+          ]
         }
       ]
     },
@@ -2098,21 +3789,30 @@
           "meaning_ja": "炭素排出負荷を減らす",
           "example_en": "Taking public transport can help people reduce their carbon footprint.",
           "example_ja": "公共交通利用は個人の炭素排出負荷削減に役立ちます。",
-          "contrast_ja": "reduce emissions は排出削減一般、footprint は活動に帰属する負荷。"
+          "contrast_ja": "reduce emissions は排出削減一般、footprint は活動に帰属する負荷。",
+          "example_highlights": [
+            "reduce their carbon footprint"
+          ]
         },
         {
           "expression": "conserve natural resources",
           "meaning_ja": "天然資源を保全する",
           "example_en": "Repairing appliances helps conserve natural resources.",
           "example_ja": "家電を修理することは天然資源保全に役立ちます。",
-          "contrast_ja": "preserve は現状保護、conserve は節約・保全。"
+          "contrast_ja": "preserve は現状保護、conserve は節約・保全。",
+          "example_highlights": [
+            "conserve natural resources"
+          ]
         },
         {
           "expression": "shift toward renewable energy",
           "meaning_ja": "再生可能エネルギーへ移行する",
           "example_en": "The city could shift toward renewable energy for public buildings.",
           "example_ja": "市は公共施設で再生可能エネルギーへ移行できます。",
-          "contrast_ja": "switch to は切替、shift toward は漸進的移行。"
+          "contrast_ja": "switch to は切替、shift toward は漸進的移行。",
+          "example_highlights": [
+            "shift toward renewable energy"
+          ]
         }
       ]
     },
@@ -2140,21 +3840,30 @@
           "meaning_ja": "バランスの取れた食生活を維持する",
           "example_en": "Cooking at home makes it easier to maintain a balanced diet.",
           "example_ja": "自炊するとバランスの取れた食生活を維持しやすくなります。",
-          "contrast_ja": "eat healthily は一般的、balanced diet は栄養のバランス。"
+          "contrast_ja": "eat healthily は一般的、balanced diet は栄養のバランス。",
+          "example_highlights": [
+            "maintain a balanced diet"
+          ]
         },
         {
           "expression": "incorporate exercise into one's routine",
           "meaning_ja": "運動を日課に取り入れる",
           "example_en": "I try to incorporate exercise into my daily routine.",
           "example_ja": "運動を日課に取り入れるようにしています。",
-          "contrast_ja": "work out は運動する、incorporate は習慣への組み込み。"
+          "contrast_ja": "work out は運動する、incorporate は習慣への組み込み。",
+          "example_highlights": [
+            "incorporate exercise into my daily routine"
+          ]
         },
         {
           "expression": "alleviate stress",
           "meaning_ja": "ストレスを軽減する",
           "example_en": "Regular breaks can help alleviate stress during exam periods.",
           "example_ja": "定期的な休憩は試験期間のストレス軽減に役立ちます。",
-          "contrast_ja": "eliminate は完全除去、alleviate は緩和。"
+          "contrast_ja": "eliminate は完全除去、alleviate は緩和。",
+          "example_highlights": [
+            "alleviate stress"
+          ]
         }
       ]
     },
@@ -2182,21 +3891,30 @@
           "meaning_ja": "文化遺産を保存する",
           "example_en": "Local festivals can help preserve cultural heritage.",
           "example_ja": "地域の祭りは文化遺産保存に役立ちます。",
-          "contrast_ja": "maintain traditions は伝統の継続、preserve heritage は遺産の保存。"
+          "contrast_ja": "maintain traditions は伝統の継続、preserve heritage は遺産の保存。",
+          "example_highlights": [
+            "preserve cultural heritage"
+          ]
         },
         {
           "expression": "be exposed to different perspectives",
           "meaning_ja": "異なる視点に触れる",
           "example_en": "Reading fiction allows us to be exposed to different perspectives.",
           "example_ja": "小説を読むと異なる視点に触れられます。",
-          "contrast_ja": "learn about は知識獲得、be exposed to は接触。"
+          "contrast_ja": "learn about は知識獲得、be exposed to は接触。",
+          "example_highlights": [
+            "be exposed to different perspectives"
+          ]
         },
         {
           "expression": "appreciate artistic expression",
           "meaning_ja": "芸術的表現を味わい理解する",
           "example_en": "Visiting galleries helps students appreciate artistic expression.",
           "example_ja": "美術館訪問は学生が芸術的表現を味わう助けになります。",
-          "contrast_ja": "like は好み、appreciate は価値への理解も含む。"
+          "contrast_ja": "like は好み、appreciate は価値への理解も含む。",
+          "example_highlights": [
+            "appreciate artistic expression"
+          ]
         }
       ]
     },
@@ -2224,21 +3942,30 @@
           "meaning_ja": "公共交通に頼る",
           "example_en": "I rely on public transportation for my daily commute.",
           "example_ja": "毎日の通勤は公共交通に頼っています。",
-          "contrast_ja": "use は利用、rely on は依存。"
+          "contrast_ja": "use は利用、rely on は依存。",
+          "example_highlights": [
+            "rely on public transportation"
+          ]
         },
         {
           "expression": "reduce traffic congestion",
           "meaning_ja": "交通渋滞を減らす",
           "example_en": "More reliable buses could reduce traffic congestion.",
           "example_ja": "信頼性の高いバスは交通渋滞を減らせる可能性があります。",
-          "contrast_ja": "traffic は交通量一般、congestion は混雑。"
+          "contrast_ja": "traffic は交通量一般、congestion は混雑。",
+          "example_highlights": [
+            "reduce traffic congestion"
+          ]
         },
         {
           "expression": "explore a destination at one's own pace",
           "meaning_ja": "自分のペースで旅行先を探索する",
           "example_en": "I prefer independent trips because I can explore a destination at my own pace.",
           "example_ja": "自分のペースで旅行先を探索できるので個人旅行を好みます。",
-          "contrast_ja": "sightsee は観光名所を見る、explore は幅広い探索。"
+          "contrast_ja": "sightsee は観光名所を見る、explore は幅広い探索。",
+          "example_highlights": [
+            "explore a destination at my own pace"
+          ]
         }
       ]
     },
@@ -2266,21 +3993,30 @@
           "meaning_ja": "達成可能な目標を設定する",
           "example_en": "I set achievable goals to stay motivated.",
           "example_ja": "意欲を維持するため達成可能な目標を設定します。",
-          "contrast_ja": "ambitious は野心的、achievable は実現可能。"
+          "contrast_ja": "ambitious は野心的、achievable は実現可能。",
+          "example_highlights": [
+            "set achievable goals"
+          ]
         },
         {
           "expression": "step outside one's comfort zone",
           "meaning_ja": "慣れた安心領域から踏み出す",
           "example_en": "Studying abroad helped me step outside my comfort zone.",
           "example_ja": "留学は慣れた安心領域から踏み出す助けになりました。",
-          "contrast_ja": "take a risk は危険を引き受ける、comfort zone は心理的な慣れ。"
+          "contrast_ja": "take a risk は危険を引き受ける、comfort zone は心理的な慣れ。",
+          "example_highlights": [
+            "step outside my comfort zone"
+          ]
         },
         {
           "expression": "make steady progress",
           "meaning_ja": "着実に進歩する",
           "example_en": "Practicing a little every day helps me make steady progress.",
           "example_ja": "毎日少しずつ練習することで着実に進歩できます。",
-          "contrast_ja": "rapid progress は急速、steady は安定した継続。"
+          "contrast_ja": "rapid progress は急速、steady は安定した継続。",
+          "example_highlights": [
+            "make steady progress"
+          ]
         }
       ]
     },
@@ -2308,21 +4044,30 @@
           "meaning_ja": "親密な関係を維持する",
           "example_en": "Regular calls help me maintain close relationships with friends abroad.",
           "example_ja": "定期的な電話は海外の友人と親密な関係を維持する助けになります。",
-          "contrast_ja": "keep in touch は連絡を保つ、maintain relationships は関係全体。"
+          "contrast_ja": "keep in touch は連絡を保つ、maintain relationships は関係全体。",
+          "example_highlights": [
+            "maintain close relationships"
+          ]
         },
         {
           "expression": "put oneself in someone else's shoes",
           "meaning_ja": "相手の立場になって考える",
           "example_en": "Listening carefully helps us put ourselves in someone else's shoes.",
           "example_ja": "注意深く聞くことで相手の立場になって考えられます。",
-          "contrast_ja": "sympathize は同情、put oneself in someone's shoes は視点取得。"
+          "contrast_ja": "sympathize は同情、put oneself in someone's shoes は視点取得。",
+          "example_highlights": [
+            "put ourselves in someone else's shoes"
+          ]
         },
         {
           "expression": "resolve disagreements constructively",
           "meaning_ja": "意見の不一致を建設的に解決する",
           "example_en": "Good communication helps people resolve disagreements constructively.",
           "example_ja": "良いコミュニケーションは意見の不一致を建設的に解決する助けになります。",
-          "contrast_ja": "avoid conflict は対立回避、resolve は解消。"
+          "contrast_ja": "avoid conflict は対立回避、resolve は解消。",
+          "example_highlights": [
+            "resolve disagreements constructively"
+          ]
         }
       ]
     },
@@ -2350,21 +4095,30 @@
           "meaning_ja": "手頃な住宅",
           "example_en": "Affordable housing is essential for students on limited budgets.",
           "example_ja": "手頃な住宅は限られた予算の学生に不可欠です。",
-          "contrast_ja": "cheap housing は安さ、affordable は負担可能性。"
+          "contrast_ja": "cheap housing は安さ、affordable は負担可能性。",
+          "example_highlights": [
+            "Affordable housing"
+          ]
         },
         {
           "expression": "carry out maintenance work",
           "meaning_ja": "維持・修繕作業を行う",
           "example_en": "The landlord will carry out maintenance work next week.",
           "example_ja": "大家は来週修繕作業を行います。",
-          "contrast_ja": "repair は故障修理、maintenance は維持管理全般。"
+          "contrast_ja": "repair は故障修理、maintenance は維持管理全般。",
+          "example_highlights": [
+            "carry out maintenance work"
+          ]
         },
         {
           "expression": "have access to shared facilities",
           "meaning_ja": "共用設備を利用できる",
           "example_en": "Residents have access to shared laundry facilities.",
           "example_ja": "居住者は共用洗濯設備を利用できます。",
-          "contrast_ja": "use は実際の使用、have access to は利用可能性。"
+          "contrast_ja": "use は実際の使用、have access to は利用可能性。",
+          "example_highlights": [
+            "have access to shared laundry facilities"
+          ]
         }
       ]
     },
@@ -2392,21 +4146,30 @@
           "meaning_ja": "価格に見合う価値を得る",
           "example_en": "I compare reviews to make sure I get good value for money.",
           "example_ja": "価格に見合う価値を得るためレビューを比較します。",
-          "contrast_ja": "cheap は低価格、good value は価格と品質の比。"
+          "contrast_ja": "cheap は低価格、good value は価格と品質の比。",
+          "example_highlights": [
+            "get good value for money"
+          ]
         },
         {
           "expression": "meet customer expectations",
           "meaning_ja": "顧客の期待を満たす",
           "example_en": "Clear communication helps businesses meet customer expectations.",
           "example_ja": "明確な連絡は企業が顧客の期待を満たす助けになります。",
-          "contrast_ja": "exceed expectations は期待を上回る。"
+          "contrast_ja": "exceed expectations は期待を上回る。",
+          "example_highlights": [
+            "meet customer expectations"
+          ]
         },
         {
           "expression": "request a replacement or refund",
           "meaning_ja": "交換または返金を求める",
           "example_en": "I would like to request a replacement or refund for the damaged item.",
           "example_ja": "破損した商品について交換または返金を希望します。",
-          "contrast_ja": "return は返品、refund は代金の返還。"
+          "contrast_ja": "return は返品、refund は代金の返還。",
+          "example_highlights": [
+            "request a replacement or refund"
+          ]
         }
       ]
     },
@@ -2434,21 +4197,30 @@
           "meaning_ja": "情報源の信頼性を確認する",
           "example_en": "Readers should verify the reliability of a source before sharing an article.",
           "example_ja": "読者は記事を共有する前に情報源の信頼性を確認すべきです。",
-          "contrast_ja": "check facts は事実確認、verify reliability は情報源の評価。"
+          "contrast_ja": "check facts は事実確認、verify reliability は情報源の評価。",
+          "example_highlights": [
+            "verify the reliability of a source"
+          ]
         },
         {
           "expression": "spread misinformation",
           "meaning_ja": "誤情報を広める",
           "example_en": "Social media can spread misinformation very quickly.",
           "example_ja": "SNSは誤情報を非常に速く広め得ます。",
-          "contrast_ja": "disinformation は意図的な虚偽情報、misinformation は意図を問わない。"
+          "contrast_ja": "disinformation は意図的な虚偽情報、misinformation は意図を問わない。",
+          "example_highlights": [
+            "spread misinformation"
+          ]
         },
         {
           "expression": "stay informed about current events",
           "meaning_ja": "時事問題について情報を得続ける",
           "example_en": "I listen to news podcasts to stay informed about current events.",
           "example_ja": "時事問題について情報を得るためニュースのポッドキャストを聴きます。",
-          "contrast_ja": "keep up with the news はより日常的。"
+          "contrast_ja": "keep up with the news はより日常的。",
+          "example_highlights": [
+            "stay informed about current events"
+          ]
         }
       ]
     },
@@ -2476,21 +4248,30 @@
           "meaning_ja": "平等な扱いを確保する",
           "example_en": "Transparent criteria can help ensure equal treatment of applicants.",
           "example_ja": "透明な基準は応募者の平等な扱いを確保する助けになります。",
-          "contrast_ja": "equal treatment は同一の扱い、equitable treatment は事情も考慮した公平さ。"
+          "contrast_ja": "equal treatment は同一の扱い、equitable treatment は事情も考慮した公平さ。",
+          "example_highlights": [
+            "ensure equal treatment"
+          ]
         },
         {
           "expression": "make an informed decision",
           "meaning_ja": "情報に基づく判断を行う",
           "example_en": "Users should receive enough information to make an informed decision.",
           "example_ja": "利用者は情報に基づく判断を行えるだけの情報を受けるべきです。",
-          "contrast_ja": "make a choice は選ぶ、informed は十分な情報を持つこと。"
+          "contrast_ja": "make a choice は選ぶ、informed は十分な情報を持つこと。",
+          "example_highlights": [
+            "make an informed decision"
+          ]
         },
         {
           "expression": "take responsibility for one's actions",
           "meaning_ja": "自分の行動に責任を持つ",
           "example_en": "Organizations must take responsibility for the decisions they make.",
           "example_ja": "組織は自らの判断に責任を持つ必要があります。",
-          "contrast_ja": "accept blame は非を認める、take responsibility は対応も含む。"
+          "contrast_ja": "accept blame は非を認める、take responsibility は対応も含む。",
+          "example_highlights": [
+            "take responsibility for the decisions they make"
+          ]
         }
       ]
     },
@@ -2518,21 +4299,30 @@
           "meaning_ja": "独自の研究を行う",
           "example_en": "Students can conduct independent research on topics that interest them.",
           "example_ja": "学生は関心のあるテーマについて独自研究を行えます。",
-          "contrast_ja": "do research は日常的、conduct は正式な実施。"
+          "contrast_ja": "do research は日常的、conduct は正式な実施。",
+          "example_highlights": [
+            "conduct independent research"
+          ]
         },
         {
           "expression": "draw evidence-based conclusions",
           "meaning_ja": "証拠に基づく結論を導く",
           "example_en": "Reliable data help researchers draw evidence-based conclusions.",
           "example_ja": "信頼できるデータは研究者が証拠に基づく結論を導く助けになります。",
-          "contrast_ja": "assume は仮定、draw conclusions は情報から推論。"
+          "contrast_ja": "assume は仮定、draw conclusions は情報から推論。",
+          "example_highlights": [
+            "draw evidence-based conclusions"
+          ]
         },
         {
           "expression": "communicate scientific findings",
           "meaning_ja": "科学的知見を伝える",
           "example_en": "Scientists should communicate scientific findings in accessible language.",
           "example_ja": "科学者は分かりやすい言葉で科学的知見を伝えるべきです。",
-          "contrast_ja": "results は結果一般、findings は研究で得られた知見。"
+          "contrast_ja": "results は結果一般、findings は研究で得られた知見。",
+          "example_highlights": [
+            "communicate scientific findings"
+          ]
         }
       ]
     },
@@ -2559,14 +4349,20 @@
           "meaning_ja": "資源をより効率的に活用する",
           "example_en": "Sharing equipment allows departments to make more efficient use of resources.",
           "example_ja": "機材共有によって各部門は資源をより効率的に活用できます。",
-          "contrast_ja": "save resources は節約、efficient use は投入対成果を重視。"
+          "contrast_ja": "save resources は節約、efficient use は投入対成果を重視。",
+          "example_highlights": [
+            "make more efficient use of resources"
+          ]
         },
         {
           "expression": "improve productivity",
           "meaning_ja": "生産性を高める",
           "example_en": "Better training can improve productivity without increasing working hours.",
           "example_ja": "研修の改善は勤務時間を増やさず生産性を高められます。",
-          "contrast_ja": "increase output は産出増、productivity は投入当たりの産出。"
+          "contrast_ja": "increase output は産出増、productivity は投入当たりの産出。",
+          "example_highlights": [
+            "improve productivity"
+          ]
         }
       ]
     },
@@ -2593,14 +4389,20 @@
           "meaning_ja": "競争条件を公平にする",
           "example_en": "Financial aid can help level the playing field for students from different backgrounds.",
           "example_ja": "経済支援は異なる背景の学生の競争条件を公平にする助けになります。",
-          "contrast_ja": "equalize outcomes は結果を平等化、level the playing field は機会・条件。"
+          "contrast_ja": "equalize outcomes は結果を平等化、level the playing field は機会・条件。",
+          "example_highlights": [
+            "level the playing field"
+          ]
         },
         {
           "expression": "place a disproportionate burden on ...",
           "meaning_ja": "～に不釣り合いな負担を課す",
           "example_en": "Higher fees may place a disproportionate burden on low-income families.",
           "example_ja": "料金引き上げは低所得家庭に不釣り合いな負担を課す可能性があります。",
-          "contrast_ja": "impose a burden は負担を課す、disproportionate は偏りを強調。"
+          "contrast_ja": "impose a burden は負担を課す、disproportionate は偏りを強調。",
+          "example_highlights": [
+            "place a disproportionate burden on"
+          ]
         }
       ]
     },
@@ -2627,14 +4429,20 @@
           "meaning_ja": "～へのアクセスを拡大する",
           "example_en": "Digital materials can broaden access to education.",
           "example_ja": "デジタル教材は教育へのアクセスを拡大できます。",
-          "contrast_ja": "improve access は改善一般、broaden は対象範囲の拡大。"
+          "contrast_ja": "improve access は改善一般、broaden は対象範囲の拡大。",
+          "example_highlights": [
+            "broaden access to"
+          ]
         },
         {
           "expression": "remove financial barriers",
           "meaning_ja": "経済的障壁を取り除く",
           "example_en": "Free textbooks can remove financial barriers to participation.",
           "example_ja": "無料教科書は参加への経済的障壁を取り除けます。",
-          "contrast_ja": "subsidize は費用補助、remove barriers は障壁の除去。"
+          "contrast_ja": "subsidize は費用補助、remove barriers は障壁の除去。",
+          "example_highlights": [
+            "remove financial barriers"
+          ]
         }
       ]
     },
@@ -2661,14 +4469,20 @@
           "meaning_ja": "個人の選択を守る",
           "example_en": "Optional courses preserve individual choice.",
           "example_ja": "選択科目は個人の選択を守ります。",
-          "contrast_ja": "protect rights は権利保護一般、preserve choice は選択肢維持。"
+          "contrast_ja": "protect rights は権利保護一般、preserve choice は選択肢維持。",
+          "example_highlights": [
+            "preserve individual choice"
+          ]
         },
         {
           "expression": "impose unnecessary restrictions",
           "meaning_ja": "不必要な制約を課す",
           "example_en": "A blanket ban could impose unnecessary restrictions on responsible users.",
           "example_ja": "全面禁止は責任ある利用者に不必要な制約を課す可能性があります。",
-          "contrast_ja": "regulate は規制する、restrict は自由を制限する。"
+          "contrast_ja": "regulate は規制する、restrict は自由を制限する。",
+          "example_highlights": [
+            "impose unnecessary restrictions"
+          ]
         }
       ]
     },
@@ -2695,14 +4509,20 @@
           "meaning_ja": "生活の質を向上させる",
           "example_en": "Accessible parks can improve quality of life in urban areas.",
           "example_ja": "利用しやすい公園は都市部の生活の質を向上させます。",
-          "contrast_ja": "raise living standards は物質的生活水準も強調。"
+          "contrast_ja": "raise living standards は物質的生活水準も強調。",
+          "example_highlights": [
+            "improve quality of life"
+          ]
         },
         {
           "expression": "serve the public interest",
           "meaning_ja": "公共の利益に資する",
           "example_en": "Transparent institutions are more likely to serve the public interest.",
           "example_ja": "透明性のある機関は公共の利益に資する可能性が高いです。",
-          "contrast_ja": "serve customers は顧客に仕える、public interest は社会全体の利益。"
+          "contrast_ja": "serve customers は顧客に仕える、public interest は社会全体の利益。",
+          "example_highlights": [
+            "serve the public interest"
+          ]
         }
       ]
     },
@@ -2729,14 +4549,20 @@
           "meaning_ja": "長期的持続可能性を確保する",
           "example_en": "Investment in durable infrastructure can ensure long-term sustainability.",
           "example_ja": "耐久性のあるインフラへの投資は長期的持続可能性を確保し得ます。",
-          "contrast_ja": "maintain は維持、ensure は実現を確実にする。"
+          "contrast_ja": "maintain は維持、ensure は実現を確実にする。",
+          "example_highlights": [
+            "ensure long-term sustainability"
+          ]
         },
         {
           "expression": "minimize environmental impact",
           "meaning_ja": "環境影響を最小限に抑える",
           "example_en": "Reusable packaging can help minimize environmental impact.",
           "example_ja": "再利用包装は環境影響の最小化に役立ちます。",
-          "contrast_ja": "eliminate は完全除去、minimize は可能な限り小さくする。"
+          "contrast_ja": "eliminate は完全除去、minimize は可能な限り小さくする。",
+          "example_highlights": [
+            "minimize environmental impact"
+          ]
         }
       ]
     },
@@ -2763,14 +4589,20 @@
           "meaning_ja": "イノベーションを促進する",
           "example_en": "Collaboration across departments can foster innovation.",
           "example_ja": "部門間の協働はイノベーションを促進できます。",
-          "contrast_ja": "invent は発明、foster は環境を整え促進する。"
+          "contrast_ja": "invent は発明、foster は環境を整え促進する。",
+          "example_highlights": [
+            "foster innovation"
+          ]
         },
         {
           "expression": "experiment with new approaches",
           "meaning_ja": "新しい方法を試す",
           "example_en": "Flexible rules allow teachers to experiment with new approaches.",
           "example_ja": "柔軟な規則は教師が新しい方法を試すことを可能にします。",
-          "contrast_ja": "adopt は採用、experiment with は試行。"
+          "contrast_ja": "adopt は採用、experiment with は試行。",
+          "example_highlights": [
+            "experiment with new approaches"
+          ]
         }
       ]
     },
@@ -2797,14 +4629,20 @@
           "meaning_ja": "悪影響を緩和する",
           "example_en": "Clear guidelines can help mitigate adverse effects of new technologies.",
           "example_ja": "明確な指針は新技術の悪影響を緩和する助けになります。",
-          "contrast_ja": "prevent は発生防止、mitigate は深刻さを軽減。"
+          "contrast_ja": "prevent は発生防止、mitigate は深刻さを軽減。",
+          "example_highlights": [
+            "mitigate adverse effects"
+          ]
         },
         {
           "expression": "put safeguards in place",
           "meaning_ja": "安全対策を整備する",
           "example_en": "Companies should put safeguards in place before collecting personal data.",
           "example_ja": "企業は個人データ収集前に安全対策を整備すべきです。",
-          "contrast_ja": "take precautions は予防措置、safeguards は制度・仕組みも指す。"
+          "contrast_ja": "take precautions は予防措置、safeguards は制度・仕組みも指す。",
+          "example_highlights": [
+            "put safeguards in place"
+          ]
         }
       ]
     },
@@ -2831,14 +4669,20 @@
           "meaning_ja": "既存の制約内で実行可能である",
           "example_en": "A pilot program may be feasible within existing budget constraints.",
           "example_ja": "試験導入は既存の予算制約内で実行可能かもしれません。",
-          "contrast_ja": "possible は可能一般、feasible は実務上の実現性。"
+          "contrast_ja": "possible は可能一般、feasible は実務上の実現性。",
+          "example_highlights": [
+            "be feasible within existing budget constraints"
+          ]
         },
         {
           "expression": "take practical limitations into account",
           "meaning_ja": "実務上の限界を考慮する",
           "example_en": "Administrators must take practical limitations into account.",
           "example_ja": "管理者は実務上の限界を考慮する必要があります。",
-          "contrast_ja": "ignore limitations は無視、take into account は判断材料に含める。"
+          "contrast_ja": "ignore limitations は無視、take into account は判断材料に含める。",
+          "example_highlights": [
+            "take practical limitations into account"
+          ]
         }
       ]
     },
@@ -2865,14 +4709,20 @@
           "meaning_ja": "責任ある行動への誘因を作る",
           "example_en": "Refundable deposits create incentives for responsible behavior.",
           "example_ja": "返金可能な保証金は責任ある行動への誘因を作ります。",
-          "contrast_ja": "force は強制、incentivize は利益等で促す。"
+          "contrast_ja": "force は強制、incentivize は利益等で促す。",
+          "example_highlights": [
+            "create incentives for responsible behavior"
+          ]
         },
         {
           "expression": "reward sustained effort",
           "meaning_ja": "継続的な努力に報いる",
           "example_en": "Assessment should reward sustained effort rather than short-term performance alone.",
           "example_ja": "評価は短期的成果だけでなく継続的努力に報いるべきです。",
-          "contrast_ja": "reward outcomes は結果に報いる、effort は努力。"
+          "contrast_ja": "reward outcomes は結果に報いる、effort は努力。",
+          "example_highlights": [
+            "reward sustained effort"
+          ]
         }
       ]
     },
@@ -2899,14 +4749,20 @@
           "meaning_ja": "持続的な利益を生む",
           "example_en": "Investment in education can yield lasting benefits for society.",
           "example_ja": "教育投資は社会に持続的な利益を生み得ます。",
-          "contrast_ja": "immediate gains は即時の利益、lasting は長く続く。"
+          "contrast_ja": "immediate gains は即時の利益、lasting は長く続く。",
+          "example_highlights": [
+            "yield lasting benefits"
+          ]
         },
         {
           "expression": "come at a long-term cost",
           "meaning_ja": "長期的な代償を伴う",
           "example_en": "Cutting maintenance budgets may come at a long-term cost.",
           "example_ja": "維持費削減は長期的な代償を伴う可能性があります。",
-          "contrast_ja": "short-term savings は短期節約、long-term cost は将来の費用。"
+          "contrast_ja": "short-term savings は短期節約、long-term cost は将来の費用。",
+          "example_highlights": [
+            "come at a long-term cost"
+          ]
         }
       ]
     },
@@ -2933,14 +4789,20 @@
           "meaning_ja": "意図しない結果を招く",
           "example_en": "Strict attendance rules may have unintended consequences for working students.",
           "example_ja": "厳格な出席規則は働く学生に意図しない結果を招き得ます。",
-          "contrast_ja": "side effects は副作用、unintended consequences は政策・行動の結果。"
+          "contrast_ja": "side effects は副作用、unintended consequences は政策・行動の結果。",
+          "example_highlights": [
+            "have unintended consequences"
+          ]
         },
         {
           "expression": "create perverse incentives",
           "meaning_ja": "逆効果の誘因を生む",
           "example_en": "Rewarding speed alone may create perverse incentives to ignore quality.",
           "example_ja": "速度だけを評価すると品質を無視する逆効果の誘因を生み得ます。",
-          "contrast_ja": "unintended incentive は意図しない誘因一般、perverse は目的に反する。"
+          "contrast_ja": "unintended incentive は意図しない誘因一般、perverse は目的に反する。",
+          "example_highlights": [
+            "create perverse incentives"
+          ]
         }
       ]
     },
@@ -2966,14 +4828,20 @@
           "meaning_ja": "～していただけるとありがたいです",
           "example_en": "I would be grateful if you could confirm receipt of my application.",
           "example_ja": "応募書類の受領をご確認いただけるとありがたいです。",
-          "contrast_ja": "Could you ...? は直接的な丁寧依頼、grateful if は感謝を先に示す。"
+          "contrast_ja": "Could you ...? は直接的な丁寧依頼、grateful if は感謝を先に示す。",
+          "example_highlights": [
+            "I would be grateful if you could"
+          ]
         },
         {
           "expression": "Please accept my apologies for ...",
           "meaning_ja": "～についてお詫び申し上げます",
           "example_en": "Please accept my apologies for the delay in responding.",
           "example_ja": "返信が遅れたことをお詫び申し上げます。",
-          "contrast_ja": "I'm sorry for ... は自然で幅広い。accept my apologies はより改まった謝罪。"
+          "contrast_ja": "I'm sorry for ... は自然で幅広い。accept my apologies はより改まった謝罪。",
+          "example_highlights": [
+            "Please accept my apologies for"
+          ]
         }
       ]
     },
@@ -2999,14 +4867,20 @@
           "meaning_ja": "～しても構いませんか",
           "example_en": "Would you mind if we moved the meeting to Wednesday?",
           "example_ja": "会議を水曜日に変更しても構いませんか。",
-          "contrast_ja": "Can we ...? は直接的。Would you mind if ...? は相手の不都合を確認。"
+          "contrast_ja": "Can we ...? は直接的。Would you mind if ...? は相手の不都合を確認。",
+          "example_highlights": [
+            "Would you mind if"
+          ]
         },
         {
           "expression": "Thanks in advance for your help.",
           "meaning_ja": "ご協力にあらかじめ感謝します",
           "example_en": "Thanks in advance for your help with the presentation.",
           "example_ja": "発表へのご協力、ありがとうございます。",
-          "contrast_ja": "Thanks for your help は既に得た助けにも使う。in advance は未実施の協力。"
+          "contrast_ja": "Thanks for your help は既に得た助けにも使う。in advance は未実施の協力。",
+          "example_highlights": [
+            "Thanks in advance for your help"
+          ]
         }
       ]
     },
@@ -3033,14 +4907,20 @@
           "meaning_ja": "もしよければ～してくれない？",
           "example_en": "Any chance you could bring your laptop tomorrow?",
           "example_ja": "もしよければ明日ノートPCを持ってきてくれない？",
-          "contrast_ja": "Would it be possible to ...? は改まった丁寧依頼。"
+          "contrast_ja": "Would it be possible to ...? は改まった丁寧依頼。",
+          "example_highlights": [
+            "Any chance you could"
+          ]
         },
         {
           "expression": "Let me know what works for you.",
           "meaning_ja": "都合のいいものを教えて",
           "example_en": "I'm free Friday or Saturday. Let me know what works for you.",
           "example_ja": "金曜か土曜なら空いてるよ。都合のいい方を教えて。",
-          "contrast_ja": "Please confirm your availability は業務的。"
+          "contrast_ja": "Please confirm your availability は業務的。",
+          "example_highlights": [
+            "Let me know what works for you"
+          ]
         }
       ]
     },
@@ -3066,14 +4946,20 @@
           "meaning_ja": "～を支持する有力な論拠がある",
           "example_en": "There is a strong case for investing in early education.",
           "example_ja": "早期教育への投資を支持する有力な論拠があります。",
-          "contrast_ja": "It is obvious that は断定的で根拠を省きやすい。"
+          "contrast_ja": "It is obvious that は断定的で根拠を省きやすい。",
+          "example_highlights": [
+            "There is a strong case for"
+          ]
         },
         {
           "expression": "This suggests that ...",
           "meaning_ja": "これは～を示唆する",
           "example_en": "This suggests that flexibility may improve access to education.",
           "example_ja": "これは柔軟性が教育へのアクセスを改善し得ることを示唆します。",
-          "contrast_ja": "This proves は証明、suggests は留保ある解釈。"
+          "contrast_ja": "This proves は証明、suggests は留保ある解釈。",
+          "example_highlights": [
+            "This suggests that"
+          ]
         }
       ]
     },
@@ -3099,14 +4985,20 @@
           "meaning_ja": "もう少し具体的に言うと～",
           "example_en": "To be more specific, I use the library twice a week.",
           "example_ja": "もう少し具体的に言うと、週に2回図書館を利用します。",
-          "contrast_ja": "Namely は説明・列挙に向くが口語では硬くなり得る。"
+          "contrast_ja": "Namely は説明・列挙に向くが口語では硬くなり得る。",
+          "example_highlights": [
+            "To be more specific"
+          ]
         },
         {
           "expression": "That's one of the reasons why ...",
           "meaning_ja": "それが～の理由の一つです",
           "example_en": "That's one of the reasons why I prefer working in a team.",
           "example_ja": "それがチームで働く方を好む理由の一つです。",
-          "contrast_ja": "Therefore は書き言葉寄り。That's why は自然な因果接続。"
+          "contrast_ja": "Therefore は書き言葉寄り。That's why は自然な因果接続。",
+          "example_highlights": [
+            "That's one of the reasons why"
+          ]
         }
       ]
     },
@@ -3134,14 +5026,20 @@
           "meaning_ja": "主な問題は～です",
           "example_en": "The main issue is the lack of reliable information.",
           "example_ja": "主な問題は信頼できる情報の不足です。",
-          "contrast_ja": "The fundamental issue は根本的問題を強調。"
+          "contrast_ja": "The fundamental issue は根本的問題を強調。",
+          "example_highlights": [
+            "The main issue is"
+          ]
         },
         {
           "expression": "It may be helpful to ...",
           "meaning_ja": "～すると役立つかもしれません",
           "example_en": "It may be helpful to provide a short guide for new students.",
           "example_ja": "新入生向けの簡単な案内を用意すると役立つかもしれません。",
-          "contrast_ja": "You should は直接的な助言、may be helpful は控えめな提案。"
+          "contrast_ja": "You should は直接的な助言、may be helpful は控えめな提案。",
+          "example_highlights": [
+            "It may be helpful to"
+          ]
         }
       ]
     },
@@ -3169,14 +5067,21 @@
           "meaning_ja": "主な理由の一つは～です",
           "example_en": "One of the main reasons is that the service is affordable.",
           "example_ja": "主な理由の一つはサービスが手頃なことです。",
-          "contrast_ja": "reasons は複数だが主語の中心 one は単数なので is。"
+          "contrast_ja": "reasons は複数だが主語の中心 one は単数なので is。",
+          "example_highlights": [
+            "One of the main reasons is that"
+          ]
         },
         {
           "expression": "Not only does X ..., but it also ...",
           "meaning_ja": "Xは～するだけでなく…もする",
           "example_en": "Not only does cycling reduce emissions, but it also improves fitness.",
           "example_ja": "自転車は排出を減らすだけでなく体力向上にも役立ちます。",
-          "contrast_ja": "文頭 Not only では倒置。普通の X not only ... but also ... では倒置不要。"
+          "contrast_ja": "文頭 Not only では倒置。普通の X not only ... but also ... では倒置不要。",
+          "example_highlights": [
+            "Not only does",
+            "but it also"
+          ]
         }
       ]
     },
@@ -3204,14 +5109,21 @@
           "meaning_ja": "～の間ずっと…している",
           "example_en": "I have been studying English for several years.",
           "example_ja": "数年間英語を勉強し続けています。",
-          "contrast_ja": "I studied ... は完了した過去、現在完了進行形は継続を強調。"
+          "contrast_ja": "I studied ... は完了した過去、現在完了進行形は継続を強調。",
+          "example_highlights": [
+            "I have been studying",
+            "for several years"
+          ]
         },
         {
           "expression": "I had already ... when ...",
           "meaning_ja": "～の時点ですでに…していた",
           "example_en": "I had already submitted the form when I noticed the error.",
           "example_ja": "間違いに気づいた時にはすでに書類を提出していました。",
-          "contrast_ja": "過去完了は過去の基準時より前。単なる出来事の列挙なら過去形で十分な場合も多い。"
+          "contrast_ja": "過去完了は過去の基準時より前。単なる出来事の列挙なら過去形で十分な場合も多い。",
+          "example_highlights": [
+            "I had already"
+          ]
         }
       ]
     },
@@ -3239,14 +5151,21 @@
           "meaning_ja": "一つの解決策／特定の解決策",
           "example_en": "We need a solution to this problem. The solution should be affordable.",
           "example_ja": "この問題に何らかの解決策が必要です。その解決策は手頃であるべきです。",
-          "contrast_ja": "a は未特定、the は文脈で特定。"
+          "contrast_ja": "a は未特定、the は文脈で特定。",
+          "example_highlights": [
+            "a solution",
+            "The solution"
+          ]
         },
         {
           "expression": "access to education",
           "meaning_ja": "教育へのアクセス",
           "example_en": "Access to education should not depend solely on income.",
           "example_ja": "教育へのアクセスは所得だけに依存すべきではありません。",
-          "contrast_ja": "education 一般は無冠詞、the education provided by this school は特定。"
+          "contrast_ja": "education 一般は無冠詞、the education provided by this school は特定。",
+          "example_highlights": [
+            "Access to education"
+          ]
         }
       ]
     },
@@ -3274,14 +5193,20 @@
           "meaning_ja": "～を担当する／～に責任がある",
           "example_en": "I'm responsible for coordinating the group meeting.",
           "example_ja": "グループ会議の調整を担当しています。",
-          "contrast_ja": "responsible to 人 はその人に対して責任を負う。"
+          "contrast_ja": "responsible to 人 はその人に対して責任を負う。",
+          "example_highlights": [
+            "I'm responsible for"
+          ]
         },
         {
           "expression": "benefit from ...",
           "meaning_ja": "～から恩恵を受ける",
           "example_en": "Students can benefit from more flexible schedules.",
           "example_ja": "学生はより柔軟な日程から恩恵を受けられます。",
-          "contrast_ja": "benefit + 人 は人に利益をもたらす、benefit from は利益を受ける。"
+          "contrast_ja": "benefit + 人 は人に利益をもたらす、benefit from は利益を受ける。",
+          "example_highlights": [
+            "benefit from"
+          ]
         }
       ]
     },
@@ -3309,14 +5234,20 @@
           "meaning_ja": "一つの助言",
           "example_en": "She gave me a useful piece of advice before the interview.",
           "example_ja": "面接前に役立つ助言を一つくれました。",
-          "contrast_ja": "an advice とはしない。a suggestion は可算。"
+          "contrast_ja": "an advice とはしない。a suggestion は可算。",
+          "example_highlights": [
+            "a useful piece of advice"
+          ]
         },
         {
           "expression": "a great deal of information",
           "meaning_ja": "多くの情報",
           "example_en": "The website provides a great deal of information about the program.",
           "example_ja": "ウェブサイトはプログラムについて多くの情報を提供します。",
-          "contrast_ja": "many details は可算、much information は不可算。"
+          "contrast_ja": "many details は可算、much information は不可算。",
+          "example_highlights": [
+            "a great deal of information"
+          ]
         }
       ]
     },
@@ -3344,14 +5275,20 @@
           "meaning_ja": "私があなたの立場なら～する",
           "example_en": "If I were in your position, I would ask for clarification.",
           "example_ja": "私があなたの立場なら確認を求めます。",
-          "contrast_ja": "If you are ... は実際の状況を条件とする。"
+          "contrast_ja": "If you are ... は実際の状況を条件とする。",
+          "example_highlights": [
+            "If I were in your position, I would"
+          ]
         },
         {
           "expression": "Unless otherwise specified, ...",
           "meaning_ja": "別途指定がない限り～",
           "example_en": "Unless otherwise specified, please submit your response as a PDF.",
           "example_ja": "別途指定がない限り回答はPDFで提出してください。",
-          "contrast_ja": "unless = if not。否定を重ねると意味が変わる。"
+          "contrast_ja": "unless = if not。否定を重ねると意味が変わる。",
+          "example_highlights": [
+            "Unless otherwise specified"
+          ]
         }
       ]
     },
@@ -3379,14 +5316,20 @@
           "meaning_ja": "～する学生",
           "example_en": "Students who work part-time may need flexible schedules.",
           "example_ja": "アルバイトをする学生には柔軟な日程が必要かもしれません。",
-          "contrast_ja": "Students, who ... は全員について補足する読みになり得る。"
+          "contrast_ja": "Students, who ... は全員について補足する読みになり得る。",
+          "example_highlights": [
+            "Students who"
+          ]
         },
         {
           "expression": "..., which ...",
           "meaning_ja": "そしてそれは～",
           "example_en": "The library extended its hours, which made evening study easier.",
           "example_ja": "図書館が開館時間を延長し、それによって夜間学習が容易になりました。",
-          "contrast_ja": "非限定の which は直前の節全体を受けることもある。"
+          "contrast_ja": "非限定の which は直前の節全体を受けることもある。",
+          "example_highlights": [
+            "which"
+          ]
         }
       ]
     },
@@ -3414,14 +5357,20 @@
           "meaning_ja": "～の一因となる可能性がある",
           "example_en": "Social media may contribute to feelings of isolation.",
           "example_ja": "SNSは孤立感の一因となる可能性があります。",
-          "contrast_ja": "must contribute は推測や義務の強い意味になり、may は可能性。"
+          "contrast_ja": "must contribute は推測や義務の強い意味になり、may は可能性。",
+          "example_highlights": [
+            "may contribute to"
+          ]
         },
         {
           "expression": "should consider doing ...",
           "meaning_ja": "～を検討すべきだ",
           "example_en": "Universities should consider offering evening courses.",
           "example_ja": "大学は夜間授業の提供を検討すべきです。",
-          "contrast_ja": "must offer は強い義務、should consider は検討の提案。"
+          "contrast_ja": "must offer は強い義務、should consider は検討の提案。",
+          "example_highlights": [
+            "should consider offering"
+          ]
         }
       ]
     },
@@ -3449,14 +5398,20 @@
           "meaning_ja": "～がどこにあるか教えていただけますか",
           "example_en": "Could you tell me where the registration desk is?",
           "example_ja": "受付がどこか教えていただけますか。",
-          "contrast_ja": "直接疑問 Where is ...? の倒置を埋め込み節に持ち込まない。"
+          "contrast_ja": "直接疑問 Where is ...? の倒置を埋め込み節に持ち込まない。",
+          "example_highlights": [
+            "Could you tell me where"
+          ]
         },
         {
           "expression": "I usually ...",
           "meaning_ja": "私は普段～する",
           "example_en": "I usually review new vocabulary before going to bed.",
           "example_ja": "通常、寝る前に新しい語彙を復習します。",
-          "contrast_ja": "I am usually tired のように be の後ろに置く場合もある。"
+          "contrast_ja": "I am usually tired のように be の後ろに置く場合もある。",
+          "example_highlights": [
+            "I usually"
+          ]
         }
       ]
     },
@@ -3484,14 +5439,20 @@
           "meaning_ja": "効率を向上させる",
           "example_en": "Shared tools can improve efficiency across departments.",
           "example_ja": "共有ツールは部門間の効率を向上させ得ます。",
-          "contrast_ja": "efficient は形容詞、efficiency は名詞、efficiently は副詞。"
+          "contrast_ja": "efficient は形容詞、efficiency は名詞、efficiently は副詞。",
+          "example_highlights": [
+            "improve efficiency"
+          ]
         },
         {
           "expression": "be beneficial to ...",
           "meaning_ja": "～に有益である",
           "example_en": "Flexible deadlines may be beneficial to working students.",
           "example_ja": "柔軟な締切は働く学生に有益かもしれません。",
-          "contrast_ja": "benefit は動詞・名詞、beneficial は形容詞。"
+          "contrast_ja": "benefit は動詞・名詞、beneficial は形容詞。",
+          "example_highlights": [
+            "be beneficial to"
+          ]
         }
       ]
     },
@@ -3519,14 +5480,20 @@
           "meaning_ja": "懸念に対処する",
           "example_en": "The policy should address students' concerns about fairness.",
           "example_ja": "政策は公平性に関する学生の懸念に対処すべきです。",
-          "contrast_ja": "solve a problem は解決を強く示す。address は取り組む。"
+          "contrast_ja": "solve a problem は解決を強く示す。address は取り組む。",
+          "example_highlights": [
+            "address students' concerns"
+          ]
         },
         {
           "expression": "pose a challenge",
           "meaning_ja": "課題をもたらす",
           "example_en": "Limited funding poses a challenge for small institutions.",
           "example_ja": "限られた資金は小規模機関に課題をもたらします。",
-          "contrast_ja": "cause a problem は問題発生、pose a challenge は対処を要する課題。"
+          "contrast_ja": "cause a problem は問題発生、pose a challenge は対処を要する課題。",
+          "example_highlights": [
+            "poses a challenge"
+          ]
         }
       ]
     },
@@ -3554,14 +5521,20 @@
           "meaning_ja": "結論に達する",
           "example_en": "We reached a conclusion after discussing both proposals.",
           "example_ja": "両提案を議論した後、結論に達しました。",
-          "contrast_ja": "draw a conclusion は根拠から結論を導く。reach は到達。"
+          "contrast_ja": "draw a conclusion は根拠から結論を導く。reach は到達。",
+          "example_highlights": [
+            "reached a conclusion"
+          ]
         },
         {
           "expression": "raise awareness of ...",
           "meaning_ja": "～への認識を高める",
           "example_en": "Public campaigns can raise awareness of food waste.",
           "example_ja": "広報活動は食品廃棄への認識を高め得ます。",
-          "contrast_ja": "increase knowledge は知識量、raise awareness は認知・関心。"
+          "contrast_ja": "increase knowledge は知識量、raise awareness は認知・関心。",
+          "example_highlights": [
+            "raise awareness of"
+          ]
         }
       ]
     },
@@ -3589,14 +5562,20 @@
           "meaning_ja": "～を調査する",
           "example_en": "Could you look into the issue with my application?",
           "example_ja": "応募に関する問題を調査していただけますか。",
-          "contrast_ja": "investigate は改まった表現。look into は日常的。"
+          "contrast_ja": "investigate は改まった表現。look into は日常的。",
+          "example_highlights": [
+            "look into"
+          ]
         },
         {
           "expression": "come up with ...",
           "meaning_ja": "～を思いつく",
           "example_en": "Our group came up with a practical solution.",
           "example_ja": "私たちのグループは実用的な解決策を考え出しました。",
-          "contrast_ja": "develop は時間をかけて形成、come up with は案を思いつく。"
+          "contrast_ja": "develop は時間をかけて形成、come up with は案を思いつく。",
+          "example_highlights": [
+            "came up with"
+          ]
         }
       ]
     },
@@ -3624,14 +5603,20 @@
           "meaning_ja": "～にもかかわらず…",
           "example_en": "Despite the higher initial cost, the equipment may save money over time.",
           "example_ja": "初期費用が高いにもかかわらず、その設備は長期的に費用を節約し得ます。",
-          "contrast_ja": "Although the initial cost is higher は節を取る。"
+          "contrast_ja": "Although the initial cost is higher は節を取る。",
+          "example_highlights": [
+            "Despite"
+          ]
         },
         {
           "expression": "The more ..., the easier ...",
           "meaning_ja": "～すればするほど…が容易になる",
           "example_en": "The more people practice, the easier it becomes to speak spontaneously.",
           "example_ja": "練習すればするほど即興で話すことが容易になります。",
-          "contrast_ja": "二つの変化を関連づける。単純比較級とは異なる。"
+          "contrast_ja": "二つの変化を関連づける。単純比較級とは異なる。",
+          "example_highlights": [
+            "The more"
+          ]
         }
       ]
     },
@@ -3659,14 +5644,20 @@
           "meaning_ja": "～について懸念している",
           "example_en": "I'm concerned about the impact of the new schedule on students.",
           "example_ja": "新日程の学生への影響を懸念しています。",
-          "contrast_ja": "care about は重視・関心、worry about は心配をより感情的に表すことがある。"
+          "contrast_ja": "care about は重視・関心、worry about は心配をより感情的に表すことがある。",
+          "example_highlights": [
+            "I'm concerned about"
+          ]
         },
         {
           "expression": "exacerbate existing problems",
           "meaning_ja": "既存の問題を悪化させる",
           "example_en": "Higher fees could exacerbate existing inequalities.",
           "example_ja": "料金引き上げは既存の不平等を悪化させ得ます。",
-          "contrast_ja": "create は新しく生む、exacerbate は既にある問題を悪化させる。"
+          "contrast_ja": "create は新しく生む、exacerbate は既にある問題を悪化させる。",
+          "example_highlights": [
+            "exacerbate existing inequalities"
+          ]
         }
       ]
     },
@@ -3694,14 +5685,20 @@
           "meaning_ja": "～を明確にしていただけますか",
           "example_en": "Could you clarify the submission requirements?",
           "example_ja": "提出要件を明確にしていただけますか。",
-          "contrast_ja": "What do you mean? は直接的で、文脈次第でぶっきらぼうに響く。"
+          "contrast_ja": "What do you mean? は直接的で、文脈次第でぶっきらぼうに響く。",
+          "example_highlights": [
+            "Could you clarify"
+          ]
         },
         {
           "expression": "I would suggest ...",
           "meaning_ja": "～を提案します",
           "example_en": "I would suggest holding a short meeting before the deadline.",
           "example_ja": "締切前に短い会議を開くことを提案します。",
-          "contrast_ja": "Let's ... は仲間への直接的提案、I would suggest は慎重な提案。"
+          "contrast_ja": "Let's ... は仲間への直接的提案、I would suggest は慎重な提案。",
+          "example_highlights": [
+            "I would suggest"
+          ]
         }
       ]
     },
@@ -3729,14 +5726,20 @@
           "meaning_ja": "対照的に～",
           "example_en": "By contrast, smaller classes offer more opportunities for interaction.",
           "example_ja": "対照的に、少人数授業は交流の機会をより多く提供します。",
-          "contrast_ja": "However は対立全般、by contrast は比較の差を示す。"
+          "contrast_ja": "However は対立全般、by contrast は比較の差を示す。",
+          "example_highlights": [
+            "By contrast"
+          ]
         },
         {
           "expression": "As a result, ...",
           "meaning_ja": "その結果～",
           "example_en": "As a result, students have more time to focus on their studies.",
           "example_ja": "その結果、学生は勉強に集中する時間をより多く持てます。",
-          "contrast_ja": "For this reason は判断理由としての接続にも使う。"
+          "contrast_ja": "For this reason は判断理由としての接続にも使う。",
+          "example_highlights": [
+            "As a result"
+          ]
         }
       ]
     },
@@ -3764,14 +5767,20 @@
           "meaning_ja": "～は理解していますが…",
           "example_en": "I understand that the schedule is tight, but I would appreciate a short extension.",
           "example_ja": "日程が厳しいことは理解していますが、短い延長をいただけるとありがたいです。",
-          "contrast_ja": "I know ... はより直接的。understand that は相手の事情を認める。"
+          "contrast_ja": "I know ... はより直接的。understand that は相手の事情を認める。",
+          "example_highlights": [
+            "I understand that"
+          ]
         },
         {
           "expression": "If that is not possible, ...",
           "meaning_ja": "それが難しければ～",
           "example_en": "If that is not possible, I would be happy to discuss another arrangement.",
           "example_ja": "それが難しければ別の方法をご相談できればと思います。",
-          "contrast_ja": "instead は代替を直接提示、条件節は相手の選択余地を示す。"
+          "contrast_ja": "instead は代替を直接提示、条件節は相手の選択余地を示す。",
+          "example_highlights": [
+            "If that is not possible"
+          ]
         }
       ]
     },
@@ -3797,14 +5806,20 @@
           "meaning_ja": "つまり私が言いたいのは～",
           "example_en": "What I mean is that flexibility matters more than location.",
           "example_ja": "つまり、場所より柔軟性が重要だということです。",
-          "contrast_ja": "In other words は言い換え、what I mean is は意図の明確化。"
+          "contrast_ja": "In other words は言い換え、what I mean is は意図の明確化。",
+          "example_highlights": [
+            "What I mean is"
+          ]
         },
         {
           "expression": "Let me put it another way.",
           "meaning_ja": "別の言い方をすると",
           "example_en": "Let me put it another way. It's more about saving time than saving money.",
           "example_ja": "別の言い方をすると、お金を節約するより時間を節約することです。",
-          "contrast_ja": "言い直しに使う。理由なく何度も繰り返さない。"
+          "contrast_ja": "言い直しに使う。理由なく何度も繰り返さない。",
+          "example_highlights": [
+            "Let me put it another way"
+          ]
         }
       ]
     },
@@ -3831,14 +5846,20 @@
           "meaning_ja": "確認を受け取る",
           "example_en": "I hope to receive confirmation by Friday.",
           "example_ja": "金曜日までに確認の連絡を受け取れればと思います。",
-          "contrast_ja": "receive の綴りに注意。confirm は動詞、confirmation は名詞。"
+          "contrast_ja": "receive の綴りに注意。confirm は動詞、confirmation は名詞。",
+          "example_highlights": [
+            "receive confirmation"
+          ]
         },
         {
           "expression": "separate A from B",
           "meaning_ja": "AをBから分ける",
           "example_en": "It is important to separate facts from opinions.",
           "example_ja": "事実と意見を区別することが重要です。",
-          "contrast_ja": "separate の綴りは sep-a-rate。distinct は形容詞で区別された意味。"
+          "contrast_ja": "separate の綴りは sep-a-rate。distinct は形容詞で区別された意味。",
+          "example_highlights": [
+            "separate facts from opinions"
+          ]
         }
       ]
     }

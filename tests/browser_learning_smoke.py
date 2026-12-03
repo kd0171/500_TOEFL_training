@@ -1,0 +1,53 @@
+"""Optional UI smoke tests using an installed Chromium and Playwright."""
+import os, subprocess, tempfile, time, urllib.request, shutil, json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+from playwright.sync_api import sync_playwright
+with tempfile.TemporaryDirectory() as tmp:
+    env={**os.environ,'TOEFL_DATA_DIR':tmp}
+    proc=subprocess.Popen(['python','-m','uvicorn','main:app','--host','127.0.0.1','--port','8765'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    try:
+        for _ in range(60):
+            try: urllib.request.urlopen('http://127.0.0.1:8765/');break
+            except OSError: time.sleep(.15)
+        with sync_playwright() as pw:
+            path=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium')
+            browser=pw.chromium.launch(executable_path=path,args=['--no-sandbox'])
+            for mobile in [False, True]:
+                page=browser.new_page(viewport={'width':390 if mobile else 1366,'height':844 if mobile else 900},is_mobile=mobile,has_touch=mobile)
+                errors=[];page.on('pageerror',lambda e: errors.append(str(e)))
+                # Test the real shared renderer with local data and actual host styles.
+                # No browser network access is required.
+                host_css=(ROOT/('study_site/style.css' if mobile else 'app/static/style.css')).read_text(encoding='utf-8')
+                css=(ROOT/'study_site/modules.css').read_text(encoding='utf-8')
+                page.set_content('<meta name="viewport" content="width=device-width,initial-scale=1"><style>'+host_css+css+'</style><main><div class="card" id="learning"></div></main>')
+                page.add_script_tag(content=(ROOT/'study_site/modules.js').read_text(encoding='utf-8'))
+                modules=json.loads((ROOT/'study_site/learning_modules.json').read_text(encoding='utf-8'))['modules']
+                page.evaluate('(modules)=>LearningLibrary.mount(document.querySelector("#learning"),modules)',modules)
+                page.locator('[data-lm="task"]').select_option('email')
+                page.locator('[data-lm="cat"]').select_option('core.email')
+                module=page.locator('[data-module="core.email"]')
+                assert module.locator('.lm-format').count()==3
+                assert module.locator('.lm-expression').count()==23
+                assert module.locator('.lm-highlight').count()>=23
+                assert module.locator('.lm-mail-en').first.inner_text()=='Dear Professor Morgan,'
+                assert module.locator('.lm-mail-en').first.is_visible()
+                module.locator('.lm-full').first.locator('summary').click()
+                assert 'Best regards,\nAlex Chen' in module.locator('.lm-full-text').first.inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                module.locator('.lm-expression').first.scroll_into_view_if_needed()
+                if os.environ.get('UI_SCREENSHOT_DIR'):
+                    page.screenshot(path=os.path.join(os.environ['UI_SCREENSHOT_DIR'],'learning_'+('mobile' if mobile else 'desktop')+'.png'))
+                page.locator('[data-lm="hide"]').check()
+                assert module.locator('.lm-expression h4').first.inner_text()=='英語を思い出す'
+                assert not module.locator('.lm-revealed-word').first.is_visible()
+                module.locator('.lm-reveal summary').first.click()
+                assert module.locator('.lm-revealed-word').first.is_visible()
+                page.locator('[data-lm="hide"]').uncheck()
+                page.locator('[data-lm="cat"]').select_option('email.request')
+                assert page.locator('[data-module="email.request"] .lm-format').count()==1
+                assert not errors,errors
+                page.close()
+            browser.close()
+            print('Desktop and 390px mobile learning UI passed')
+    finally: proc.terminate();proc.wait()

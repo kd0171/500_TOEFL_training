@@ -8,6 +8,22 @@ I would appreciate it if you could ...|～していただけるとありがた�
 Please let me know if ...|～ならお知らせください|Please let me know if you need any further information.|追加情報が必要でしたらお知らせください。|Let me know は連絡を求める。Keep me updated は継続的な進捗を求める。
 Thank you for your time and consideration.|お時間とご検討に感謝します|Thank you for your time and consideration. I look forward to hearing from you.|お時間を割いてご検討いただきありがとうございます。ご返信をお待ちしております。|Thanks for your help は親しい相手向け。consideration は検討してもらう場面。
 Best regards,|敬意を込めて（結び）|Best regards,\nAlex|よろしくお願いいたします。\nアレックス|Kind regards も一般的。Best や Thanks は相手との関係によってカジュアル。
+Dear Professor + surname,|教授への丁寧な宛名|Dear Professor Morgan,|モーガン教授へ|Dear Professor Morgan が自然。Professor に名だけを続けるのは避ける（相手が希望する呼び方を優先）。
+Dear + team name,|担当部署への宛名|Dear Admissions Team,|入学担当者様|担当者名が不明な場合に使える。To whom it may concern は相手を特定できない場合の非常に形式的な表現。
+Hi + first name,|同級生・友人への挨拶|Hi Jamie,|ジェイミーへ|Hello も自然。Hey はより親しい相手向け。Dear は親しい人にも使えるが事務的な場面ではより改まった印象。
+I am writing regarding ...|～に関してご連絡しています|I am writing regarding the upcoming workshop.|今度の講座についてご連絡しています。|regarding の後ろは名詞。I am writing to ask about ... は問い合わせの目的をより明確にする。
+I wanted to ask if ...|～かどうか尋ねたいと思いまして|I wanted to ask if you could help me with the presentation.|発表の件で手伝ってもらえないかと思いまして。|過去形 wanted は現在の依頼を柔らかくすることがある。I want to ask より控えめ。
+Unfortunately, ...|残念ながら～|Unfortunately, I will be unable to attend the meeting.|残念ながら会議に参加できません。|I'm afraid ... も悪い知らせを和らげる。謝罪そのものではない。
+Due to ...|～のために|Due to a scheduling conflict, I need to change our appointment.|予定が重なったため、面談日時を変更する必要があります。|due to + 名詞句。because + 主語・動詞のある節。
+Could you please ...?|～していただけますか|Could you please send me the updated schedule?|最新版の日程表を送っていただけますか。|Can you ...? は直接的。please の位置と文脈によっては強い依頼にも聞こえる。
+How about ...?|～はどうでしょうか|How about meeting at the campus café?|大学のカフェで会うのはどうでしょうか。|How about + 名詞/動名詞。Would you be willing to ...? は相手の意思を丁寧に確認する。
+I would be happy to ...|喜んで～します|I would be happy to provide further details if necessary.|必要であれば喜んで詳細を提供します。|I can ... は可能性・能力を表す。would be happy to は協力する意思を添える。
+Thank you for your understanding.|ご理解ありがとうございます|Thank you for your understanding.|ご理解ありがとうございます。|Thank you for considering my request は判断・検討をお願いした後に自然。for の後は名詞/動名詞。
+I look forward to hearing from you.|ご返信をお待ちしています|I look forward to hearing from you.|ご返信をお待ちしております。|to は前置詞なので hearing。Look forward to hear は不可。返信不要の通知では必須でない。
+Kind regards,|丁寧な結び|Kind regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|Best regards とほぼ同じ。Sincerely はより改まった書簡でよく使う。
+Sincerely,|改まった結び|Sincerely,\nAlex Chen|敬具（改まった結び）\nアレックス・チェン|米式の正式な書簡で一般的。Best regards は日常の業務メールにも使いやすい。
+Best,|ややカジュアルな結び|Best,\nAlex|ではまた。\nアレックス|Best regards より簡潔でカジュアル。教授や初対面の相手には関係に応じて選ぶ。
+See you,|友人への結び|See you,\nAlex|またね。\nアレックス|近く会う予定のある友人などに自然。初対面の担当者には不向き。
 @core.discussion|discussion|教授の問いに直接答え、独自の論拠と具体例を展開する。|立場→理由→具体例→必要なら反論への応答。学生の意見を繰り返すだけにしない。|Although + 節、despite + 名詞/動名詞。Although ... but ... の二重接続を避ける。|一般論の複数名詞・不可算名詞には無冠詞が自然な場合が多い。evidence/information は不可算。
 I would argue that ...|私は～と主張したい|I would argue that practical skills deserve greater attention in higher education.|高等教育では実践的な能力をもっと重視すべきだと考えます。|I believe は信念・意見、I would argue は根拠を示す議論向け。
 While X makes a valid point, ...|Xの指摘はもっともだが～|While Nina makes a valid point about costs, the long-term benefits should not be overlooked.|ニーナの費用に関する指摘はもっともですが、長期的な利益も見逃すべきではありません。|I disagree with X より譲歩が明確。while はここでは時間でなく対比。

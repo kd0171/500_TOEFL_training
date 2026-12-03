@@ -14,7 +14,7 @@ class AppTests(unittest.TestCase):
   if cls.original is not None:cls.snapshot.write_bytes(cls.original)
   elif cls.snapshot.exists():cls.snapshot.unlink()
  def test_workflow(self):
-  d=C.get('/api/library').json();qs=d['questions'];self.assertEqual(len(qs),86);self.assertEqual(len(d['categories']),107); self.assertEqual(len(d['learning_modules']),96); self.assertEqual(sum(len(m['expressions']) for m in d['learning_modules']),277)
+  d=C.get('/api/library').json();qs=d['questions'];self.assertEqual(len(qs),86);self.assertEqual(len(d['categories']),107); self.assertEqual(len(d['learning_modules']),96); self.assertEqual(sum(len(m['expressions']) for m in d['learning_modules']),293)
   m=C.get('/study/learning_modules.json').json(); self.assertEqual(m['modules'],d['learning_modules']); self.assertEqual({x['id'] for x in m['modules'] if x['dimension']!='core'},{x['id'] for x in d['categories'] if x['dimension']!='error'})
   self.assertTrue(all(v==2 for v in collections.Counter((q['task_type'],q['primary_category']) for q in qs).values()))
   q=next(q for q in qs if q['task_type']=='email');a=C.post('/api/attempts',json={'question_id':q['id']}).json();aid=a['id'];self.assertEqual(a['time_limit_seconds'],420)

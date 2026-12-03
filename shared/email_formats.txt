@@ -1,0 +1,163 @@
+# Each example: @module|title|register|recipient|subject|scenario|scenario_ja; three numbered requirements and five parts (role|en|ja|note)
+@core.email|教授への丁寧な依頼|Formal|Professor Morgan|Request to change office-hour appointment|You have an appointment with your professor, but a compulsory lab session overlaps with it.|教授との面談が必修実験と重なってしまいました。
+!Explain the conflict.|予定が重なった理由を説明する。
+!Suggest another time.|別の日時を提案する。
+!Ask whether you should prepare anything.|事前準備について尋ねる。
+Salutation|Dear Professor Morgan,|モーガン教授へ|肩書＋姓。Dear の直後にカンマは置かない。
+Opening|I am writing to ask whether we could reschedule our appointment on Wednesday.|水曜日の面談の日程を変更できないか伺うためにご連絡しています。|最初の文で用件を明示する。
+Body|A compulsory lab session has been moved to the same time, so I will be unable to attend. Would it be possible to meet on Thursday afternoon instead? I am available anytime after 2 p.m. Also, could you let me know whether I should prepare any materials before our meeting?|必修実験が同じ時間に変更されたため、参加できなくなりました。代わりに木曜日の午後にお会いすることは可能でしょうか。午後2時以降ならいつでも空いています。また、面談前に何か資料を準備すべきか教えていただけますか。|3つの要求をすべて満たす。理由→代替日時→確認質問。
+Closing|I apologize for the inconvenience and appreciate your flexibility. I look forward to hearing from you.|ご不便をおかけし申し訳ありません。柔軟なご対応に感謝します。ご返信をお待ちしております。|感謝や謝罪、必要なら返信への言及を添える。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|結びの語句の後にカンマ、改行して氏名。
+@core.email|同級生への連絡|Semi-formal|Jamie|Saturday study session|You and a classmate planned to study together, but you need to change the location.|同級生との勉強会の場所を変更する必要があります。
+!Explain why the original location is unavailable.|元の場所が使えない理由を説明する。
+!Suggest a new place.|別の場所を提案する。
+!Ask your classmate to confirm.|相手に確認を求める。
+Salutation|Hi Jamie,|ジェイミーへ|同級生には Hi＋名前 が自然。
+Opening|I'm writing about our study session on Saturday.|土曜日の勉強会の件で連絡しています。|関係が近くても用件は明確に。
+Body|The library will be closed for maintenance, so we won't be able to use our usual study room. How about meeting at the campus café instead? It has a quiet area upstairs, and we could go over our notes there from 10 a.m. Would that work for you?|図書館はメンテナンスで閉まるので、いつもの自習室は使えません。代わりに大学のカフェで会うのはどうでしょうか。上階に静かな場所があり、10時からそこでノートを見直せます。都合はどうですか。|How about + 動名詞で協力的に提案する。
+Closing|Let me know what you think. Thanks for being flexible!|どう思うか教えてね。柔軟に対応してくれてありがとう。|短く自然に返答を促す。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|Best は比較的カジュアルな結び。
+@core.email|友人への招待|Informal|Sam|Picnic on Sunday|You are organizing a picnic and want to invite a friend.|ピクニックを企画して友人を招待します。
+!Describe the event.|イベントを説明する。
+!Say what your friend could bring.|持ってきてほしいものを伝える。
+!Ask if your friend can come.|参加できるか確認する。
+Salutation|Hi Sam,|サムへ|親しい友人なら Hey Sam, も自然。
+Opening|I'm planning a picnic in Riverside Park this Sunday and thought you might like to join us.|今週の日曜日にリバーサイド公園でピクニックをする予定で、君も来ないかなと思って。|招待の用件を直接伝える。
+Body|We're meeting near the main entrance at noon. A few friends from my class are coming, and we'll bring sandwiches and play some games. If you can, could you bring something to drink? No worries if you don't have time to pick anything up.|正午に正面入口付近で集合します。クラスの友人も何人か来て、サンドイッチを持ち寄り、ゲームをする予定です。もしできれば飲み物を持ってきてくれる？買う時間がなければ気にしなくていいよ。|日時・場所・持ち物を具体化。縮約形は自然。
+Closing|Let me know if you can make it. Hope to see you there!|来られるか教えてね。会えるといいな！|make it は参加・到着できるという口語。
+Sign-off|See you,\nAlex|またね。\nアレックス|友人向けの自然な結び。堅苦しくする必要はない。
+@email.request|機材の貸出期間延長|Formal|Equipment Desk|Request to extend equipment loan|You borrowed a camera from the university and need it for two more days.|大学から借りたカメラをあと2日使いたい状況です。
+!Explain why you need the camera longer.|延長が必要な理由を説明する。
+!Request a new return date.|新しい返却日を依頼する。
+!Offer to follow any required procedure.|必要な手続きに応じる旨を伝える。
+Salutation|Dear Equipment Desk Team,|機材貸出担当者様|担当者名が不明なら部署名を使える。
+Opening|I am writing to request a two-day extension of my camera loan.|カメラの貸出期間を2日延長していただきたくご連絡しています。|request + 名詞で依頼を特定する。
+Body|Our outdoor filming session was postponed because of heavy rain, and we still need to record several scenes. Would it be possible to return the camera on Friday rather than Wednesday? I would be happy to complete any additional paperwork or pay the applicable extension fee.|大雨で屋外撮影が延期され、まだ数場面撮影する必要があります。水曜ではなく金曜に返却することは可能でしょうか。追加書類の記入や該当する延長料金の支払いにも応じます。|理由・新期限・条件への対応を明示。
+Closing|Thank you for considering my request.|ご検討いただきありがとうございます。|依頼への感謝。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.inquiry|語学ワークショップへの問い合わせ|Formal|Language Center|Questions about workshop registration|You are interested in a university language workshop but the information is incomplete.|大学の語学講座に関心がありますが情報が不足しています。
+!Explain your interest.|関心の理由を説明する。
+!Ask about eligibility and fees.|参加資格と料金を尋ねる。
+!Ask how to register.|登録方法を尋ねる。
+Salutation|Dear Language Center Team,|語学センター担当者様|部署宛ての挨拶。
+Opening|I am interested in your upcoming conversation workshop and would like to ask a few questions.|今度の会話講座に関心があり、いくつか質問させていただきたいです。|問い合わせの背景を提示。
+Body|I would like to improve my speaking skills before studying abroad next semester. Could you tell me whether students at my level are eligible and whether there is a participation fee? I would also appreciate information about the registration process and the deadline for applications.|来学期の留学前に会話力を向上させたいです。私のレベルの学生に参加資格があるか、参加費があるか教えていただけますか。登録手順と申込期限についても情報をいただけるとありがたいです。|間接疑問文は平叙文の語順。
+Closing|Thank you for your assistance. I look forward to hearing from you.|ご協力ありがとうございます。ご返信をお待ちしております。|質問の結び。
+Sign-off|Kind regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧で自然な結び。
+@email.apology|資料送付の遅れ|Semi-formal|Maya|Sorry about the delayed slides|You promised to send slides to a classmate yesterday but forgot.|昨日同級生にスライドを送る約束を忘れました。
+!Apologize for the delay.|遅れを謝罪する。
+!Explain what happened.|事情を説明する。
+!Say how you will fix the problem.|対処方法を伝える。
+Salutation|Hi Maya,|マヤへ|同級生向け。
+Opening|I'm sorry for not sending you the slides yesterday as promised.|約束どおり昨日スライドを送らなくてごめんなさい。|sorry for + 動名詞。
+Body|I got caught up preparing for another assignment and completely forgot to upload the file. I realize this may have delayed your part of the project. I've attached the slides now, and I can help you review them this evening if that would be useful. I'll set a reminder for our next deadline to avoid making the same mistake.|別の課題の準備に追われ、ファイルのアップロードをすっかり忘れていました。あなたの担当部分を遅らせたかもしれません。今スライドを添付しました。役に立つなら今晩一緒に確認できます。同じミスを避けるため次の締切のリマインダーを設定します。|説明は簡潔にし、責任と対策を示す。
+Closing|Thanks for your patience, and sorry again.|待ってくれてありがとう。改めてごめんなさい。|謝罪を繰り返しすぎない。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|同級生向けの結び。
+@email.complaint|壊れたデスクライト|Formal|Customer Service|Defective desk lamp|A desk lamp you purchased online stopped working after one day.|オンライン購入したデスクライトが1日で故障しました。
+!Describe the problem.|問題を説明する。
+!Explain its impact.|影響を説明する。
+!Request a solution.|解決策を求める。
+Salutation|Dear Customer Service Team,|カスタマーサービス担当者様|宛先の部署名。
+Opening|I am writing about a desk lamp I purchased from your online store last week.|先週貴店のオンラインストアで購入したデスクライトについてご連絡しています。|購入物を特定する。
+Body|The lamp stopped working after only one day, even though I followed the setup instructions. I need it to study in the evenings, so the defect has caused considerable inconvenience. Could you arrange a replacement at no additional cost? If the item is out of stock, I would prefer a full refund. I can provide the order number and photographs if necessary.|説明書どおりに設置しましたが、わずか1日で点灯しなくなりました。夜の勉強に必要なので、この故障で大変不便しています。追加費用なしで交換品を手配していただけますか。在庫切れの場合は全額返金を希望します。必要なら注文番号と写真を提供できます。|事実→影響→具体的な解決。
+Closing|I would appreciate your prompt assistance.|速やかにご対応いただけるとありがたいです。|丁寧さを維持。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.suggestion|新入生案内の改善|Semi-formal|Student Committee|Idea for campus orientation|You have an idea to improve orientation for new students.|新入生向け案内の改善案があります。
+!Identify a problem.|問題を指摘する。
+!Propose an improvement.|改善案を提案する。
+!Explain its benefit.|利点を説明する。
+Salutation|Hi everyone,|皆さんへ|複数の同級生に自然。
+Opening|I'd like to suggest a small improvement to our campus orientation program.|大学案内プログラムの小さな改善を提案したいです。|提案を明示。
+Body|Last year, some new students had difficulty finding their classrooms after the tour. I suggest creating a simple digital map with links to the main lecture buildings. We could include a QR code in the welcome booklet so students can access the map whenever they need it. This would make it easier for them to navigate the campus independently.|昨年、一部の新入生はツアー後に教室を見つけるのに苦労しました。主要講義棟へのリンクを含む簡単なデジタル地図の作成を提案します。歓迎冊子にQRコードを載せれば必要なときにアクセスできます。自力でキャンパス内を移動しやすくなるでしょう。|suggest + 動名詞。実施方法と効果。
+Closing|I'd be interested to hear what you think.|皆さんの意見を聞きたいです。|意見を求める。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|協力的な結び。
+@email.invitation|研究発表会への招待|Formal|Dr. Lee|Invitation to student research showcase|You are organizing a student research event and want to invite a lecturer.|学生研究発表会に講師を招待します。
+!Describe the event.|イベントを説明する。
+!Explain why you are inviting the lecturer.|招待理由を説明する。
+!Ask for a response.|返答を求める。
+Salutation|Dear Dr. Lee,|リー博士へ|Dr.＋姓。
+Opening|On behalf of the student research committee, I would like to invite you to our research showcase.|学生研究委員会を代表し、研究発表会にご招待いたします。|on behalf of で代表者を示す。
+Body|The event will take place in the main auditorium on April 18 from 2 to 4 p.m. Students will present their projects and discuss their findings with visitors. Given your experience in supervising undergraduate research, we believe your feedback would be particularly valuable. We would be delighted if you could attend and take part in the discussion.|イベントは4月18日午後2時から4時に大講堂で行います。学生が研究を発表し、来場者と結果を議論します。学部研究の指導経験を踏まえると先生の助言は特に有益だと考えています。ご参加いただき議論に加わっていただけると幸いです。|日時・場所・招待理由。
+Closing|Please let me know by April 10 if you are available.|4月10日までにご都合をお知らせください。|回答期限を示す。
+Sign-off|Kind regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.acceptance|学習支援ボランティアの承諾|Semi-formal|Jordan|Accepting the tutoring role|You have been offered a volunteer tutoring role.|学習支援ボランティアへの参加を打診されました。
+!Thank the organizer.|主催者に感謝する。
+!Accept the role.|役割を引き受ける。
+!Ask about preparation.|準備について尋ねる。
+Salutation|Hi Jordan,|ジョーダンへ|知っている担当者への挨拶。
+Opening|Thank you for offering me the opportunity to volunteer as a tutor. I'd be happy to accept.|チューターとしてボランティアをする機会をいただきありがとうございます。喜んで引き受けます。|感謝と承諾を明確に。
+Body|I'm available on Tuesday afternoons and can start next week. I have some experience helping younger students with mathematics, so I'm looking forward to contributing to the program. Could you let me know whether there is a training session beforehand and what materials I should bring to my first session?|火曜午後は空いており来週から始められます。年下の学生に数学を教えた経験があるので活動に貢献できるのを楽しみにしています。事前研修があるか、初回に何を持参すべきか教えていただけますか。|開始時期・経験・準備を確認。
+Closing|Thanks again for the opportunity.|機会をいただき改めてありがとうございます。|感謝で締める。
+Sign-off|Best regards,\nAlex|よろしくお願いいたします。\nアレックス|相手との関係に応じた結び。
+@email.refusal|イベント運営の辞退|Semi-formal|Taylor|Re: festival volunteer team|A friend has invited you to help organize a festival, but you cannot commit.|友人から祭りの運営を頼まれましたが参加できません。
+!Thank your friend.|感謝を伝える。
+!Explain why you cannot help.|参加できない理由を説明する。
+!Offer an alternative way to help.|代替の協力方法を提案する。
+Salutation|Hi Taylor,|テイラーへ|友人向け。
+Opening|Thanks so much for thinking of me for the festival team. I'm afraid I won't be able to take on the role this time.|祭りのチームに誘ってくれてありがとう。残念ながら今回はその役割を引き受けられません。|感謝→明確な辞退。
+Body|My final exams are scheduled for the same week, and I don't think I could give the project the time it deserves. However, I'd be happy to help design the event poster before my exam period begins. I can also put you in touch with a classmate who has experience organizing similar events.|期末試験が同じ週にあり、企画に必要な時間を割けそうにありません。ただ試験期間が始まる前にポスターのデザインを手伝えます。同様のイベント運営経験のある同級生を紹介することもできます。|理由を伝え、無理のない代替案。
+Closing|I hope the festival goes well!|祭りがうまくいくといいね！|前向きに結ぶ。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|親しい相手への結び。
+@email.rescheduling|相談予約の日程変更|Formal|Academic Advisor|Rescheduling my advising session|You need to change an advising session because of a timetable conflict.|時間割の都合で履修相談の予約を変更します。
+!Identify the original appointment.|元の予約を特定する。
+!Explain the conflict.|理由を説明する。
+!Offer alternative times.|代替日時を提案する。
+Salutation|Dear Ms. Rivera,|リベラ様|Ms.＋姓。
+Opening|I am writing to ask if we could reschedule our advising session on Monday at 11 a.m.|月曜午前11時の履修相談の日程を変更できないか伺います。|元の日時を明示。
+Body|A required seminar has been moved to Monday morning, and I am unable to miss it. I would still like to discuss my course choices before registration closes. I am available on Tuesday after 3 p.m. or on Wednesday morning. Would either of these times work for you? If not, I can try to make another time available.|必修セミナーが月曜午前に移動し、欠席できません。履修登録が終わる前に科目選択について相談したいです。火曜午後3時以降か水曜午前が空いています。どちらかご都合はいかがですか。難しければ別の時間を調整します。|理由・候補・柔軟性。
+Closing|I apologize for the inconvenience and thank you for your understanding.|ご不便をおかけして申し訳ありません。ご理解に感謝します。|変更に伴う配慮。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.clarification|レポートの提出条件の確認|Formal|Professor Hall|Clarification of report requirements|The instructions for a report leave you unsure about the required references.|レポートの参考文献の要件が不明です。
+!Explain your understanding.|現在の理解を説明する。
+!Ask about acceptable sources.|認められる資料を尋ねる。
+!Confirm the deadline.|締切を確認する。
+Salutation|Dear Professor Hall,|ホール教授へ|肩書＋姓。
+Opening|I am writing to clarify a few requirements for the upcoming report.|次回のレポートの要件をいくつか確認するためご連絡しています。|確認対象を明示。
+Body|My understanding is that we need to cite at least three academic sources. Could you clarify whether books and peer-reviewed articles are both acceptable, or whether we should use journal articles exclusively? I would also like to confirm that the report is due on Friday at midnight, as stated on the course website.|少なくとも3件の学術資料を引用する必要があると理解しています。書籍と査読論文の両方が認められるのか、学術誌論文だけを使用すべきなのか教えていただけますか。また授業サイトの記載どおり金曜の深夜が提出締切であることも確認したいです。|理解済みの情報と疑問点を分離する。
+Closing|Thank you for helping me avoid any misunderstanding.|誤解を避けるためにご協力いただきありがとうございます。|確認への感謝。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.notification|教室変更のお知らせ|Semi-formal|Study Club Members|Room change for Thursday|The room reserved for your study club is unavailable.|勉強会用に予約した教室が利用できなくなりました。
+!Explain the change.|変更を説明する。
+!Provide the new location and time.|新しい場所と日時を伝える。
+!Tell members what to do.|参加者への対応を伝える。
+Salutation|Hi everyone,|皆さんへ|複数宛ての挨拶。
+Opening|Just a quick note to let you know that Thursday's study club meeting has been moved to a different room.|木曜日の勉強会の場所が変更になったのでお知らせします。|通知の用件をすぐ伝える。
+Body|Our usual room is being used for a university event, so we'll meet in Room 204 of the science building instead. The starting time is still 5 p.m. Please bring the same reading materials as planned, and let anyone who may not have received this message know about the change.|いつもの教室が大学のイベントに使用されるため、代わりに理学棟204号室で集合します。開始は変わらず午後5時です。予定どおりの資料を持参し、この連絡を受け取っていない人にも変更を知らせてください。|変更点と変わらない点、必要な行動。
+Closing|Thanks for your understanding. See you on Thursday!|ご理解ありがとう。木曜日に会いましょう！|簡潔に結ぶ。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|同級生向け。
+@email.appreciation|就職相談へのお礼|Formal|Ms. Patel|Thank you for your career advice|A university career advisor helped you prepare for an interview.|大学のキャリア相談員が面接準備を支援してくれました。
+!Thank the advisor.|相談員に感謝する。
+!Explain how the advice helped.|助言がどのように役立ったか説明する。
+!Describe your next step.|今後の行動を述べる。
+Salutation|Dear Ms. Patel,|パテル様|敬称＋姓。
+Opening|Thank you very much for taking the time to help me prepare for my interview last week.|先週、面接準備のために時間を割いていただき本当にありがとうございます。|感謝の対象を具体的に。
+Body|Your advice on providing specific examples helped me organize my answers and feel much more confident. I completed the interview yesterday and was able to explain my previous experience clearly. I plan to continue practicing the techniques you recommended and will let you know how the application progresses.|具体例を示すという助言のおかげで回答を整理でき、より自信がつきました。昨日面接を終え、これまでの経験を明確に説明できました。勧めていただいた方法を練習し続け、応募の進捗もお知らせします。|効果・今後の行動を具体化。
+Closing|I truly appreciate your support.|ご支援に心から感謝します。|感謝を自然に締める。
+Sign-off|Kind regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|丁寧な結び。
+@email.follow_up|奨学金申請の進捗確認|Formal|Scholarship Office|Follow-up on scholarship application|You submitted a scholarship application three weeks ago and have not received an update.|3週間前に奨学金に応募しましたが、その後連絡がありません。
+!Identify your application.|申請を特定する。
+!Ask about its status.|進捗を尋ねる。
+!Offer additional information if needed.|必要なら追加情報を提供する旨を伝える。
+Salutation|Dear Scholarship Office Team,|奨学金担当者様|部署宛ての挨拶。
+Opening|I am following up on the scholarship application I submitted three weeks ago.|3週間前に提出した奨学金申請について確認するためご連絡しています。|以前の連絡を特定する。
+Body|I received a confirmation of receipt but have not yet heard whether the review process has been completed. Could you let me know when applicants are likely to receive a decision? I would be happy to provide any additional documents or information if my application is incomplete.|受領確認は届きましたが、審査が完了したかはまだ連絡を受けていません。応募者にいつ頃結果が通知されるか教えていただけますか。書類が不足していれば追加書類や情報を提供します。|催促ではなく状況を丁寧に確認。
+Closing|Thank you for your time and assistance.|お時間とご協力に感謝します。|丁寧な締め。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|署名。
+@email.negotiation|勤務時間の調整|Formal|Ms. Davis|Proposed adjustment to my work schedule|Your new class schedule conflicts with one of your shifts at a part-time job.|新しい授業の時間割がアルバイトのシフトと重なります。
+!Explain the conflict.|予定の衝突を説明する。
+!Propose an alternative arrangement.|代替条件を提案する。
+!Show willingness to compromise.|譲歩する意思を示す。
+Salutation|Dear Ms. Davis,|デービス様|敬称＋姓。
+Opening|I would like to discuss a possible adjustment to my work schedule next month.|来月の勤務時間の調整について相談したいです。|交渉の対象を明示。
+Body|A required course now takes place during my Wednesday afternoon shift. Would it be possible for me to work on Friday afternoons instead? I would also be willing to cover an extra Saturday shift if that would help the team. I understand that staffing needs come first, and I am open to other arrangements that would work for everyone.|必修科目が水曜午後のシフト時間に行われます。代わりに金曜午後に勤務できますか。チームの役に立つなら追加で土曜シフトにも入れます。人員配置が優先されると理解しており、皆に都合のよい別の案にも応じます。|相手の事情と具体的な交換条件を示す。
+Closing|I hope we can find a mutually acceptable solution.|双方が受け入れられる解決策を見つけられればと思います。|協力的に締める。
+Sign-off|Best regards,\nAlex Chen|よろしくお願いいたします。\nアレックス・チェン|署名。
+@email.problem_solving|共同作業ファイルの問題|Semi-formal|Project Team|Temporary solution for file sharing|Your group cannot access a shared document shortly before a deadline.|締切直前にグループの共有資料へアクセスできなくなりました。
+!Describe the problem.|問題を説明する。
+!Propose a temporary solution.|一時的な対処を提案する。
+!Explain the next step.|次の対応を説明する。
+Salutation|Hi everyone,|皆さんへ|グループ宛て。
+Opening|We've run into a problem with our shared project document, and several of us can no longer edit it.|共有のプロジェクト資料に問題が発生し、何人かが編集できなくなりました。|問題の状況を具体化。
+Body|Since our deadline is tomorrow, I suggest that we send our individual sections by email for now. I can combine them into a single document and circulate it for review by 6 p.m. Meanwhile, I'll contact the IT support team to find out why access was lost. Please send me your latest version by 4 p.m.|締切は明日なので、当面は各担当部分をメールで送ることを提案します。私が1つの資料にまとめ、午後6時までに確認用に共有できます。その間にITサポートへ連絡し、アクセスを失った原因を調べます。午後4時までに最新版を送ってください。|暫定対応と担当・期限を示す。
+Closing|Thanks for your cooperation. Let me know if you have a better idea.|協力ありがとう。もっとよい案があれば教えてください。|協力を促す。
+Sign-off|Best,\nAlex|ではまた。\nアレックス|グループ向け。
