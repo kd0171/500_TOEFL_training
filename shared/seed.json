@@ -1,0 +1,3954 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "topic.education",
+      "label": "Education / 教育",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.work",
+      "label": "Work & Career / 仕事",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.business",
+      "label": "Business & Economics / 経済・経営",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.technology",
+      "label": "Technology & AI / 技術",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.society",
+      "label": "Society & Policy / 社会",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.environment",
+      "label": "Environment / 環境",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.health",
+      "label": "Health & Lifestyle / 健康",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.culture",
+      "label": "Culture & Arts / 文化",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.travel",
+      "label": "Travel & Transportation / 交通・旅行",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.development",
+      "label": "Personal Development / 自己成長",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.relationships",
+      "label": "Relationships / 人間関係",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.housing",
+      "label": "Housing & Facilities / 住居・施設",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.shopping",
+      "label": "Shopping & Services / 消費",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.media",
+      "label": "Media & Information / メディア",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.ethics",
+      "label": "Ethics / 倫理",
+      "dimension": "topic"
+    },
+    {
+      "id": "topic.science",
+      "label": "Science & Research / 科学・研究",
+      "dimension": "topic"
+    },
+    {
+      "id": "email.request",
+      "label": "Request / 依頼",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.inquiry",
+      "label": "Inquiry / 問い合わせ",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.apology",
+      "label": "Apology / 謝罪",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.complaint",
+      "label": "Complaint / 苦情",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.suggestion",
+      "label": "Suggestion / 提案",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.invitation",
+      "label": "Invitation / 招待",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.acceptance",
+      "label": "Acceptance / 承諾",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.refusal",
+      "label": "Refusal / 辞退",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.rescheduling",
+      "label": "Rescheduling / 日程変更",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.clarification",
+      "label": "Clarification / 確認",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.notification",
+      "label": "Notification / 通知",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.appreciation",
+      "label": "Appreciation / 感謝",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.follow_up",
+      "label": "Follow-up / 進捗確認",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.negotiation",
+      "label": "Negotiation / 交渉",
+      "dimension": "email_function"
+    },
+    {
+      "id": "email.problem_solving",
+      "label": "Problem-solving / 問題解決",
+      "dimension": "email_function"
+    },
+    {
+      "id": "discussion.agree_disagree",
+      "label": "Agree / Disagree / 賛否",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.comparison",
+      "label": "Comparative Evaluation / 比較",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.policy",
+      "label": "Policy Recommendation / 政策提案",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.advantages_disadvantages",
+      "label": "Advantages & Disadvantages / 利点・欠点",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.prioritization",
+      "label": "Prioritization / 優先順位",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.cause_effect",
+      "label": "Cause & Effect / 因果",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.problem_solution",
+      "label": "Problem & Solution / 問題解決",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.future",
+      "label": "Future Prediction / 将来予測",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.ethics",
+      "label": "Ethical Evaluation / 倫理",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.allocation",
+      "label": "Resource Allocation / 資源配分",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.conditional",
+      "label": "Conditional Support / 条件付き賛成",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "discussion.perspective",
+      "label": "Multiple Perspectives / 多面的評価",
+      "dimension": "discussion_function"
+    },
+    {
+      "id": "interview.habits",
+      "label": "Personal Habits",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.experience",
+      "label": "Personal Experience",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.preference",
+      "label": "Personal Preference",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.description",
+      "label": "Description",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.motivation",
+      "label": "Personal Motivation",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.hypothetical",
+      "label": "Hypothetical Situation",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.comparison",
+      "label": "Comparison",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.opinion",
+      "label": "General Opinion",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.social",
+      "label": "Social Implications",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.policy",
+      "label": "Policy Opinion",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.future",
+      "label": "Future Prediction",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "interview.advice",
+      "label": "Advice",
+      "dimension": "interview_function"
+    },
+    {
+      "id": "argument.efficiency",
+      "label": "Economic Efficiency",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.fairness",
+      "label": "Equity & Fairness",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.access",
+      "label": "Accessibility",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.freedom",
+      "label": "Individual Freedom",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.welfare",
+      "label": "Social Welfare",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.sustainability",
+      "label": "Sustainability",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.innovation",
+      "label": "Innovation",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.risk",
+      "label": "Risk Management",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.feasibility",
+      "label": "Practical Feasibility",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.incentives",
+      "label": "Incentives",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.long_term",
+      "label": "Long-term Consequences",
+      "dimension": "argument"
+    },
+    {
+      "id": "argument.unintended",
+      "label": "Unintended Consequences",
+      "dimension": "argument"
+    },
+    {
+      "id": "language.grammar",
+      "label": "Grammar",
+      "dimension": "language"
+    },
+    {
+      "id": "language.tense",
+      "label": "Tense",
+      "dimension": "language"
+    },
+    {
+      "id": "language.articles",
+      "label": "Articles",
+      "dimension": "language"
+    },
+    {
+      "id": "language.prepositions",
+      "label": "Prepositions",
+      "dimension": "language"
+    },
+    {
+      "id": "language.countability",
+      "label": "Countability",
+      "dimension": "language"
+    },
+    {
+      "id": "language.conditionals",
+      "label": "Conditionals",
+      "dimension": "language"
+    },
+    {
+      "id": "language.relative_clauses",
+      "label": "Relative Clauses",
+      "dimension": "language"
+    },
+    {
+      "id": "language.modals",
+      "label": "Modal Verbs",
+      "dimension": "language"
+    },
+    {
+      "id": "language.word_order",
+      "label": "Word Order",
+      "dimension": "language"
+    },
+    {
+      "id": "language.word_form",
+      "label": "Word Form",
+      "dimension": "language"
+    },
+    {
+      "id": "language.vocabulary",
+      "label": "Vocabulary",
+      "dimension": "language"
+    },
+    {
+      "id": "language.collocation",
+      "label": "Collocation",
+      "dimension": "language"
+    },
+    {
+      "id": "language.phrasal_verbs",
+      "label": "Phrasal Verbs",
+      "dimension": "language"
+    },
+    {
+      "id": "language.sentence_patterns",
+      "label": "Sentence Patterns",
+      "dimension": "language"
+    },
+    {
+      "id": "language.nuance",
+      "label": "Nuance",
+      "dimension": "language"
+    },
+    {
+      "id": "language.register",
+      "label": "Register",
+      "dimension": "language"
+    },
+    {
+      "id": "language.discourse",
+      "label": "Discourse",
+      "dimension": "language"
+    },
+    {
+      "id": "language.pragmatics",
+      "label": "Pragmatics",
+      "dimension": "language"
+    },
+    {
+      "id": "language.spoken",
+      "label": "Spoken Language",
+      "dimension": "language"
+    },
+    {
+      "id": "language.spelling",
+      "label": "Spelling",
+      "dimension": "language"
+    },
+    {
+      "id": "error.grammar",
+      "label": "Grammar Error",
+      "dimension": "error"
+    },
+    {
+      "id": "error.usage",
+      "label": "Usage Error",
+      "dimension": "error"
+    },
+    {
+      "id": "error.word_choice",
+      "label": "Word Choice",
+      "dimension": "error"
+    },
+    {
+      "id": "error.naturalness",
+      "label": "Unnatural Expression",
+      "dimension": "error"
+    },
+    {
+      "id": "error.precision",
+      "label": "Lexical Precision",
+      "dimension": "error"
+    },
+    {
+      "id": "error.meaning",
+      "label": "Meaning Mismatch",
+      "dimension": "error"
+    },
+    {
+      "id": "error.nuance",
+      "label": "Nuance Mismatch",
+      "dimension": "error"
+    },
+    {
+      "id": "error.register",
+      "label": "Register Mismatch",
+      "dimension": "error"
+    },
+    {
+      "id": "error.expression_gap",
+      "label": "Expression Gap",
+      "dimension": "error"
+    },
+    {
+      "id": "error.argument_gap",
+      "label": "Argument Gap",
+      "dimension": "error"
+    },
+    {
+      "id": "error.coherence",
+      "label": "Coherence",
+      "dimension": "error"
+    },
+    {
+      "id": "error.task",
+      "label": "Task Fulfillment",
+      "dimension": "error"
+    },
+    {
+      "id": "error.optional",
+      "label": "Optional Improvement",
+      "dimension": "error"
+    },
+    {
+      "id": "error.spelling",
+      "label": "Spelling",
+      "dimension": "error"
+    },
+    {
+      "id": "register.Formal",
+      "label": "Formal",
+      "dimension": "register"
+    },
+    {
+      "id": "register.Semi-formal",
+      "label": "Semi-formal",
+      "dimension": "register"
+    },
+    {
+      "id": "register.Informal",
+      "label": "Informal",
+      "dimension": "register"
+    },
+    {
+      "id": "register.Academic",
+      "label": "Academic",
+      "dimension": "register"
+    },
+    {
+      "id": "register.Conversational",
+      "label": "Conversational",
+      "dimension": "register"
+    },
+    {
+      "id": "register.Neutral",
+      "label": "Neutral",
+      "dimension": "register"
+    }
+  ],
+  "questions": [
+    {
+      "id": "email-request-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Deadline extension",
+      "primary_category": "email.request",
+      "category_ids": [
+        "email.request",
+        "topic.education",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your statistics assignment is due on Monday. You have been asked to help at a university event over the weekend and will have less time to finish the assignment than expected.",
+      "recipient": "Professor",
+      "subject": "Deadline extension",
+      "requirements": [
+        "Explain the conflict",
+        "Request a specific new deadline",
+        "Describe what you have already completed"
+      ]
+    },
+    {
+      "id": "email-request-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Study room access",
+      "primary_category": "email.request",
+      "category_ids": [
+        "email.request",
+        "topic.housing",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "The study room in your residence hall closes at 8 p.m. Several residents have evening classes and cannot use it before closing.",
+      "recipient": "Residence manager",
+      "subject": "Study room access",
+      "requirements": [
+        "Describe the situation",
+        "Ask whether the hours could be extended",
+        "Suggest a way to keep the room secure"
+      ]
+    },
+    {
+      "id": "email-inquiry-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Research volunteer opportunity",
+      "primary_category": "email.inquiry",
+      "category_ids": [
+        "email.inquiry",
+        "topic.science",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You read a notice about a university study that is looking for student volunteers. The notice does not explain the expected commitment or the training provided.",
+      "recipient": "Research coordinator",
+      "subject": "Research volunteer opportunity",
+      "requirements": [
+        "Explain your interest",
+        "Ask about time commitments and training",
+        "Ask how to apply"
+      ]
+    },
+    {
+      "id": "email-inquiry-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Field trip information",
+      "primary_category": "email.inquiry",
+      "category_ids": [
+        "email.inquiry",
+        "topic.travel",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your department is organizing a weekend field trip. You want to join but the announcement does not provide details about transportation or accommodation.",
+      "recipient": "Student travel office",
+      "subject": "Field trip information",
+      "requirements": [
+        "Explain why you want to participate",
+        "Ask about travel and accommodation",
+        "Ask about the registration deadline"
+      ]
+    },
+    {
+      "id": "email-apology-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Missed lab preparation",
+      "primary_category": "email.apology",
+      "category_ids": [
+        "email.apology",
+        "topic.education",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You agreed to prepare materials for a lab session, but you forgot to upload them before your partner began working.",
+      "recipient": "Lab partner",
+      "subject": "Missed lab preparation",
+      "requirements": [
+        "Apologize",
+        "Explain what happened without blaming others",
+        "Offer a specific way to help"
+      ]
+    },
+    {
+      "id": "email-apology-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Missed birthday gathering",
+      "primary_category": "email.apology",
+      "category_ids": [
+        "email.apology",
+        "topic.relationships",
+        "register.Informal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You promised to attend a friend’s birthday gathering, but an unexpected family commitment prevented you from attending.",
+      "recipient": "Friend",
+      "subject": "Missed birthday gathering",
+      "requirements": [
+        "Apologize for missing the gathering",
+        "Explain the circumstances",
+        "Suggest a way to celebrate together"
+      ]
+    },
+    {
+      "id": "email-complaint-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Repeated heating problem",
+      "primary_category": "email.complaint",
+      "category_ids": [
+        "email.complaint",
+        "topic.housing",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "The heating in your apartment has stopped working several times this month. A previous repair did not solve the problem, and you are finding it difficult to study at home.",
+      "recipient": "Building manager",
+      "subject": "Repeated heating problem",
+      "requirements": [
+        "Describe the recurring problem",
+        "Explain its impact",
+        "Request a specific follow-up"
+      ]
+    },
+    {
+      "id": "email-complaint-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Incorrect textbook order",
+      "primary_category": "email.complaint",
+      "category_ids": [
+        "email.complaint",
+        "topic.shopping",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You ordered a textbook for a course and received an older edition that does not contain several required chapters. The course starts next week.",
+      "recipient": "Customer service representative",
+      "subject": "Incorrect textbook order",
+      "requirements": [
+        "Explain the order problem",
+        "Describe why timing matters",
+        "Request a suitable solution"
+      ]
+    },
+    {
+      "id": "email-suggestion-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Library orientation",
+      "primary_category": "email.suggestion",
+      "category_ids": [
+        "email.suggestion",
+        "topic.education",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Several new students in your course have trouble finding academic sources and using the library’s online catalog.",
+      "recipient": "Library director",
+      "subject": "Library orientation",
+      "requirements": [
+        "Describe the difficulty",
+        "Propose an orientation activity",
+        "Explain how it could benefit students"
+      ]
+    },
+    {
+      "id": "email-suggestion-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Reducing event waste",
+      "primary_category": "email.suggestion",
+      "category_ids": [
+        "email.suggestion",
+        "topic.environment",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your student association organizes monthly events that produce a large amount of disposable packaging. You want to suggest a practical change.",
+      "recipient": "Student association",
+      "subject": "Reducing event waste",
+      "requirements": [
+        "Describe the current practice",
+        "Propose a feasible alternative",
+        "Explain how members could participate"
+      ]
+    },
+    {
+      "id": "email-invitation-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "International film evening",
+      "primary_category": "email.invitation",
+      "category_ids": [
+        "email.invitation",
+        "topic.culture",
+        "register.Informal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You are helping organize a film evening featuring movies from different countries. A classmate recently mentioned an interest in international cinema.",
+      "recipient": "Classmate",
+      "subject": "International film evening",
+      "requirements": [
+        "Invite your classmate",
+        "Describe the event and its timing",
+        "Explain how they can take part"
+      ]
+    },
+    {
+      "id": "email-invitation-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Student seminar invitation",
+      "primary_category": "email.invitation",
+      "category_ids": [
+        "email.invitation",
+        "topic.science",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your student club is planning a seminar about scientific communication. You would like to invite a researcher whose work is relevant.",
+      "recipient": "Guest researcher",
+      "subject": "Student seminar invitation",
+      "requirements": [
+        "Introduce the club and event",
+        "Explain why you are inviting this person",
+        "Provide practical details and request a reply"
+      ]
+    },
+    {
+      "id": "email-acceptance-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Peer mentoring invitation",
+      "primary_category": "email.acceptance",
+      "category_ids": [
+        "email.acceptance",
+        "topic.work",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "The career center has invited you to become a peer mentor for first-year students next term. You would like to accept but need to coordinate your availability.",
+      "recipient": "Career center coordinator",
+      "subject": "Peer mentoring invitation",
+      "requirements": [
+        "Accept the invitation",
+        "Explain relevant experience",
+        "Clarify when you are available"
+      ]
+    },
+    {
+      "id": "email-acceptance-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Community garden project",
+      "primary_category": "email.acceptance",
+      "category_ids": [
+        "email.acceptance",
+        "topic.society",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "A community organization has asked you to help with a weekend garden project. You are interested and have a few practical questions.",
+      "recipient": "Volunteer coordinator",
+      "subject": "Community garden project",
+      "requirements": [
+        "Confirm that you can participate",
+        "Explain what you can contribute",
+        "Ask what you should bring"
+      ]
+    },
+    {
+      "id": "email-refusal-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Committee invitation",
+      "primary_category": "email.refusal",
+      "category_ids": [
+        "email.refusal",
+        "topic.work",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have been invited to join a committee that meets twice a week. You cannot take on the role this semester but want to remain involved.",
+      "recipient": "Student club president",
+      "subject": "Committee invitation",
+      "requirements": [
+        "Thank the person",
+        "Politely decline and explain why",
+        "Offer another way to contribute"
+      ]
+    },
+    {
+      "id": "email-refusal-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Weekend trip",
+      "primary_category": "email.refusal",
+      "category_ids": [
+        "email.refusal",
+        "topic.relationships",
+        "register.Informal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "A friend has invited you on a weekend trip that would be expensive and difficult to fit around your studies.",
+      "recipient": "Friend",
+      "subject": "Weekend trip",
+      "requirements": [
+        "Respond appreciatively",
+        "Explain why you cannot join",
+        "Suggest an alternative activity"
+      ]
+    },
+    {
+      "id": "email-rescheduling-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Group meeting change",
+      "primary_category": "email.rescheduling",
+      "category_ids": [
+        "email.rescheduling",
+        "topic.education",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your group planned to rehearse a presentation on Thursday evening. A compulsory class has been moved to the same time.",
+      "recipient": "Project group",
+      "subject": "Group meeting change",
+      "requirements": [
+        "Explain the scheduling conflict",
+        "Propose alternative times",
+        "Describe how you will prepare beforehand"
+      ]
+    },
+    {
+      "id": "email-rescheduling-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Career consultation",
+      "primary_category": "email.rescheduling",
+      "category_ids": [
+        "email.rescheduling",
+        "topic.work",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You booked a career consultation for Tuesday morning, but an important university appointment has been scheduled at the same time.",
+      "recipient": "Career adviser",
+      "subject": "Career consultation",
+      "requirements": [
+        "Explain the conflict",
+        "Request a new appointment",
+        "Mention what you hope to discuss"
+      ]
+    },
+    {
+      "id": "email-clarification-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Assignment requirements",
+      "primary_category": "email.clarification",
+      "category_ids": [
+        "email.clarification",
+        "topic.education",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "The written instructions for your course project say it should be completed individually, but a recent class announcement mentioned group presentations.",
+      "recipient": "Course instructor",
+      "subject": "Assignment requirements",
+      "requirements": [
+        "Describe the apparent inconsistency",
+        "Ask specific questions about the requirements",
+        "Explain why clarification is important"
+      ]
+    },
+    {
+      "id": "email-clarification-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Article submission instructions",
+      "primary_category": "email.clarification",
+      "category_ids": [
+        "email.clarification",
+        "topic.media",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You are contributing to a student newsletter. The editor sent two different word limits and formatting instructions.",
+      "recipient": "Newsletter editor",
+      "subject": "Article submission instructions",
+      "requirements": [
+        "Identify the conflicting instructions",
+        "Ask which requirements apply",
+        "Confirm when you plan to submit"
+      ]
+    },
+    {
+      "id": "email-notification-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Common room closure",
+      "primary_category": "email.notification",
+      "category_ids": [
+        "email.notification",
+        "topic.housing",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "As a student representative, you have learned that the residence hall common room will be unavailable for several days because of repairs.",
+      "recipient": "Residence hall residents",
+      "subject": "Common room closure",
+      "requirements": [
+        "Inform residents of the closure",
+        "Explain the reason and dates",
+        "Suggest alternatives for studying or meeting"
+      ]
+    },
+    {
+      "id": "email-notification-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Shared file access problem",
+      "primary_category": "email.notification",
+      "category_ids": [
+        "email.notification",
+        "topic.technology",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "The shared folder for your project has become inaccessible to several team members shortly before a deadline.",
+      "recipient": "Project team",
+      "subject": "Shared file access problem",
+      "requirements": [
+        "Describe the issue",
+        "Explain the temporary solution",
+        "Tell members what action to take"
+      ]
+    },
+    {
+      "id": "email-appreciation-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Internship support",
+      "primary_category": "email.appreciation",
+      "category_ids": [
+        "email.appreciation",
+        "topic.work",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have just completed a short internship. Your supervisor gave you detailed feedback and introduced you to colleagues in another department.",
+      "recipient": "Internship supervisor",
+      "subject": "Internship support",
+      "requirements": [
+        "Express your thanks",
+        "Describe what you learned",
+        "Explain how you hope to apply it"
+      ]
+    },
+    {
+      "id": "email-appreciation-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Exam preparation help",
+      "primary_category": "email.appreciation",
+      "category_ids": [
+        "email.appreciation",
+        "topic.education",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "A student tutor helped you understand a difficult course topic before an exam. You want to thank them and provide an update.",
+      "recipient": "Peer tutor",
+      "subject": "Exam preparation help",
+      "requirements": [
+        "Thank the tutor",
+        "Explain how their help made a difference",
+        "Offer a way to keep in touch or help in return"
+      ]
+    },
+    {
+      "id": "email-follow_up-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Research assistant application",
+      "primary_category": "email.follow_up",
+      "category_ids": [
+        "email.follow_up",
+        "topic.science",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Two weeks ago, you sent a professor an application for a research assistant position. You have not received a response and another opportunity requires a decision soon.",
+      "recipient": "Professor",
+      "subject": "Research assistant application",
+      "requirements": [
+        "Refer to your earlier message",
+        "Politely ask for an update",
+        "Explain your timing constraint"
+      ]
+    },
+    {
+      "id": "email-follow_up-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Deposit refund",
+      "primary_category": "email.follow_up",
+      "category_ids": [
+        "email.follow_up",
+        "topic.shopping",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You returned rented equipment three weeks ago and were told that your deposit would be refunded within ten days. The refund has not appeared.",
+      "recipient": "Equipment rental office",
+      "subject": "Deposit refund",
+      "requirements": [
+        "Provide details of the rental",
+        "Ask about the status of the refund",
+        "Offer any information needed to resolve it"
+      ]
+    },
+    {
+      "id": "email-negotiation-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Exam-period shifts",
+      "primary_category": "email.negotiation",
+      "category_ids": [
+        "email.negotiation",
+        "topic.work",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your work shifts overlap with important exam preparation sessions. You want to continue working but need a temporary adjustment.",
+      "recipient": "Part-time job supervisor",
+      "subject": "Exam-period shifts",
+      "requirements": [
+        "Explain the situation",
+        "Propose a temporary schedule",
+        "Explain how you can help cover other shifts"
+      ]
+    },
+    {
+      "id": "email-negotiation-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Shared household expenses",
+      "primary_category": "email.negotiation",
+      "category_ids": [
+        "email.negotiation",
+        "topic.housing",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You and your roommate share household expenses, but your schedules and use of shared supplies have changed. You want to discuss a fairer arrangement.",
+      "recipient": "Roommate",
+      "subject": "Shared household expenses",
+      "requirements": [
+        "Explain the issue respectfully",
+        "Propose a new arrangement",
+        "Suggest discussing it together"
+      ]
+    },
+    {
+      "id": "email-problem_solving-1",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Online presentation issue",
+      "primary_category": "email.problem_solving",
+      "category_ids": [
+        "email.problem_solving",
+        "topic.technology",
+        "register.Formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You are scheduled to deliver an online presentation tomorrow, but the university video platform repeatedly disconnects on your laptop.",
+      "recipient": "University IT support",
+      "subject": "Online presentation issue",
+      "requirements": [
+        "Describe the technical issue",
+        "Explain what you have tried",
+        "Ask for help or propose a backup plan"
+      ]
+    },
+    {
+      "id": "email-problem_solving-2",
+      "revision": 1,
+      "task_type": "email",
+      "title": "Venue capacity problem",
+      "primary_category": "email.problem_solving",
+      "category_ids": [
+        "email.problem_solving",
+        "topic.society",
+        "register.Semi-formal",
+        "language.pragmatics",
+        "language.register"
+      ],
+      "time_limit_seconds": 420,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "Your club’s event has received more registrations than expected, and the booked room cannot safely accommodate everyone.",
+      "recipient": "Event organizing team",
+      "subject": "Venue capacity problem",
+      "requirements": [
+        "Explain the problem",
+        "Suggest a practical alternative",
+        "Describe how participants should be informed"
+      ]
+    },
+    {
+      "id": "discussion-agree_disagree-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Mandatory attendance",
+      "primary_category": "discussion.agree_disagree",
+      "category_ids": [
+        "discussion.agree_disagree",
+        "topic.education",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.incentives"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Some instructors believe that attendance should count toward students’ grades. Others believe that grades should reflect only demonstrated learning. Do you think university courses should grade attendance?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Attendance encourages students to stay engaged and makes discussion-based classes more productive."
+        },
+        {
+          "name": "Leo",
+          "response": "Students have different responsibilities outside class, and attendance does not necessarily show how much they have learned."
+        }
+      ]
+    },
+    {
+      "id": "discussion-agree_disagree-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "AI study assistants",
+      "primary_category": "discussion.agree_disagree",
+      "category_ids": [
+        "discussion.agree_disagree",
+        "topic.technology",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.incentives"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Many students now use AI tools to explain difficult concepts. Some educators argue that universities should actively encourage this practice. Do you agree?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "AI can provide immediate explanations and help students who are reluctant to ask questions in class."
+        },
+        {
+          "name": "Leo",
+          "response": "Students may accept incorrect explanations or rely on the tools instead of developing independent reasoning."
+        }
+      ]
+    },
+    {
+      "id": "discussion-comparison-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Career preparation",
+      "primary_category": "discussion.comparison",
+      "category_ids": [
+        "discussion.comparison",
+        "topic.work",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.access"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Universities can prepare students for employment through internships or through project-based courses with real clients. Which approach is generally more beneficial?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Internships introduce students to workplace expectations and help them develop professional contacts."
+        },
+        {
+          "name": "Leo",
+          "response": "Client projects allow more students to practice professional skills without having to leave campus or find a placement."
+        }
+      ]
+    },
+    {
+      "id": "discussion-comparison-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "News sources",
+      "primary_category": "discussion.comparison",
+      "category_ids": [
+        "discussion.comparison",
+        "topic.media",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.access"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "People increasingly receive news through either traditional news organizations or independent online creators. Which source is generally more useful for understanding public issues?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Established news organizations have editorial processes and can investigate complex events."
+        },
+        {
+          "name": "Leo",
+          "response": "Independent creators can explain neglected issues in accessible ways and offer a wider variety of perspectives."
+        }
+      ]
+    },
+    {
+      "id": "discussion-policy-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Campus transportation",
+      "primary_category": "discussion.policy",
+      "category_ids": [
+        "discussion.policy",
+        "topic.travel",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.feasibility",
+        "argument.sustainability"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A university wants to reduce the number of students driving to campus. What policy would be most effective, and why?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "The university should subsidize public transportation passes so that taking a bus or train is less expensive."
+        },
+        {
+          "name": "Leo",
+          "response": "It should improve bicycle routes and parking because many students live close enough to cycle."
+        }
+      ]
+    },
+    {
+      "id": "discussion-policy-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Food waste",
+      "primary_category": "discussion.policy",
+      "category_ids": [
+        "discussion.policy",
+        "topic.environment",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.feasibility",
+        "argument.sustainability"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Local governments want to reduce food waste from restaurants. What measure should they introduce?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "They should require businesses to track and report how much food they throw away."
+        },
+        {
+          "name": "Leo",
+          "response": "They should make it easier for restaurants to donate safe surplus food to community organizations."
+        }
+      ]
+    },
+    {
+      "id": "discussion-advantages_disadvantages-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Cashless campus",
+      "primary_category": "discussion.advantages_disadvantages",
+      "category_ids": [
+        "discussion.advantages_disadvantages",
+        "topic.technology",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Some universities are considering making all campus purchases cashless. Do the advantages of this change outweigh the disadvantages?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Cashless payments make transactions faster and reduce the need to handle cash."
+        },
+        {
+          "name": "Leo",
+          "response": "Some students may not have easy access to banking services, and technical problems could prevent purchases."
+        }
+      ]
+    },
+    {
+      "id": "discussion-advantages_disadvantages-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Fitness tracking",
+      "primary_category": "discussion.advantages_disadvantages",
+      "category_ids": [
+        "discussion.advantages_disadvantages",
+        "topic.health",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Fitness tracking devices are becoming common among students. Do you think their overall impact on well-being is positive?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Seeing progress can encourage people to exercise regularly and establish healthier habits."
+        },
+        {
+          "name": "Leo",
+          "response": "Constantly monitoring numbers can create unnecessary pressure and distract people from how they actually feel."
+        }
+      ]
+    },
+    {
+      "id": "discussion-prioritization-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Customer service or innovation",
+      "primary_category": "discussion.prioritization",
+      "category_ids": [
+        "discussion.prioritization",
+        "topic.business",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A small company has limited funds for improvement. Should it focus on improving customer service or developing innovative products?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Better service encourages existing customers to return and recommend the company to others."
+        },
+        {
+          "name": "Leo",
+          "response": "New products can help the company reach different customers and remain competitive in the long term."
+        }
+      ]
+    },
+    {
+      "id": "discussion-prioritization-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Arts funding",
+      "primary_category": "discussion.prioritization",
+      "category_ids": [
+        "discussion.prioritization",
+        "topic.culture",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.efficiency",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A city has extra funding for cultural activities. Should it prioritize preserving historical buildings or supporting contemporary artists?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Historical buildings connect residents to their community’s past and can attract visitors."
+        },
+        {
+          "name": "Leo",
+          "response": "Supporting living artists encourages new ideas and gives younger residents opportunities to participate in cultural life."
+        }
+      ]
+    },
+    {
+      "id": "discussion-cause_effect-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Remote communication",
+      "primary_category": "discussion.cause_effect",
+      "category_ids": [
+        "discussion.cause_effect",
+        "topic.relationships",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.unintended",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Digital communication allows people to stay connected across long distances. How has this changed the quality of personal relationships?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "People can maintain friendships despite moving to another city or country."
+        },
+        {
+          "name": "Leo",
+          "response": "Frequent short messages may replace more meaningful conversations and make relationships feel less personal."
+        }
+      ]
+    },
+    {
+      "id": "discussion-cause_effect-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Remote work and cities",
+      "primary_category": "discussion.cause_effect",
+      "category_ids": [
+        "discussion.cause_effect",
+        "topic.business",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.unintended",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "More employees can work from home instead of commuting every day. What is likely to be the most important effect on city centers?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Local businesses near offices may lose customers as fewer people commute."
+        },
+        {
+          "name": "Leo",
+          "response": "Reduced traffic could make city centers more attractive places to live and spend leisure time."
+        }
+      ]
+    },
+    {
+      "id": "discussion-problem_solution-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Group project participation",
+      "primary_category": "discussion.problem_solution",
+      "category_ids": [
+        "discussion.problem_solution",
+        "topic.education",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.feasibility"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "In group projects, some students contribute much more than others. What is the best way for instructors to address unequal participation?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Each student should submit a record of their individual contribution so that instructors can grade fairly."
+        },
+        {
+          "name": "Leo",
+          "response": "Instructors should assign clear roles at the beginning and check progress regularly instead of focusing only on grades."
+        }
+      ]
+    },
+    {
+      "id": "discussion-problem_solution-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Affordable student housing",
+      "primary_category": "discussion.problem_solution",
+      "category_ids": [
+        "discussion.problem_solution",
+        "topic.housing",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.feasibility"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Many university towns have a shortage of affordable housing. What is the most effective way for universities to respond?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Universities should build more student residences near campus."
+        },
+        {
+          "name": "Leo",
+          "response": "They should work with local landlords and transportation providers to make existing housing more accessible."
+        }
+      ]
+    },
+    {
+      "id": "discussion-future-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Public science communication",
+      "primary_category": "discussion.future",
+      "category_ids": [
+        "discussion.future",
+        "topic.science",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.innovation",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Scientists increasingly communicate directly with the public through podcasts, videos, and social media. How might this change the relationship between science and society?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "More direct communication could make research easier to understand and increase public interest."
+        },
+        {
+          "name": "Leo",
+          "response": "Complex findings may be oversimplified when researchers feel pressure to attract attention online."
+        }
+      ]
+    },
+    {
+      "id": "discussion-future-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Physical stores",
+      "primary_category": "discussion.future",
+      "category_ids": [
+        "discussion.future",
+        "topic.shopping",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.innovation",
+        "argument.long_term"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Online shopping continues to grow. What role do you think physical stores will play in the future?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Physical stores will focus on experiences and advice that customers cannot easily get online."
+        },
+        {
+          "name": "Leo",
+          "response": "Many customers will still prefer local stores for everyday goods, particularly when they need something immediately."
+        }
+      ]
+    },
+    {
+      "id": "discussion-ethics-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Personal data for public services",
+      "primary_category": "discussion.ethics",
+      "category_ids": [
+        "discussion.ethics",
+        "topic.ethics",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A city could use anonymized travel data from smartphones to improve public transportation. Is it appropriate to use such data for public planning?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Better information could improve routes and reduce congestion for everyone."
+        },
+        {
+          "name": "Leo",
+          "response": "Even when data is anonymized, people may not fully understand how information about their movements is used."
+        }
+      ]
+    },
+    {
+      "id": "discussion-ethics-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Automated hiring",
+      "primary_category": "discussion.ethics",
+      "category_ids": [
+        "discussion.ethics",
+        "topic.work",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.fairness",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Some employers use computer programs to screen job applications before a person reviews them. Is this a fair way to select candidates?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Automated screening can apply the same criteria to every applicant and reduce the time required."
+        },
+        {
+          "name": "Leo",
+          "response": "Programs may overlook unusual qualifications or reproduce unfair patterns from past hiring decisions."
+        }
+      ]
+    },
+    {
+      "id": "discussion-allocation-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Community facilities",
+      "primary_category": "discussion.allocation",
+      "category_ids": [
+        "discussion.allocation",
+        "topic.society",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.access",
+        "argument.welfare"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A city can afford either to renovate its public library or to build a new sports facility. Which investment should it make?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Libraries provide free access to information, quiet study space, and technology for people of all ages."
+        },
+        {
+          "name": "Leo",
+          "response": "Sports facilities promote physical health and create opportunities for residents to meet each other."
+        }
+      ]
+    },
+    {
+      "id": "discussion-allocation-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Research investment",
+      "primary_category": "discussion.allocation",
+      "category_ids": [
+        "discussion.allocation",
+        "topic.science",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.access",
+        "argument.welfare"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "A university has a limited amount of research funding. Should it concentrate the money on a few promising projects or distribute smaller grants to many researchers?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Concentrated funding allows researchers to pursue ambitious projects that need expensive equipment."
+        },
+        {
+          "name": "Leo",
+          "response": "Smaller grants encourage diverse ideas and give early-career researchers a chance to prove themselves."
+        }
+      ]
+    },
+    {
+      "id": "discussion-conditional-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Recorded lectures",
+      "primary_category": "discussion.conditional",
+      "category_ids": [
+        "discussion.conditional",
+        "topic.education",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.freedom",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Some students want every university lecture to be recorded and made available online. Under what circumstances, if any, should universities do this?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Recordings help students review difficult material and catch up when they are ill."
+        },
+        {
+          "name": "Leo",
+          "response": "If recordings are always available, students may stop attending classes and lose opportunities to interact."
+        }
+      ]
+    },
+    {
+      "id": "discussion-conditional-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Tourism limits",
+      "primary_category": "discussion.conditional",
+      "category_ids": [
+        "discussion.conditional",
+        "topic.environment",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.freedom",
+        "argument.risk"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Popular natural attractions sometimes limit the number of visitors per day. Should such restrictions be used, and if so, when?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Visitor limits are necessary when tourism threatens fragile ecosystems."
+        },
+        {
+          "name": "Leo",
+          "response": "Restrictions can make travel more expensive or difficult, especially for visitors with limited time."
+        }
+      ]
+    },
+    {
+      "id": "discussion-perspective-1",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Measuring success",
+      "primary_category": "discussion.perspective",
+      "category_ids": [
+        "discussion.perspective",
+        "topic.development",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.welfare",
+        "argument.incentives"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "People often measure personal success by career achievements, income, or personal satisfaction. Which measure should receive the most attention?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Career achievements reflect sustained effort and can create opportunities for others."
+        },
+        {
+          "name": "Leo",
+          "response": "Personal satisfaction is more meaningful because people have different goals and circumstances."
+        }
+      ]
+    },
+    {
+      "id": "discussion-perspective-2",
+      "revision": 1,
+      "task_type": "discussion",
+      "title": "Healthy campus habits",
+      "primary_category": "discussion.perspective",
+      "category_ids": [
+        "discussion.perspective",
+        "topic.health",
+        "register.Academic",
+        "language.discourse",
+        "language.sentence_patterns",
+        "argument.welfare",
+        "argument.incentives"
+      ],
+      "time_limit_seconds": 600,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "professor": "Universities want to encourage healthier habits. Should they focus more on individual responsibility or on changing the campus environment?",
+      "students": [
+        {
+          "name": "Maya",
+          "response": "Students need to learn to make responsible choices that they can continue after graduation."
+        },
+        {
+          "name": "Leo",
+          "response": "Affordable healthy meals and accessible exercise facilities make good choices easier for everyone."
+        }
+      ]
+    },
+    {
+      "id": "interview-education-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Learning methods",
+      "primary_category": "topic.education",
+      "category_ids": [
+        "topic.education",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about learning methods. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you usually prepare for an important exam?",
+          "category_ids": [
+            "topic.education",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a learning method that has worked particularly well for you.",
+          "category_ids": [
+            "topic.education",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think students learn better independently or with classmates? Why?",
+          "category_ids": [
+            "topic.education",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How should universities help students develop effective study habits?",
+          "category_ids": [
+            "topic.education",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-education-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "University courses",
+      "primary_category": "topic.education",
+      "category_ids": [
+        "topic.education",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about university courses. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kinds of courses do you most enjoy taking?",
+          "category_ids": [
+            "topic.education",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a course that changed the way you think about a subject.",
+          "category_ids": [
+            "topic.education",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Should students take courses outside their main field of study? Why?",
+          "category_ids": [
+            "topic.education",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How might university courses change in the next ten years?",
+          "category_ids": [
+            "topic.education",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-work-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Career goals",
+      "primary_category": "topic.work",
+      "category_ids": [
+        "topic.work",
+        "register.Conversational",
+        "language.spoken",
+        "interview.future",
+        "interview.experience",
+        "interview.preference",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about career goals. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kind of work would you like to do in the future?",
+          "category_ids": [
+            "topic.work",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a skill you have developed that could help you in your career.",
+          "category_ids": [
+            "topic.work",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Would you prefer a job with a predictable routine or one with frequent changes? Why?",
+          "category_ids": [
+            "topic.work",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can employers help young workers adjust to professional life?",
+          "category_ids": [
+            "topic.work",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-work-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Teamwork",
+      "primary_category": "topic.work",
+      "category_ids": [
+        "topic.work",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about teamwork. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How often do you work with other people on a project?",
+          "category_ids": [
+            "topic.work",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a time when cooperation helped you achieve a goal.",
+          "category_ids": [
+            "topic.work",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What makes a person an effective team member?",
+          "category_ids": [
+            "topic.work",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "Do you think remote work will change how teams collaborate in the future?",
+          "category_ids": [
+            "topic.work",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-business-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Shopping choices",
+      "primary_category": "topic.business",
+      "category_ids": [
+        "topic.business",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about shopping choices. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What factors do you consider when buying something expensive?",
+          "category_ids": [
+            "topic.business",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a product or service that you felt was particularly good value.",
+          "category_ids": [
+            "topic.business",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think people should prioritize price or quality when shopping?",
+          "category_ids": [
+            "topic.business",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How might businesses encourage customers to make more responsible purchasing decisions?",
+          "category_ids": [
+            "topic.business",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-business-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Local businesses",
+      "primary_category": "topic.business",
+      "category_ids": [
+        "topic.business",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about local businesses. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kinds of local businesses do you visit regularly?",
+          "category_ids": [
+            "topic.business",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a positive experience at a small business.",
+          "category_ids": [
+            "topic.business",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What advantages do small businesses have over large companies?",
+          "category_ids": [
+            "topic.business",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What could communities do to help local businesses remain successful?",
+          "category_ids": [
+            "topic.business",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-technology-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Digital tools",
+      "primary_category": "topic.technology",
+      "category_ids": [
+        "topic.technology",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about digital tools. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Which digital tools do you use most often in your daily life?",
+          "category_ids": [
+            "topic.technology",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a time when technology helped you solve a problem.",
+          "category_ids": [
+            "topic.technology",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think people have become too dependent on digital devices?",
+          "category_ids": [
+            "topic.technology",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How might digital tools change the way people study in the future?",
+          "category_ids": [
+            "topic.technology",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-technology-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Artificial intelligence",
+      "primary_category": "topic.technology",
+      "category_ids": [
+        "topic.technology",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about artificial intelligence. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Have you ever used an AI tool for a personal or academic task?",
+          "category_ids": [
+            "topic.technology",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a task for which you would or would not want to use AI.",
+          "category_ids": [
+            "topic.technology",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What skills will become more important as AI tools improve?",
+          "category_ids": [
+            "topic.technology",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How should universities help students use AI responsibly?",
+          "category_ids": [
+            "topic.technology",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-society-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Volunteering",
+      "primary_category": "topic.society",
+      "category_ids": [
+        "topic.society",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.hypothetical",
+        "interview.motivation",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about volunteering. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Have you ever volunteered or helped with a community activity?",
+          "category_ids": [
+            "topic.society",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "What kind of volunteer work would you be interested in trying?",
+          "category_ids": [
+            "topic.society",
+            "interview.hypothetical"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Why might people choose to volunteer even when they are busy?",
+          "category_ids": [
+            "topic.society",
+            "interview.motivation"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "Should universities encourage students to take part in community service?",
+          "category_ids": [
+            "topic.society",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-society-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Community spaces",
+      "primary_category": "topic.society",
+      "category_ids": [
+        "topic.society",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.description",
+        "interview.social",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about community spaces. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Where do people in your neighborhood usually meet or spend time together?",
+          "category_ids": [
+            "topic.society",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a public space that you enjoy visiting.",
+          "category_ids": [
+            "topic.society",
+            "interview.description"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "How can public spaces help people feel connected to their community?",
+          "category_ids": [
+            "topic.society",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What should local authorities consider when designing new public spaces?",
+          "category_ids": [
+            "topic.society",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-environment-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Everyday environmental habits",
+      "primary_category": "topic.environment",
+      "category_ids": [
+        "topic.environment",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.hypothetical",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about everyday environmental habits. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What do you do in your daily life to reduce waste?",
+          "category_ids": [
+            "topic.environment",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe an environmental practice you would like to adopt.",
+          "category_ids": [
+            "topic.environment",
+            "interview.hypothetical"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Why do some people find it difficult to change their environmental habits?",
+          "category_ids": [
+            "topic.environment",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "Should governments or individuals take more responsibility for protecting the environment?",
+          "category_ids": [
+            "topic.environment",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-environment-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Energy use",
+      "primary_category": "topic.environment",
+      "category_ids": [
+        "topic.environment",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about energy use. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What do you do to save energy at home or at university?",
+          "category_ids": [
+            "topic.environment",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a situation in which you noticed energy being wasted.",
+          "category_ids": [
+            "topic.environment",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What are the advantages of using renewable energy in communities?",
+          "category_ids": [
+            "topic.environment",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How could schools encourage people to use energy more efficiently?",
+          "category_ids": [
+            "topic.environment",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-health-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Exercise",
+      "primary_category": "topic.health",
+      "category_ids": [
+        "topic.health",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.hypothetical",
+        "interview.motivation",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about exercise. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you usually stay physically active?",
+          "category_ids": [
+            "topic.health",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a physical activity you enjoy or would like to try.",
+          "category_ids": [
+            "topic.health",
+            "interview.hypothetical"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think exercising with others is more motivating than exercising alone?",
+          "category_ids": [
+            "topic.health",
+            "interview.motivation"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How could universities make it easier for students to exercise regularly?",
+          "category_ids": [
+            "topic.health",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-health-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Food habits",
+      "primary_category": "topic.health",
+      "category_ids": [
+        "topic.health",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about food habits. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kinds of meals do you usually prepare or eat during the week?",
+          "category_ids": [
+            "topic.health",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a time when you tried a new type of food.",
+          "category_ids": [
+            "topic.health",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think people eat more healthily when they cook for themselves?",
+          "category_ids": [
+            "topic.health",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What could communities do to make healthy food more accessible?",
+          "category_ids": [
+            "topic.health",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-culture-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Movies",
+      "primary_category": "topic.culture",
+      "category_ids": [
+        "topic.culture",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.preference",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about movies. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How often do you watch movies, and what kinds do you enjoy?",
+          "category_ids": [
+            "topic.culture",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a movie that made a strong impression on you.",
+          "category_ids": [
+            "topic.culture",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you prefer watching movies at home or in a cinema? Why?",
+          "category_ids": [
+            "topic.culture",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "Do you think cinemas will remain popular in the future?",
+          "category_ids": [
+            "topic.culture",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-culture-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Cultural events",
+      "primary_category": "topic.culture",
+      "category_ids": [
+        "topic.culture",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.hypothetical",
+        "interview.social",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about cultural events. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What cultural events are popular where you live?",
+          "category_ids": [
+            "topic.culture",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a cultural event that you have attended or would like to attend.",
+          "category_ids": [
+            "topic.culture",
+            "interview.hypothetical"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "How can cultural events help people understand different traditions?",
+          "category_ids": [
+            "topic.culture",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "Should cities spend public money supporting cultural festivals?",
+          "category_ids": [
+            "topic.culture",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-travel-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Public transportation",
+      "primary_category": "topic.travel",
+      "category_ids": [
+        "topic.travel",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.comparison",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about public transportation. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How often do you use public transportation?",
+          "category_ids": [
+            "topic.travel",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a memorable experience using a bus or train.",
+          "category_ids": [
+            "topic.travel",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What are the advantages and disadvantages of relying on public transportation?",
+          "category_ids": [
+            "topic.travel",
+            "interview.comparison"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What should cities do to encourage more people to use public transportation?",
+          "category_ids": [
+            "topic.travel",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-travel-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Travel preferences",
+      "primary_category": "topic.travel",
+      "category_ids": [
+        "topic.travel",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.preference",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about travel preferences. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kinds of places do you enjoy visiting when you travel?",
+          "category_ids": [
+            "topic.travel",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a trip that taught you something new.",
+          "category_ids": [
+            "topic.travel",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Would you rather travel independently or join an organized tour? Why?",
+          "category_ids": [
+            "topic.travel",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can popular destinations balance tourism with the needs of local residents?",
+          "category_ids": [
+            "topic.travel",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-development-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Personal goals",
+      "primary_category": "topic.development",
+      "category_ids": [
+        "topic.development",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.advice"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about personal goals. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What is one goal you are currently working toward?",
+          "category_ids": [
+            "topic.development",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a time when you achieved a difficult goal.",
+          "category_ids": [
+            "topic.development",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Is it better to set ambitious goals or small achievable ones?",
+          "category_ids": [
+            "topic.development",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What advice would you give to someone who has difficulty staying motivated?",
+          "category_ids": [
+            "topic.development",
+            "interview.advice"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-development-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Time management",
+      "primary_category": "topic.development",
+      "category_ids": [
+        "topic.development",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about time management. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you organize your time when you have several commitments?",
+          "category_ids": [
+            "topic.development",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a situation when you had to change your plans unexpectedly.",
+          "category_ids": [
+            "topic.development",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think strict schedules or flexible routines are more effective?",
+          "category_ids": [
+            "topic.development",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can universities help students manage their time independently?",
+          "category_ids": [
+            "topic.development",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-relationships-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Friendship",
+      "primary_category": "topic.relationships",
+      "category_ids": [
+        "topic.relationships",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.description",
+        "interview.comparison",
+        "interview.advice"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about friendship. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you usually keep in touch with your friends?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe an activity you enjoy doing with friends.",
+          "category_ids": [
+            "topic.relationships",
+            "interview.description"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think it is easier to maintain friendships today than in the past?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.comparison"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What advice would you give to someone who has moved to a new city and wants to meet people?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.advice"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-relationships-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Gift giving",
+      "primary_category": "topic.relationships",
+      "category_ids": [
+        "topic.relationships",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about gift giving. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "On what occasions do you usually give gifts?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a gift that you received or gave that was meaningful to you.",
+          "category_ids": [
+            "topic.relationships",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think experiences make better gifts than physical objects? Why?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How do social expectations influence the way people give gifts?",
+          "category_ids": [
+            "topic.relationships",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-housing-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Living arrangements",
+      "primary_category": "topic.housing",
+      "category_ids": [
+        "topic.housing",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.hypothetical",
+        "interview.preference",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about living arrangements. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What do you like about the place where you currently live?",
+          "category_ids": [
+            "topic.housing",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a feature you would look for if you moved to a new home.",
+          "category_ids": [
+            "topic.housing",
+            "interview.hypothetical"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Would you prefer living alone or sharing accommodation with others? Why?",
+          "category_ids": [
+            "topic.housing",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What should universities do to improve student housing?",
+          "category_ids": [
+            "topic.housing",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-housing-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Study spaces",
+      "primary_category": "topic.housing",
+      "category_ids": [
+        "topic.housing",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.description",
+        "interview.social",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about study spaces. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Where do you usually go when you need to concentrate?",
+          "category_ids": [
+            "topic.housing",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a study space that you find particularly useful.",
+          "category_ids": [
+            "topic.housing",
+            "interview.description"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "How does the design of a space affect people’s ability to concentrate?",
+          "category_ids": [
+            "topic.housing",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What should planners consider when creating shared study areas?",
+          "category_ids": [
+            "topic.housing",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-shopping-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Online shopping",
+      "primary_category": "topic.shopping",
+      "category_ids": [
+        "topic.shopping",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.comparison",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about online shopping. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What types of products do you usually buy online?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Tell me about a time when an online purchase met or failed to meet your expectations.",
+          "category_ids": [
+            "topic.shopping",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "What advantages do physical stores offer compared with online shops?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.comparison"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How might shopping habits change as delivery services improve?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-shopping-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Customer service",
+      "primary_category": "topic.shopping",
+      "category_ids": [
+        "topic.shopping",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.preference",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about customer service. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What do you consider good customer service?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a time when someone helped you solve a problem with a product or service.",
+          "category_ids": [
+            "topic.shopping",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Would you rather receive help from a person or use an automated service? Why?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can businesses improve customer service while keeping costs reasonable?",
+          "category_ids": [
+            "topic.shopping",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-media-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "News habits",
+      "primary_category": "topic.media",
+      "category_ids": [
+        "topic.media",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.social",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about news habits. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you usually find out about current events?",
+          "category_ids": [
+            "topic.media",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a news story or topic that recently interested you.",
+          "category_ids": [
+            "topic.media",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "How can people decide whether information online is trustworthy?",
+          "category_ids": [
+            "topic.media",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What should schools do to help students evaluate media sources?",
+          "category_ids": [
+            "topic.media",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-media-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Social media",
+      "primary_category": "topic.media",
+      "category_ids": [
+        "topic.media",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.future"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about social media. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "How do you usually use social media, if at all?",
+          "category_ids": [
+            "topic.media",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a way that social media has been helpful to you or someone you know.",
+          "category_ids": [
+            "topic.media",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think social media encourages meaningful communication?",
+          "category_ids": [
+            "topic.media",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How might social media platforms make online discussions more constructive?",
+          "category_ids": [
+            "topic.media",
+            "interview.future"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-ethics-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Fairness",
+      "primary_category": "topic.ethics",
+      "category_ids": [
+        "topic.ethics",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about fairness. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What does fairness mean to you in everyday situations?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a time when you thought a rule was fair or unfair.",
+          "category_ids": [
+            "topic.ethics",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Should everyone always be treated in exactly the same way? Why or why not?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can institutions make decisions that people consider fair?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-ethics-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Privacy",
+      "primary_category": "topic.ethics",
+      "category_ids": [
+        "topic.ethics",
+        "register.Conversational",
+        "language.spoken",
+        "interview.preference",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about privacy. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What kinds of personal information do you prefer not to share online?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.preference"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a situation in which you had to decide whether to share information.",
+          "category_ids": [
+            "topic.ethics",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "How should people balance convenience and privacy when using digital services?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What responsibilities do organizations have when collecting personal data?",
+          "category_ids": [
+            "topic.ethics",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-science-1",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Scientific curiosity",
+      "primary_category": "topic.science",
+      "category_ids": [
+        "topic.science",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.social"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about scientific curiosity. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "What scientific topics are you interested in learning about?",
+          "category_ids": [
+            "topic.science",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a scientific discovery or invention that you find interesting.",
+          "category_ids": [
+            "topic.science",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Why is it important for people who are not scientists to understand basic scientific ideas?",
+          "category_ids": [
+            "topic.science",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "How can researchers communicate their findings more effectively to the public?",
+          "category_ids": [
+            "topic.science",
+            "interview.social"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    },
+    {
+      "id": "interview-science-2",
+      "revision": 1,
+      "task_type": "interview",
+      "title": "Learning through research",
+      "primary_category": "topic.science",
+      "category_ids": [
+        "topic.science",
+        "register.Conversational",
+        "language.spoken",
+        "interview.habits",
+        "interview.experience",
+        "interview.opinion",
+        "interview.policy"
+      ],
+      "time_limit_seconds": 45,
+      "difficulty": "target",
+      "source": "original_practice_2026",
+      "source_note": "Original practice material; not an ETS item or calibrated difficulty.",
+      "scenario": "You have agreed to participate in a research study about learning through research. An interviewer will ask you four questions.",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Have you ever investigated a question on your own for a class or personal interest?",
+          "category_ids": [
+            "topic.science",
+            "interview.habits"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q2",
+          "text": "Describe a time when you learned something unexpected while investigating a topic.",
+          "category_ids": [
+            "topic.science",
+            "interview.experience"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q3",
+          "text": "Do you think students should be encouraged to conduct their own small research projects?",
+          "category_ids": [
+            "topic.science",
+            "interview.opinion"
+          ],
+          "time_limit_seconds": 45
+        },
+        {
+          "id": "Q4",
+          "text": "What could universities do to make research opportunities more accessible to students?",
+          "category_ids": [
+            "topic.science",
+            "interview.policy"
+          ],
+          "time_limit_seconds": 45
+        }
+      ]
+    }
+  ]
+}

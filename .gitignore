@@ -1,0 +1,7 @@
+/data/
+/study_site/data/
+*.sqlite*
+__pycache__/
+.env*
+.vercel/
+.pytest_cache/

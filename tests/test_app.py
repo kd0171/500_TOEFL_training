@@ -1,0 +1,31 @@
+import os,tempfile,unittest,collections,uuid,time,json,sqlite3
+from pathlib import Path
+TMP=tempfile.TemporaryDirectory();os.environ['TOEFL_DATA_DIR']=TMP.name
+from main import app,DB,conn,get,put
+from fastapi.testclient import TestClient
+C=TestClient(app)
+class AppTests(unittest.TestCase):
+ def test_workflow(self):
+  d=C.get('/api/library').json();qs=d['questions'];self.assertEqual(len(qs),86);self.assertEqual(len(d['categories']),107)
+  self.assertTrue(all(v==2 for v in collections.Counter((q['task_type'],q['primary_category']) for q in qs).values()))
+  q=next(q for q in qs if q['task_type']=='email');a=C.post('/api/attempts',json={'question_id':q['id']}).json();aid=a['id'];self.assertEqual(a['time_limit_seconds'],420)
+  self.assertEqual(C.post(f'/api/attempts/{aid}/save',json={'response':'I would like to ask.'}).json()['response'],'I would like to ask.')
+  a=C.post(f'/api/attempts/{aid}/submit',json={'response':'I would like to ask.'}).json();self.assertEqual(a['status'],'submitted');self.assertEqual(C.post(f'/api/attempts/{aid}/save',json={'response':'changed'}).json()['response'],'I would like to ask.')
+  self.assertEqual(C.post(f'/api/attempts/{aid}/reflection',json={'intended_message':'締切延長をお願いしたい'}).status_code,200)
+  e=C.get('/api/export',params={'kind':'evaluation','attempt_id':aid}).json();self.assertEqual(len(e['data']['reflections']),1)
+  pkg={'schema_version':1,'package_type':'evaluation_result','package_id':str(uuid.uuid4()),'data':{'feedback':[{'id':'f1','attempt_id':aid,'estimated_task_score':4}],'expressions':[{'id':'exp1','expression':'request an extension','meaning_ja':'延長を依頼する','source_category_ids':q['category_ids']}],'expression_occurrences':[{'id':'occ1','attempt_id':aid,'expression_id':'exp1','type':'gap','original':'延長を依頼する'}],'model_answers':[{'id':'mod1','question_id':q['id'],'title':'Sample A','english':'Could I request an extension?','japanese':'延長をお願いできますか。'}]}}
+  self.assertEqual(C.post('/api/import',json=pkg).json()['new'],4);self.assertEqual(C.post('/api/import?commit=true',json=pkg).status_code,200);self.assertTrue(C.post('/api/import?commit=true',json=pkg).json()['already_imported'])
+  self.assertEqual(C.post('/api/review',json={'expression_id':'exp1','rating':'good'}).status_code,200)
+  self.assertEqual(C.get('/api/backup').status_code,200)
+  bad={'schema_version':1,'package_id':'bad','data':{'expressions':[{'id':'x','expression':'x','meaning_ja':'x','category_ids':['unknown']}]}};self.assertEqual(C.post('/api/import?commit=true',json=bad).status_code,400)
+  self.assertEqual(C.post('/api/publish',json={'include':['expressions','expression_occurrences']}).status_code,200);site=C.get('/study/data/study_data.json').json();self.assertEqual(site['data']['expression_occurrences'][0]['question_id'],q['id']);self.assertNotIn('attempts',site['data']);self.assertEqual(C.get('/api/site.zip').status_code,200)
+  i=next(q for q in qs if q['task_type']=='interview');a=C.post('/api/attempts',json={'question_id':i['id'],'mode':'practice','time_limit_seconds':10}).json();aid=a['id']
+  for j in range(4):
+   a=C.post(f'/api/attempts/{aid}/speak',json={'index':j}).json();self.assertIsNotNone(a['deadline']);a=C.post(f'/api/attempts/{aid}/finish_segment',json={'index':j}).json()
+  self.assertEqual(a['status'],'submitted');self.assertEqual(len(a['segments']),4)
+  self.assertEqual(C.post(f'/api/attempts/{aid}/reflection',json={'response_id':'Q1','transcript':'I take the train.'}).status_code,200)
+  a=C.post('/api/attempts',json={'question_id':q['id']}).json();aid=a['id'];
+  with conn() as c:a=get(c,'attempts',aid);a['deadline']=time.time()-1;put(c,'attempts',a)
+  self.assertEqual(C.get(f'/api/attempts/{aid}').json()['submission_type'],'timeout')
+  self.assertEqual(C.get('/').status_code,200)
+if __name__=='__main__':unittest.main()
