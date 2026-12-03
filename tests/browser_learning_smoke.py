@@ -32,6 +32,14 @@ with tempfile.TemporaryDirectory() as tmp:
                 assert module.locator('.lm-highlight').count()>=23
                 assert module.locator('.lm-mail-en').first.inner_text()=='Dear Professor Morgan,'
                 assert module.locator('.lm-mail-en').first.is_visible()
+                picker=module.locator('[data-mail-band]').first
+                assert picker.input_value()=='1'
+                assert '120 words' in module.locator('.lm-band-meta').first.inner_text()
+                picker.select_option('0')
+                assert '86 words' in module.locator('.lm-band-meta').first.inner_text()
+                assert 'draft of my proposal' not in module.locator('.lm-mail-en').nth(2).inner_text()
+                picker.select_option('1')
+                assert 'draft of my proposal' in module.locator('.lm-mail-en').nth(2).inner_text()
                 module.locator('.lm-full').first.locator('summary').click()
                 assert 'Best regards,\nAlex Chen' in module.locator('.lm-full-text').first.inner_text()
                 assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')

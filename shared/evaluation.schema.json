@@ -294,6 +294,21 @@
               },
               "expression_id": {
                 "type": "string"
+              },
+              "target_band": {
+                "type": "string",
+                "enum": [
+                  "5.0",
+                  "6.0"
+                ],
+                "description": "Optional for legacy imports; required by generation instructions for new model answers. Pedagogical goal, not official score."
+              },
+              "word_count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "rationale_ja": {
+                "type": "string"
               }
             },
             "additionalProperties": true

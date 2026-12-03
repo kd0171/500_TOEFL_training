@@ -16,13 +16,19 @@ class AppTests(unittest.TestCase):
  def test_workflow(self):
   d=C.get('/api/library').json();qs=d['questions'];self.assertEqual(len(qs),86);self.assertEqual(len(d['categories']),107); self.assertEqual(len(d['learning_modules']),96); self.assertEqual(sum(len(m['expressions']) for m in d['learning_modules']),293)
   m=C.get('/study/learning_modules.json').json(); self.assertEqual(m['modules'],d['learning_modules']); self.assertEqual({x['id'] for x in m['modules'] if x['dimension']!='core'},{x['id'] for x in d['categories'] if x['dimension']!='error'})
+  examples=[f for x in m['modules'] for f in x.get('format_examples',[])]
+  self.assertEqual(len(examples),18)
+  for f in examples:
+   base,high=f['answer_levels'];self.assertEqual([base['target_band'],high['target_band']],['5.0','6.0']);self.assertGreater(high['word_count'],base['word_count']);self.assertTrue(110<=high['word_count']<=145)
+   for level in [base,high]:
+    self.assertEqual(level['word_count'],len(' '.join(p['en'] for p in level['parts']).split()));self.assertTrue(all(p['ja'] for p in level['parts']))
   self.assertTrue(all(v==2 for v in collections.Counter((q['task_type'],q['primary_category']) for q in qs).values()))
   q=next(q for q in qs if q['task_type']=='email');a=C.post('/api/attempts',json={'question_id':q['id']}).json();aid=a['id'];self.assertEqual(a['time_limit_seconds'],420)
   self.assertEqual(C.post(f'/api/attempts/{aid}/save',json={'response':'I would like to ask.'}).json()['response'],'I would like to ask.')
   a=C.post(f'/api/attempts/{aid}/submit',json={'response':'I would like to ask.'}).json();self.assertEqual(a['status'],'submitted');self.assertEqual(C.post(f'/api/attempts/{aid}/save',json={'response':'changed'}).json()['response'],'I would like to ask.')
   self.assertEqual(C.post(f'/api/attempts/{aid}/reflection',json={'intended_message':'締切延長をお願いしたい'}).status_code,200)
   e=C.get('/api/export',params={'kind':'evaluation','attempt_id':aid}).json();self.assertEqual(len(e['data']['reflections']),1)
-  pkg={'schema_version':1,'package_type':'evaluation_result','package_id':str(uuid.uuid4()),'data':{'feedback':[{'id':'f1','attempt_id':aid,'estimated_task_score':4}],'expressions':[{'id':'exp1','expression':'request an extension','meaning_ja':'延長を依頼する','source_category_ids':q['category_ids']}],'expression_occurrences':[{'id':'occ1','attempt_id':aid,'expression_id':'exp1','type':'gap','original':'延長を依頼する'}],'model_answers':[{'id':'mod1','question_id':q['id'],'title':'Sample A','english':'Could I request an extension?','japanese':'延長をお願いできますか。'}]}}
+  pkg={'schema_version':1,'package_type':'evaluation_result','package_id':str(uuid.uuid4()),'data':{'feedback':[{'id':'f1','attempt_id':aid,'estimated_task_score':4}],'expressions':[{'id':'exp1','expression':'request an extension','meaning_ja':'延長を依頼する','source_category_ids':q['category_ids']}],'expression_occurrences':[{'id':'occ1','attempt_id':aid,'expression_id':'exp1','type':'gap','original':'延長を依頼する'}],'model_answers':[{'id':'mod1','question_id':q['id'],'title':'Sample A','target_band':'6.0','english':'Could I request an extension?','japanese':'延長をお願いできますか。'}]}}
   self.assertEqual(C.post('/api/import',json=pkg).json()['new'],4);self.assertEqual(C.post('/api/import?commit=true',json=pkg).status_code,200);self.assertTrue(C.post('/api/import?commit=true',json=pkg).json()['already_imported'])
   self.assertEqual(C.post('/api/review',json={'expression_id':'exp1','rating':'good'}).status_code,200)
   self.assertEqual(C.get('/api/backup').status_code,200)

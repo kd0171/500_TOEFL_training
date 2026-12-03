@@ -43,6 +43,21 @@ for m in modules:
   assert len(m['format_examples'])==(3 if m['id']=='core.email' else 1)
   for ex in m['format_examples']:
    assert len(ex['requirements'])==3 and [x['role'] for x in ex['parts']]==roles
+# Two target-band study examples per teaching prompt. These are not ETS scores.
+advanced=[line.split('|') for line in (root/'shared/email_advanced.txt').read_text(encoding='utf-8').splitlines() if line.strip() and not line.startswith('#')]
+examples=[(m,f) for m in modules for f in m.get('format_examples',[])]
+assert len(advanced)==len(examples)==18
+for (m,f),(mid,en,ja,note) in zip(examples,advanced):
+ assert mid==m['id'], (mid,m['id'])
+ import copy
+ base=copy.deepcopy(f['parts']); high=copy.deepcopy(base)
+ high[2].update(en=en,ja=ja,note_ja=note)
+ # Paragraph separation makes the longer body easier to read without changing wording.
+ f['answer_levels']=[{'target_band':'5.0','parts':base,'note_ja':'要件を明確に満たす、簡潔で自然な回答を目指す。'}, {'target_band':'6.0','parts':high,'note_ja':'具体的な情報、適切な配慮、より精密な語法で伝達目的を十分に達成する。'}]
+ for level in f['answer_levels']:
+  level['word_count']=len(' '.join(p['en'] for p in level['parts']).split())
+ assert 95<=f['answer_levels'][1]['word_count']<=155,(mid,f['answer_levels'][1]['word_count'])
+ f['parts']=high # default and compatibility with earlier renderer
 # Organize the core email expressions in the order of the email structure.
 core=by_id['core.email']; groups={
  'Salutation':['Dear Professor + surname,','Dear + team name,','Hi + first name,'],
