@@ -1,0 +1,375 @@
+# Each header: @id|task types (comma-separated)|goal|approach|grammar warning 1|grammar warning 2
+# Each expression: expression|meaning|example|translation|contrast / use
+@core.email|email|相手との関係に合う文体で3つの要求事項をすべて満たす。|挨拶→連絡目的→理由・具体的依頼→締め。7分で見直しも行う。|間接疑問文は主語＋動詞の語順: Could you tell me when the office opens? (opens の前に the office)。|依頼の would/could の後は原形。I look forward to hearing の to は前置詞。
+I'm writing to ...|～するために連絡しています|I'm writing to ask about the availability of the seminar room.|セミナー室の空き状況について伺うためにご連絡しています。|I wanted to ask はやや会話的で柔らかい。I'm writing to は目的が明確な書き出し。
+I hope you're doing well.|お元気でお過ごしのことと思います|I hope you're doing well. I wanted to follow up on our discussion.|お元気でお過ごしのことと思います。先日の話について確認したくご連絡しました。|Hi Alex などの挨拶に続けられる。初対面の事務的なメールでは必須ではない。
+Would it be possible to ...?|～することは可能でしょうか|Would it be possible to arrange a brief meeting next week?|来週、短い面談を設定していただくことは可能でしょうか。|Can you ...? は直接的。Would it be possible は実現可能性を丁寧に尋ねる。
+I would appreciate it if you could ...|～していただけるとありがたいです|I would appreciate it if you could confirm the details by Thursday.|木曜日までに詳細を確認していただけるとありがたいです。|I'd be grateful if ... も丁寧。appreciate you could とはしない。
+Please let me know if ...|～ならお知らせください|Please let me know if you need any further information.|追加情報が必要でしたらお知らせください。|Let me know は連絡を求める。Keep me updated は継続的な進捗を求める。
+Thank you for your time and consideration.|お時間とご検討に感謝します|Thank you for your time and consideration. I look forward to hearing from you.|お時間を割いてご検討いただきありがとうございます。ご返信をお待ちしております。|Thanks for your help は親しい相手向け。consideration は検討してもらう場面。
+Best regards,|敬意を込めて（結び）|Best regards,\nAlex|よろしくお願いいたします。\nアレックス|Kind regards も一般的。Best や Thanks は相手との関係によってカジュアル。
+@core.discussion|discussion|教授の問いに直接答え、独自の論拠と具体例を展開する。|立場→理由→具体例→必要なら反論への応答。学生の意見を繰り返すだけにしない。|Although + 節、despite + 名詞/動名詞。Although ... but ... の二重接続を避ける。|一般論の複数名詞・不可算名詞には無冠詞が自然な場合が多い。evidence/information は不可算。
+I would argue that ...|私は～と主張したい|I would argue that practical skills deserve greater attention in higher education.|高等教育では実践的な能力をもっと重視すべきだと考えます。|I believe は信念・意見、I would argue は根拠を示す議論向け。
+While X makes a valid point, ...|Xの指摘はもっともだが～|While Nina makes a valid point about costs, the long-term benefits should not be overlooked.|ニーナの費用に関する指摘はもっともですが、長期的な利益も見逃すべきではありません。|I disagree with X より譲歩が明確。while はここでは時間でなく対比。
+One key reason is that ...|主な理由の一つは～だ|One key reason is that smaller classes allow teachers to provide individual feedback.|主な理由の一つは、少人数授業で教師が個別に助言できることです。|This is because ... は直前の主張を説明する。reason is because より reason is that が明快。
+For instance, ...|例えば～|For instance, a student with a part-time job may benefit from flexible deadlines.|例えば、アルバイトをする学生は柔軟な締切から恩恵を受けるかもしれません。|For example とほぼ同義。such as は通常、名詞の例示に使う。
+This, in turn, can ...|これがひいては～につながり得る|This, in turn, can increase students' confidence in their abilities.|これがひいては学生の自信を高める可能性があります。|Consequently は結果を広く示す。in turn は連鎖的な結果を強調。
+Another consideration is ...|もう一つ考慮すべき点は～|Another consideration is the cost of maintaining the equipment.|もう一つ考慮すべき点は設備の維持費です。|Moreover は追加の主張を導く。consideration は判断材料を示す。
+On balance, ...|総合的に考えると～|On balance, the advantages outweigh the additional costs.|総合的には、利点が追加費用を上回ります。|In conclusion は一般的な結論。On balance は長短を比較した判断に向く。
+@core.interview|interview|45秒で質問に直接答え、自然な口語で具体的に説明する。|最初の一文で答える→理由→身近な例→必要なら短いまとめ。長い前置きは不要。|経験談は過去形、現在までの経験は現在完了。完了した過去時点と現在完了を通常は併用しない。|話し言葉では短い節をつなぎ、主語・動詞を省きすぎない。無理に長い文を作らない。
+I'd say that ...|～だと思います|I'd say that having a clear routine helps me stay focused.|明確な日課があると集中しやすくなると思います。|I would argue that は論述的。I'd say はインタビューで自然。
+What I particularly like is ...|特に好きなのは～です|What I particularly like is the freedom to learn at my own pace.|特に気に入っているのは自分のペースで学べる自由です。|I like ... は直接的。What I like is ... は焦点を強調する。
+The main reason is ...|一番の理由は～です|The main reason is that I can get there without a car.|一番の理由は車なしでそこに行けることです。|Mainly because ... は直前の答えに続けると自然だが、単独では文の断片になり得る。
+One example that comes to mind is ...|思い浮かぶ例の一つは～|One example that comes to mind is a trip I took last summer.|思い浮かぶ例の一つは去年の夏の旅行です。|For example より自分の経験を思い出す感じが強い。
+That said, ...|とはいえ～|That said, it doesn't work equally well for everyone.|とはいえ、誰にとっても同じようにうまくいくわけではありません。|However より会話的。On the other hand は対照的な観点の導入。
+It really depends on ...|～次第です|It really depends on how much time people have.|人々にどれだけ時間があるかによります。|It depends だけで終わらず判断条件を述べる。
+What I mean is ...|つまり～という意味です|What I mean is that convenience isn't the only thing that matters.|つまり、利便性だけが重要なのではないということです。|In other words も言い換え。What I mean is は言い直しに自然。
+@email.request|email|丁寧に具体的な依頼を行い、必要な理由や期限を添える。|目的→理由→希望する対応→代替案・感謝。|request + 名詞、request that + 節。ask someone to do。request to someone ではない。|by Friday は金曜までに、until Friday は金曜まで継続。
+Could you please ...?|～していただけますか|Could you please send me a copy of the updated timetable?|更新された時間割のコピーを送っていただけますか。|Would you mind sending ...? はより間接的。please は命令形にも付くが丁寧さは文脈による。
+request an extension|延長を申請する|I would like to request an extension until next Wednesday.|来週水曜日までの延長をお願いしたいです。|extend the deadline は締切を延ばす行為。request an extension は延長の依頼。
+Would you mind ...ing?|～していただけますか|Would you mind reserving a seat for me?|席を確保していただけますか。|Would you mind if I ...? は自分が行うことへの許可を求める。
+if it is not too much trouble|ご負担でなければ|If it is not too much trouble, could you review the attached outline?|ご負担でなければ、添付した概要を確認していただけますか。|if possible は実現可能性、こちらは相手への負担を配慮。
+@email.inquiry|email|必要な情報を具体的な質問として尋ねる。|背景・関心→確認したい項目→返答への感謝。|間接疑問: I wonder whether there are places available. 疑問文語順にしない。|information は不可算。an information ではなく a piece of information。
+I would like to inquire about ...|～について問い合わせたいです|I would like to inquire about the application process for the summer program.|夏季プログラムの申請手続きについて問い合わせたいです。|ask about は中立・会話的、inquire about は事務的。
+Could you clarify whether ...?|～かどうか明確にしていただけますか|Could you clarify whether international students are eligible?|留学生に応募資格があるか教えていただけますか。|Could you tell me ...? は一般的な質問。clarify は不明点を明確にする。
+be eligible for ...|～の資格がある|Are second-year students eligible for the scholarship?|2年生にその奨学金の応募資格はありますか。|qualify for は条件を満たすこと。be entitled to は権利があること。
+provide further details on ...|～について詳細を提供する|Could you provide further details on the registration fee?|登録料についてさらに詳細を教えていただけますか。|detail は個別の具体情報。information はより広い。
+@email.apology|email|責任を認め、事情・対処・再発防止を伝える。|謝罪→簡潔な説明→具体的な補償や対処。言い訳にしない。|apologize for + 名詞/動名詞。apologize to + 人。|I regret to inform は残念な知らせ、I regret doing は行為の後悔。
+I apologize for ...|～についてお詫びします|I apologize for not sending the document on time.|書類を期限内に送らなかったことをお詫びします。|I'm sorry for ... は自然で柔らかい。apologize はやや正式。
+I take full responsibility for ...|～について全面的に責任を認めます|I take full responsibility for the mistake in the schedule.|日程の誤りについては私の責任です。|It was my fault は率直で会話的。take responsibility は対応する姿勢も示す。
+make up for ...|～を埋め合わせる|I will complete the remaining tasks to make up for the delay.|遅れを埋め合わせるために残りの作業を終えます。|compensate for は一般的に不足を補う。make up for は日常的。
+ensure that this does not happen again|再発しないようにする|I will double-check the dates to ensure that this does not happen again.|再発を防ぐため日付を再確認します。|prevent this from happening again も同義。avoid の後は動名詞。
+@email.complaint|email|感情的にならず問題の事実、影響、希望する解決を述べる。|客観的な状況→不都合→具体的な対応依頼。|complain about + 問題、complain to + 人。|refund は返金、replacement は交換品。refund me for ... / a refund for ...。
+bring an issue to your attention|問題をお知らせする|I would like to bring a recurring issue with the elevator to your attention.|エレベーターの繰り返し発生する問題をお知らせしたいです。|complain about は苦情を直接表す。bring to your attention は中立。
+has been out of order|故障している状態が続いている|The washing machine has been out of order since Tuesday.|洗濯機は火曜日から故障しています。|stopped working は故障した時点。現在完了は継続を示す。
+cause considerable inconvenience|かなりの不便を生じさせる|The repeated interruptions have caused considerable inconvenience to residents.|繰り返す中断によって住民はかなり不便を被っています。|inconvenience はこの意味では通常不可算。trouble はより日常的。
+resolve the issue promptly|問題を速やかに解決する|I would appreciate it if you could resolve the issue promptly.|速やかに問題を解決していただければありがたいです。|as soon as possible は緊急性が強め。promptly は事務的。
+@email.suggestion|email|改善提案を理由と具体的な方法とともに示す。|改善の余地→提案→メリット→相手の意見を求める。|suggest + 動名詞、suggest that 主語 + (should) 原形。suggest someone to do は標準的でない。|recommend doing / recommend that ...。recommend to do を避ける。
+I would suggest ...ing|～することを提案します|I would suggest offering a short introductory session for newcomers.|新規参加者向けに短い説明会を設けることを提案します。|I suggest は直接的。would suggest はやや柔らかい。
+It might be worth ...ing|～する価値があるかもしれない|It might be worth collecting feedback before finalizing the schedule.|日程を確定する前に意見を集める価値があるかもしれません。|It's worth doing はより肯定的。worth to do とはしない。
+One way to address this would be to ...|対処法の一つは～することです|One way to address this would be to provide clearer instructions.|対処法の一つはより明確な指示を提供することです。|solve は解決を示し、address は取り組むことを示す。
+What do you think about ...?|～についてどう思いますか|What do you think about introducing a reservation system?|予約制度を導入することについてどう思いますか。|Would you be open to ...? は相手が提案を受け入れる余地を尋ねる。
+@email.invitation|email|招待の目的と日時・場所・返答方法を明確にする。|招待→イベント概要→参加の価値→出欠確認。|invite someone to + 名詞/動詞原形。attend は他動詞（attend the event）。|on Monday / at 3 p.m. / in December を区別。
+We would be delighted if you could join us.|ご参加いただければ大変うれしいです|We would be delighted if you could join us for the opening ceremony.|開会式にご参加いただければ大変うれしいです。|We'd love to have you は親しみが強い。delighted は丁寧で歓迎を表す。
+take place|開催される|The workshop will take place in the main hall on Friday.|ワークショップは金曜日にメインホールで開催されます。|be held は開催主体を意識した受動態。take place は自動詞句。
+share your expertise on ...|～の専門知識を共有する|We would appreciate the opportunity to hear you share your expertise on urban planning.|都市計画の専門知識をお聞きできる機会をいただければ幸いです。|give a talk on は講演という形式。share expertise は内容に重点。
+confirm your attendance|出席を確認する|Please confirm your attendance by the end of the week.|週末までに出席のご連絡をお願いします。|RSVP は出欠返信。confirm attendance は出席することの確認。
+@email.acceptance|email|承諾・感謝と今後の行動を明確にする。|お礼→明確な承諾→条件や準備事項の確認。|accept + 名詞、agree to + 条件/原形。accept to do は一般的でない。|look forward to + 動名詞。participate in / take part in。
+I am happy to accept ...|喜んで～をお引き受けします|I am happy to accept your invitation to the panel discussion.|パネル討論へのご招待を喜んでお受けします。|I'd be happy to ... は承諾や申し出。accept は明確な受諾。
+Thank you for thinking of me.|私に声をかけてくださりありがとうございます|Thank you for thinking of me for this opportunity.|この機会に私を候補として考えてくださりありがとうございます。|Thank you for considering my application は応募に対する検討への感謝。
+count me in|私も参加します|The weekend cleanup sounds great. Count me in!|週末の清掃活動はよさそうですね。私も参加します！|I would be pleased to participate は正式。count me in はカジュアル。
+Please let me know what is expected of me.|私に求められることを教えてください|Please let me know what is expected of me before the first session.|初回の会合までに私に求められることを教えてください。|what I should prepare は準備内容に限定。expected of は役割も含む。
+@email.refusal|email|相手への配慮を保ちながら明確に辞退する。|感謝→辞退→簡潔な理由→可能なら代案。|decline an invitation / decline to participate。refuse は強い拒否に聞こえる場合がある。|due to + 名詞、because + 節。
+I'm afraid I won't be able to ...|残念ながら～できません|I'm afraid I won't be able to attend the reception.|残念ながら懇親会には参加できません。|I can't は直接的。I'm afraid は悪い知らせを和らげる。
+Unfortunately, I have a prior commitment.|あいにく先約があります|Unfortunately, I have a prior commitment that evening.|あいにくその晩は先約があります。|prior appointment は特定の予約・約束。commitment はより広い。
+I will have to decline ...|～を辞退せざるを得ません|I will have to decline the offer this time.|今回はその申し出を辞退せざるを得ません。|turn down は会話的。decline は丁寧で事務的。
+I hope we can arrange another opportunity.|また別の機会を設けられればと思います|I hope we can arrange another opportunity to meet in January.|1月に別の面会の機会を設けられればと思います。|Maybe next time は親しい相手向け。具体的な代案のほうが誠実。
+@email.rescheduling|email|元の日程、変更理由、代替日時を明確にする。|対象を特定→理由→候補日時→確認・謝罪。|reschedule ... for Tuesday / move ... to Tuesday。|available on Monday, at 2 p.m., from 2 to 4。
+reschedule our appointment|予約・面会の日程を変更する|Could we reschedule our appointment for Thursday morning?|面会を木曜日の午前に変更できますか。|postpone は後日に延期。reschedule は前倒しも含む日程変更。
+Something has come up.|急な用事ができました|Something has come up, so I won't be able to join you at noon.|急な用事ができたため正午には参加できません。|A scheduling conflict has arisen はより正式で予定の衝突を示す。
+Would either of these times work for you?|このどちらかの時間でご都合はいかがですか|I'm free on Tuesday or Thursday afternoon. Would either of these times work for you?|火曜か木曜の午後は空いています。どちらかご都合はいかがですか。|Are you available ...? は特定の日時を直接確認する。
+I apologize for any inconvenience this may cause.|ご不便をおかけするかもしれず申し訳ありません|I apologize for any inconvenience this may cause and appreciate your flexibility.|ご不便をおかけするかもしれず申し訳ありません。柔軟に対応いただきありがとうございます。|Sorry for the short notice は直前の連絡への謝罪。
+@email.clarification|email|曖昧な指示・条件を具体的に確認する。|理解している内容→不明点→確認質問。|if/whether の間接疑問は平叙文語順。|mean + 名詞、mean that + 節、mean to do は～するつもり。
+Just to clarify, ...|念のため確認ですが～|Just to clarify, should we submit both files separately?|念のため確認ですが、両方のファイルを別々に提出すべきでしょうか。|For clarification はやや硬い。Just to clarify は自然な前置き。
+Am I correct in understanding that ...?|～という理解で正しいでしょうか|Am I correct in understanding that the presentation is optional?|発表は任意という理解で正しいでしょうか。|Does this mean that ...? は結果・含意を確認する。
+specify what you mean by ...|～の意味を具体的に示す|Could you specify what you mean by a complete draft?|完全な草稿というのは具体的に何を指すのか教えていただけますか。|define は定義、specify は詳細の明示。
+avoid any misunderstanding|誤解を避ける|I wanted to check the requirements to avoid any misunderstanding.|誤解を避けるため要件を確認したいと思いました。|prevent confusion は混乱防止。avoid misunderstanding は理解のずれに焦点。
+@email.notification|email|変更・問題を知らせ、相手が次にすべきことを伝える。|何が変わったか→影響・期間→対応方法。|inform someone of/about something、inform someone that ...。|effective from は開始日。as of は基準時点・開始時点を示す。
+I am writing to inform you that ...|～をお知らせするためご連絡しています|I am writing to inform you that the reception desk will close early tomorrow.|明日は受付が早く閉まることをお知らせします。|Just a quick note to let you know ... は親しい相手向け。
+Please be advised that ...|～にご留意ください|Please be advised that the entrance will be temporarily closed.|入口が一時的に閉鎖されることにご留意ください。|Please note that ... はより平易。be advised は公式通知調。
+until further notice|追って通知するまで|The service will remain unavailable until further notice.|サービスは追って通知するまで利用できません。|for the time being は当面。until further notice は次の通知まで。
+in the meantime|その間|In the meantime, you can use the computer room upstairs.|その間は上階のコンピューター室をご利用いただけます。|Meanwhile は並行する別の出来事も示す。in the meantime は待機期間。
+@email.appreciation|email|感謝の対象と具体的な効果を伝える。|何に感謝→どのように役立ったか→今後への言及。|thank someone for + 名詞/動名詞。appreciate + 名詞/動名詞。|advice は不可算。a piece of advice / some advice。
+I greatly appreciate your support.|ご支援に深く感謝します|I greatly appreciate your support during my first week at the company.|入社初週のご支援に深く感謝します。|Thank you so much は感情的で親しみがある。greatly appreciate は丁寧。
+Your guidance helped me ...|ご指導のおかげで～できました|Your guidance helped me gain confidence in speaking to clients.|ご指導のおかげで顧客と話す自信がつきました。|Thanks to your guidance は原因への感謝。help + 人 + (to) 原形。
+go out of one's way to ...|わざわざ～してくれる|You went out of your way to explain the process to me.|わざわざ私に手順を説明してくださいました。|take the time to ... は時間を割くこと。go out of one's way は特別な労力。
+I hope to put your advice into practice.|助言を実践に移したいです|I hope to put your advice into practice in my next project.|次のプロジェクトで助言を実践に移したいと思います。|follow your advice は助言に従う。put into practice は実行。
+@email.follow_up|email|以前の連絡を特定し、丁寧に状況確認する。|前回の日時・件名→確認事項→返信希望。|follow up on + 事項、follow up with + 人。|hear from + 人、hear about + 話題。
+I am following up on ...|～のその後を確認しています|I am following up on my application for the student assistant position.|学生助手への応募について進捗を確認しています。|remind you of ... は思い出させる。follow up は進行状況の確認。
+I was wondering if there has been any progress.|何か進展があったかと思いまして|I was wondering if there has been any progress on the repair request.|修理依頼について何か進展があったかと思い、ご連絡しました。|Is there any update? はより直接的。wondering if は柔らかい。
+provide an update on ...|～の最新状況を知らせる|Could you provide an update on the status of the reimbursement?|精算の進捗状況を教えていただけますか。|update me on ... は人を目的語に取る。
+when I might expect a response|いつ頃回答を期待できるか|Could you let me know when I might expect a response?|いつ頃ご回答いただけるか教えていただけますか。|by when は締切を意識。when は時期一般。
+@email.negotiation|email|自分の希望と相手の事情を踏まえて合意点を探す。|現在の条件→理由→具体的代替案→柔軟性。|agree on + 合意した事項、agree to + 提案、agree with + 意見/人。|条件節 If we could ..., I would ... で柔らかく提案。
+reach a compromise|妥協点に達する|I hope we can reach a compromise that works for both of us.|双方に都合のよい妥協点を見つけられればと思います。|reach an agreement は合意全般。compromise は双方の譲歩。
+be willing to ...|～する意思がある|I would be willing to cover an extra shift next month.|来月は追加のシフトに入ることもできます。|be able to は能力・可能性。be willing to は意思。
+in exchange for ...|～と引き換えに|Could I work on Saturday in exchange for taking Monday off?|月曜日に休む代わりに土曜日に働くことはできますか。|instead of は単なる代替。in exchange for は交換条件。
+find a mutually acceptable solution|双方が受け入れられる解決策を見つける|I would like to find a mutually acceptable solution to the issue.|この問題について双方が受け入れられる解決策を見つけたいです。|a win-win solution は双方に利益。mutually acceptable は双方が許容。
+@email.problem_solving|email|問題の具体的内容と影響、解決案を示す。|事実→現在の対応→提案・支援依頼。|have difficulty (in) doing / trouble doing。|solution to a problem、reason for a problem を区別。
+run into a problem with ...|～で問題に直面する|We have run into a problem with the registration system.|登録システムで問題に直面しています。|encounter an issue はより事務的。run into は自然な会話・メール。
+identify the cause of ...|～の原因を特定する|We are trying to identify the cause of the recurring errors.|繰り返すエラーの原因を特定しようとしています。|find out why ... は平易。identify the cause は分析的。
+as a temporary workaround|一時的な回避策として|As a temporary workaround, we can collect the forms by email.|一時的な回避策としてメールで書類を集められます。|temporary solution は一時的解決全般。workaround は根本原因を直さず回避。
+prevent similar issues in the future|今後同様の問題を防ぐ|A shared checklist could prevent similar issues in the future.|共有チェックリストで今後同様の問題を防げるかもしれません。|avoid は回避、prevent は発生防止。prevent someone from doing。
+@discussion.agree_disagree|discussion|賛否を明確にし、反対意見にも理由を示す。|立場→独自の根拠→具体例→反論への応答。|agree with 人/意見、agree to 提案、agree on 合意事項。|support の目的語は名詞。be in favor of + 名詞/動名詞。
+I agree with X to a certain extent.|Xにある程度同意する|I agree with Leo to a certain extent, but attendance alone does not demonstrate learning.|レオにはある程度同意しますが、出席だけでは学習したことを示せません。|fully agree は全面賛成、to a certain extent は留保付き。
+I take a different view.|私は異なる見解を持つ|I take a different view because students have different learning needs.|学生には異なる学習ニーズがあるため、私は異なる見解を持ちます。|I disagree は直接的。take a different view は対立を和らげる。
+make a compelling case for ...|～を支持する説得的な論拠を示す|Mia makes a compelling case for flexible assessment.|ミアは柔軟な評価を支持する説得的な論拠を示しています。|make a case for は論拠を提示、prove は証明という強い主張。
+@discussion.comparison|discussion|同一の比較基準で選択肢を評価する。|比較軸→Aの特徴→Bの特徴→判断。|compare A with/to B、prefer A to B。|比較級＋than、as ... as。比較する対象の種類を揃える。
+have an advantage over ...|～より優位性がある|Work placements have an advantage over classroom simulations in terms of realism.|現実性の点で実務研修は教室での模擬演習より優れています。|be superior to は強い全般的評価になり得る。in terms of で比較軸を限定。
+whereas ...|一方で～|Internships expose students to real clients, whereas simulations allow them to make mistakes safely.|インターンでは実際の顧客に接する一方、模擬演習では安全に失敗できます。|while も対比可能だが時間の意味もある。
+offer greater flexibility than ...|～より高い柔軟性を提供する|Online courses offer greater flexibility than fixed classroom schedules.|オンライン授業は固定の授業日程より柔軟です。|more convenient は利便性全般、flexible は選択・変更の余地。
+@discussion.policy|discussion|具体的な主体・施策・効果を述べる。|問題→施策→実施方法→期待される効果。|recommend doing / recommend that S (should) V。|enable someone to do、allow someone to do。
+introduce targeted measures|対象を絞った施策を導入する|Cities could introduce targeted measures to reduce food waste in restaurants.|都市は飲食店の食品廃棄を減らすため対象を絞った施策を導入できます。|implement は実施、introduce は導入。
+provide incentives for ...|～への誘因を提供する|Universities could provide incentives for students to commute by bicycle.|大学は自転車通学を促す誘因を設けられます。|require は義務化。incentives は自主的な行動を促す。
+phase in a policy|段階的に政策を導入する|The government could phase in the new standards over three years.|政府は新基準を3年かけて段階的に導入できます。|roll out は展開一般、phase in は段階導入。
+@discussion.advantages_disadvantages|discussion|利点と欠点の両方を考慮して評価する。|利益→費用/リスク→比較→総合判断。|advantage/disadvantage of + 名詞/動名詞。|outweigh は他動詞。outweigh than とはしない。
+come at the expense of ...|～を犠牲にして得られる|Greater convenience may come at the expense of user privacy.|利便性の向上は利用者のプライバシーを犠牲にする可能性があります。|in exchange for は意図的な交換、at the expense of は犠牲を強調。
+one potential drawback is ...|考えられる欠点の一つは～|One potential drawback is the exclusion of people without smartphones.|考えられる欠点の一つはスマートフォンを持たない人が排除されることです。|disadvantage は広い不利、drawback は特定の選択肢の欠点。
+outweigh the drawbacks|欠点を上回る|With adequate safeguards, the benefits could outweigh the drawbacks.|十分な保護措置があれば、利点は欠点を上回り得ます。|offset は相殺、outweigh は重要性で上回る。
+@discussion.prioritization|discussion|限られた資源の中で優先順位を根拠づける。|目的→優先基準→選択→他の選択肢への配慮。|prioritize A over B、give priority to A。|rather than の前後は文法的に対応させる。
+give priority to ...|～を優先する|The firm should give priority to retaining existing customers.|企業は既存顧客の維持を優先すべきです。|focus on は注力、give priority to は順位を明示。
+address the most pressing need|最も緊急性の高いニーズに対応する|The city should address the most pressing need before funding optional projects.|市は任意の事業に資金を出す前に最も緊急性の高いニーズに対応すべきです。|important は重要、pressing は早急な対応が必要。
+strike a balance between A and B|AとBのバランスを取る|Managers must strike a balance between innovation and customer satisfaction.|管理者は技術革新と顧客満足度のバランスを取る必要があります。|compromise は譲歩を含む。balance は両目標の調整。
+@discussion.cause_effect|discussion|原因・仕組み・結果を区別して説明する。|原因→なぜ起こるか→結果→限界。|lead to / result in + 名詞、result from + 原因。|because + 節、because of + 名詞。
+contribute to ...|～の一因となる|Remote work may contribute to a decline in demand for office space.|リモート勤務はオフィス需要減少の一因となり得ます。|cause はより直接的な因果。contribute to は複数要因の一つ。
+give rise to ...|～を生じさせる|Poorly designed rules can give rise to unexpected conflicts.|設計の悪い規則は予期せぬ対立を生じさせることがあります。|lead to は一般的。give rise to は問題や現象の発生に多い。
+be attributable to ...|～に起因する|Some of the change may be attributable to lower commuting costs.|変化の一部は通勤費の低下に起因する可能性があります。|be associated with は関連にとどまり因果を断定しない。
+@discussion.problem_solution|discussion|問題の原因に対応する現実的な解決策を提案する。|問題→原因→具体策→実行上の条件。|solution to、approach to + 名詞/動名詞。|prevent A from doing、help A (to) do。
+address the root cause of ...|～の根本原因に対処する|Building more affordable housing could address the root cause of overcrowding.|手頃な住宅を増やせば過密の根本原因に対処できる可能性があります。|alleviate symptoms は症状を軽減、address root cause は原因へ対応。
+put measures in place|対策を整備する|Teachers could put measures in place to ensure fair participation.|教師は公平な参加を確保する対策を整備できます。|take measures は対策を講じる一般表現。
+remove barriers to ...|～への障壁を取り除く|Flexible schedules can remove barriers to participation.|柔軟な日程は参加への障壁を取り除けます。|reduce barriers は低減、remove は除去と強い。
+@discussion.future|discussion|将来予測を根拠と不確実性付きで述べる。|現状→変化の要因→予測→条件。|be likely to + 原形、may/might + 原形。|if 節の通常の未来条件では現在形を使う。
+be likely to become ...|～になる可能性が高い|Physical stores are likely to become more experience-oriented.|実店舗は体験重視になる可能性が高いです。|will は強い予測、may は可能性を控えめに示す。
+in the foreseeable future|予見可能な将来に|Printed books will probably remain available in the foreseeable future.|紙の本は予見可能な将来も入手できるでしょう。|eventually は最終的に、時期は不明。
+provided that ...|～という条件で|Online learning may expand, provided that students have reliable internet access.|学生が安定したネット接続を利用できるなら、オンライン学習は拡大するかもしれません。|assuming that は仮定、provided that は条件を強調。
+@discussion.ethics|discussion|利害関係者の権利・責任・公平性を比較する。|価値の対立→影響を受ける人→基準→判断。|fair to 人、fairness in 制度。|consent to + 名詞/動名詞、be entitled to + 名詞/原形。
+raise ethical concerns|倫理的懸念を生じさせる|Automated hiring may raise ethical concerns about discrimination.|自動採用は差別に関する倫理的懸念を生じさせる可能性があります。|pose a risk は危険性。raise concerns は懸念の発生。
+respect individual autonomy|個人の自律性を尊重する|Public institutions should respect individual autonomy when collecting personal data.|公的機関は個人データ収集時に個人の自律性を尊重すべきです。|protect privacy は私的情報、respect autonomy は自分で決める権利。
+hold institutions accountable for ...|～について機関に説明責任を負わせる|Independent audits can help hold institutions accountable for automated decisions.|独立監査は自動判断について機関に説明責任を負わせる助けになります。|responsible for は責任一般、accountable for は説明・結果への責任。
+@discussion.allocation|discussion|資源配分と機会費用を論じる。|制約→評価基準→配分先→代替案。|allocate resources to、spend money on、invest in。|funding は通常不可算、funds は資金を表す複数形。
+allocate resources according to ...|～に応じて資源を配分する|Universities should allocate resources according to demonstrated student needs.|大学は確認された学生のニーズに応じ資源を配分すべきです。|distribute は分配一般、allocate は目的を意識した割り当て。
+yield the greatest return|最大の効果・収益を生む|The investment should yield the greatest return in terms of student well-being.|投資は学生の幸福の点で最大の効果を生むべきです。|return は金銭以外の効果にも使えるが比較基準を明示する。
+weigh the opportunity cost|機会費用を比較検討する|Decision-makers should weigh the opportunity cost of expanding sports facilities.|意思決定者はスポーツ施設拡張の機会費用を比較検討すべきです。|financial cost は直接支出、opportunity cost は選ばなかった代替案の価値。
+@discussion.conditional|discussion|条件を明示した賛否を表現する。|原則→例外→条件→実施案。|unless は if ... not の意味。二重否定に注意。|as long as + 節、subject to + 名詞。
+I would support X as long as ...|～である限りXに賛成する|I would support recording lectures as long as students' privacy is protected.|学生のプライバシーが保護される限り、講義の録画に賛成です。|only if は必要条件をより強く示す。
+make exceptions for ...|～について例外を認める|The policy should make exceptions for students with medical needs.|制度は医療上の必要がある学生に例外を認めるべきです。|exempt A from B は義務から免除する。
+be subject to certain safeguards|一定の保護措置を条件とする|The use of AI in education should be subject to certain safeguards.|教育でのAI利用には一定の保護措置を条件とすべきです。|depend on は依存、subject to は規則・条件に従う。
+@discussion.perspective|discussion|異なる立場・評価軸を統合する。|複数の観点→各々の利害→共通の判断。|from the perspective of、in terms of。|both A and B の並列を揃える。
+from a student's perspective|学生の視点から|From a student's perspective, flexible deadlines can reduce stress.|学生の視点からは、柔軟な締切はストレスを軽減し得ます。|in my view は自分の意見、from X's perspective は立場の分析。
+take competing interests into account|相反する利害を考慮する|Administrators need to take competing interests into account.|管理者は相反する利害を考慮する必要があります。|care about は関心を持つ、take into account は判断材料にする。
+avoid a one-size-fits-all approach|画一的な方法を避ける|Universities should avoid a one-size-fits-all approach to student support.|大学は学生支援に画一的な方法を取るべきではありません。|standardized は標準化一般、one-size-fits-all は個別事情を無視する含意。
+@interview.habits|interview|日頃の行動・頻度・理由を具体的に述べる。|頻度→いつ/どこで→なぜ→例。|頻度副詞は通常一般動詞の前、be 動詞の後。|every day は副詞、everyday は形容詞。
+I tend to ...|～する傾向があります|I tend to review my notes on the train.|電車でノートを見直すことが多いです。|I usually は頻度、tend to は傾向。
+make a point of doing ...|意識して必ず～する|I make a point of taking a short walk every afternoon.|毎日午後には意識して短い散歩をします。|try to は努力、make a point of は意識的な習慣。
+whenever I get the chance|機会があるたびに|I visit local museums whenever I get the chance.|機会があるたび地元の博物館を訪れます。|as often as possible は頻度最大化を強調。
+@interview.experience|interview|過去の具体的な経験を短い物語で話す。|状況→行動→結果→学び。|last year など完了した過去時点は過去形。|experience は経験一般なら不可算、個別体験なら可算。
+One memorable experience was ...|印象的な経験の一つは～|One memorable experience was organizing a charity event with my classmates.|印象的な経験は同級生と慈善イベントを企画したことです。|I remember ... は記憶の説明。memorable は印象深さを強調。
+I ended up doing ...|結局～することになった|I ended up taking the lead when our original organizer was unavailable.|当初の担当者が不在で、結局私が主導することになりました。|decided to は意図的決定、ended up は最終的な成り行き。
+Looking back, ...|振り返ってみると～|Looking back, I learned more from the mistakes than from the successes.|振り返ると、成功より失敗から多くを学びました。|At the time は当時の認識、looking back は現在の振り返り。
+@interview.preference|interview|好みと理由を具体的な場面に結びつける。|選択→理由→例→必要なら例外。|prefer A to B、prefer doing to doing、would rather V than V。|enjoy + 動名詞。would prefer + to不定詞も可能。
+I'd rather ... than ...|～よりもむしろ～したい|I'd rather take the train than drive in heavy traffic.|渋滞の中で運転するより電車に乗りたいです。|I prefer は一般的な好み。I'd rather は具体的な選択にも向く。
+I'm more drawn to ...|～により魅力を感じる|I'm more drawn to documentaries than action films.|アクション映画よりドキュメンタリーに魅力を感じます。|I'm interested in は関心、drawn to は自然に惹かれる感じ。
+It suits my lifestyle.|自分の生活様式に合う|Studying in the morning suits my lifestyle because I work in the evenings.|夕方に仕事をするので、朝の学習は自分の生活に合います。|fit は物理的適合にも使用、suit は都合や好みに合う。
+@interview.description|interview|対象を特徴・具体例・個人的意味で描写する。|何か→特徴→具体的場面→印象。|形容詞と副詞を区別: a peaceful place / work peacefully。|be known for + 名詞、consist of + 構成要素。
+What stands out is ...|際立っているのは～|What stands out is the quiet atmosphere of the reading room.|際立っているのは閲覧室の静かな雰囲気です。|What I like は好み、what stands out は特徴。
+have a welcoming atmosphere|居心地の良い雰囲気がある|Our local library has a welcoming atmosphere, especially for newcomers.|地元の図書館は特に初めての人にも居心地の良い雰囲気があります。|comfortable は快適、welcoming は受け入れられている感覚。
+be particularly memorable for ...|～の点で特に印象的だ|The festival was particularly memorable for its live music.|祭りは生演奏の点で特に印象的でした。|famous for は一般的な知名度、memorable は記憶に残ること。
+@interview.motivation|interview|動機と具体的な行動のつながりを話す。|きっかけ→理由→行動→価値。|motivate 人 to do、be motivated by + 名詞。|be interested in doing、look forward to doing。
+What drives me is ...|私を動かすのは～|What drives me is the feeling that I'm making progress.|私を動かすのは進歩しているという感覚です。|motivate は中立、drive は強い内的動機。
+get a sense of accomplishment|達成感を得る|I get a sense of accomplishment when I finish a difficult task.|難しい課題を終えると達成感を得ます。|satisfaction は満足一般、accomplishment は達成の満足。
+be inspired by ...|～に刺激を受ける|I was inspired by a teacher who encouraged independent thinking.|自立的思考を促してくれた教師に刺激を受けました。|be influenced by は影響一般、inspired は意欲を喚起。
+@interview.hypothetical|interview|仮定の状況で選択と理由を述べる。|仮定→選択→理由→条件。|If I had ..., I would ... は現実と距離のある仮定。|would の後は原形。if 節に通常 would を置かない。
+If I had the opportunity, I'd ...|機会があれば～したい|If I had the opportunity, I'd volunteer at an animal shelter.|機会があれば動物保護施設でボランティアをしたいです。|If I get the chance, I'll は現実的な未来条件。
+I'd probably opt for ...|おそらく～を選びます|I'd probably opt for a smaller city with good public transportation.|おそらく公共交通の充実した小都市を選びます。|choose は一般的、opt for は選択肢から選ぶ。
+Given the choice, ...|選べるとしたら～|Given the choice, I'd spend the summer learning a new language.|選べるとしたら、夏は新しい言語の学習に充てます。|If possible は実現可能性、given the choice は選択権を前提。
+@interview.comparison|interview|比較対象と変化を身近な例で示す。|比較軸→差→例→判断。|used to + 原形、be used to + 名詞/動名詞。|than の前後で比較対象を揃える。
+compared with ...|～と比べると|Compared with five years ago, I rely much more on digital maps.|5年前と比べ、デジタル地図にずっと頼るようになりました。|unlike は違いを強く示す。compared with は比較一般。
+The biggest difference is ...|最大の違いは～|The biggest difference is that online shopping is available around the clock.|最大の違いはオンライン買い物が24時間利用できることです。|main advantage は利点、difference は中立的な差。
+I've gradually shifted from A to B.|徐々にAからBに移行した|I've gradually shifted from printed newspapers to digital subscriptions.|紙の新聞からデジタル購読へ徐々に移行しました。|switch は切り替え、shift は徐々に起こる変化にも適する。
+@interview.opinion|interview|自分の意見を直接述べ、身近な理由で裏付ける。|意見→理由→具体例。|think/believe that + 節。|people は通常複数。People are ...。
+As far as I'm concerned, ...|私としては～|As far as I'm concerned, teamwork is just as important as individual ability.|私としてはチームワークも個人の能力と同じくらい重要です。|In my opinion は中立、as far as I'm concerned は個人的立場を強調。
+I can see why ..., but ...|～の理由は分かるが～|I can see why some people avoid social media, but it can be useful for keeping in touch.|SNSを避ける理由は分かりますが、連絡を取り合うには役立ちます。|I disagree は直接的。相手の視点を認めて対比する表現。
+I wouldn't necessarily say that ...|必ずしも～とは言わない|I wouldn't necessarily say that working from home is better for everyone.|在宅勤務が必ずしも全員に良いとは思いません。|I don't think は一般的な否定。not necessarily は全面否定を避ける。
+@interview.social|interview|個人の行動が社会に与える影響を説明する。|現象→影響を受ける人→具体的な結果。|affect は動詞、effect は通常名詞。|impact on + 名詞、affect + 目的語。
+bring people together|人々を結びつける|Community events can bring people together across age groups.|地域イベントは世代を超えて人々を結びつけます。|unite はより強い団結。bring together は交流も含む。
+have a knock-on effect on ...|～に波及効果がある|Better transport can have a knock-on effect on local businesses.|交通改善は地域企業にも波及効果をもたらし得ます。|direct effect は直接的。knock-on は連鎖的で会話にも自然。
+make a difference to ...|～に実質的な違いをもたらす|Even small donations can make a difference to families in need.|少額の寄付でも困窮家庭に実質的な助けとなり得ます。|change は変化一般、make a difference は有意義な影響。
+@interview.policy|interview|社会的施策への意見を口語的かつ具体的に述べる。|主体→何をすべきか→理由→例。|government should + 原形。|make it easier for 人 to do の語順。
+I think the first step would be to ...|最初の一歩は～することだと思う|I think the first step would be to improve bus services in smaller towns.|最初の一歩は小都市のバスサービス改善だと思います。|should は直接的提案、would be to は段階を提案する柔らかい言い方。
+make it easier for people to ...|人々が～しやすくする|Cities could make it easier for people to recycle household waste.|都市は家庭ごみをリサイクルしやすくできます。|enable は可能にする、make it easier は障壁の軽減。
+There should be more support for ...|～への支援を増やすべきだ|There should be more support for students who cannot afford textbooks.|教科書を購入できない学生への支援を増やすべきです。|must provide はより強い義務、should は提案。
+@interview.future|interview|将来を予想し、変化の理由を説明する。|予想→理由→具体的な変化→留保。|will likely + 原形、be likely to + 原形。|in five years は5年後、for five years は5年間。
+I wouldn't be surprised if ...|～しても驚かない|I wouldn't be surprised if more people chose electric bicycles in the future.|将来電動自転車を選ぶ人が増えても驚きません。|I expect はより明示的な予想。wouldn't be surprised は控えめな可能性。
+I can imagine ... becoming ...|～が…になることが想像できる|I can imagine remote consultations becoming more common.|遠隔診療がより一般的になることが想像できます。|predict は予測を強調、imagine は可能なシナリオ。
+It's hard to say for sure.|確かなことは言いにくい|It's hard to say for sure, but I think printed books will remain popular.|確かなことは言いにくいですが、紙の本は人気を保つと思います。|I have no idea は全く分からない。hard to say for sure は不確実性を示す。
+@interview.advice|interview|実行しやすい助言と理由を述べる。|助言→理由→具体的な始め方。|advise 人 to do、recommend doing。|advice は不可算、suggestion は可算。
+My advice would be to ...|私なら～するよう助言します|My advice would be to start with a small, achievable goal.|私なら小さく達成可能な目標から始めるよう助言します。|You must は強い命令。my advice would be は柔らかい提案。
+It might be worth doing ...|～する価値があるかもしれない|It might be worth trying a different study routine for a week.|1週間別の学習習慣を試す価値があるかもしれません。|should try は直接的。worth + 動名詞。
+Don't be afraid to ...|恐れずに～してみて|Don't be afraid to ask for feedback from your classmates.|恐れずに同級生からフィードバックを求めてください。|feel free to は許可・気軽さ、don't be afraid は不安を和らげる。
+@topic.education|email,discussion,interview|教育の機会・学習成果・実践性を表現する。|学習者の課題と教育方法を結び付ける。|knowledge は不可算、skill は可算。|access to education の to は前置詞。
+bridge the gap between theory and practice|理論と実践の隔たりを埋める|Internships help bridge the gap between theory and practice.|インターンは理論と実践の隔たりを埋める助けになります。|apply theory は理論を応用、bridge the gap は隔たりの解消。
+develop transferable skills|汎用的な能力を養う|Group projects can help students develop transferable skills.|グループ課題は学生が汎用的な能力を養う助けになります。|technical skills は専門技能、transferable skills は他の場面でも使える能力。
+receive constructive feedback|建設的なフィードバックを受ける|Students learn more effectively when they receive constructive feedback.|学生は建設的なフィードバックを受けるとより効果的に学べます。|criticism は批判、constructive feedback は改善につながる助言。
+@topic.work|email,discussion,interview|仕事・キャリア・職場の変化を説明する。|仕事内容→能力→組織/個人への影響。|work は不可算、job は可算。|apply for a job、apply to a company。
+advance one's career|キャリアを発展させる|Professional training can help employees advance their careers.|職業研修は従業員のキャリア発展に役立ちます。|get promoted は昇進に限定、advance は広い成長。
+maintain a healthy work-life balance|健全な仕事と生活のバランスを保つ|Flexible hours help employees maintain a healthy work-life balance.|柔軟な勤務時間は従業員の仕事と生活のバランス維持に役立ちます。|reduce workload は業務量低減、balance は生活全体との両立。
+take on additional responsibilities|追加の責任を引き受ける|I took on additional responsibilities when my colleague was away.|同僚が不在の際、追加の責任を引き受けました。|be responsible for は担当、take on は新しく引き受ける。
+@topic.business|email,discussion,interview|企業活動・消費・経済的な利害を表現する。|費用・便益・顧客・長期的効果で検討。|economic は経済の、economical は節約になる。|profit は利益、revenue は売上収入。
+reduce operating costs|運営費用を削減する|Digital tools can help small firms reduce operating costs.|デジタルツールは小規模企業の運営費削減に役立ちます。|cut spending は支出削減一般、operating costs は運営費。
+build customer loyalty|顧客ロイヤルティを築く|Reliable service helps companies build customer loyalty.|信頼できるサービスは顧客ロイヤルティを築きます。|customer satisfaction は満足、loyalty は継続的な支持。
+respond to changing consumer demand|変化する消費者需要に対応する|Local shops must respond to changing consumer demand.|地元商店は変化する消費者需要に対応する必要があります。|demand for + 商品。respond to は変化への対応。
+@topic.technology|email,discussion,interview|技術の利用・利益・リスクを表現する。|技術の用途→具体的便益→副作用と対策。|technology は一般概念なら不可算、technologies は個別技術。|adapt to + 名詞、adopt + 技術。
+automate repetitive tasks|反復作業を自動化する|AI can automate repetitive tasks and free up employees' time.|AIは反復作業を自動化し、従業員の時間を生み出せます。|digitize はデジタル化、automate は自動実行。
+keep up with technological advances|技術進歩についていく|Workers need training to keep up with technological advances.|労働者は技術進歩についていくため研修が必要です。|adapt to は変化に適応、keep up with は遅れずについていく。
+protect sensitive personal data|機微な個人データを保護する|Developers should take steps to protect sensitive personal data.|開発者は機微な個人データを保護する対策を講じるべきです。|secure data は安全確保、protect privacy は私生活・情報の権利も含む。
+@topic.society|email,discussion,interview|地域社会・公共サービス・社会的包摂を論じる。|誰が利益を得るか、参加障壁、公共的効果を考える。|society は社会一般なら無冠詞。|participate in、contribute to。
+foster a sense of community|地域の一体感を育む|Shared public spaces can foster a sense of community.|共有公共空間は地域の一体感を育めます。|build relationships は関係構築、foster は徐々に育む。
+promote social inclusion|社会的包摂を促進する|Affordable programs can promote social inclusion.|手頃なプログラムは社会的包摂を促進できます。|integration は統合、inclusion は参加・受容を重視。
+engage in community service|地域奉仕活動に参加する|Many students engage in community service during their free time.|多くの学生は余暇に地域奉仕活動に参加します。|volunteer は自発的奉仕、community service は活動内容を指す。
+@topic.environment|email,discussion,interview|環境負荷・資源・政策を具体的に述べる。|行動→環境への影響→対策→実現性。|emissions は排出物、waste は一般に不可算。|reduce by 20% は減少幅、reduce to 20% は到達値。
+reduce one's carbon footprint|炭素排出負荷を減らす|Taking public transport can help people reduce their carbon footprint.|公共交通利用は個人の炭素排出負荷削減に役立ちます。|reduce emissions は排出削減一般、footprint は活動に帰属する負荷。
+conserve natural resources|天然資源を保全する|Repairing appliances helps conserve natural resources.|家電を修理することは天然資源保全に役立ちます。|preserve は現状保護、conserve は節約・保全。
+shift toward renewable energy|再生可能エネルギーへ移行する|The city could shift toward renewable energy for public buildings.|市は公共施設で再生可能エネルギーへ移行できます。|switch to は切替、shift toward は漸進的移行。
+@topic.health|email,discussion,interview|健康・運動・食生活・生活習慣を説明する。|習慣→健康上の効果→維持の方法。|exercise は運動一般なら不可算。|healthy は形容詞、healthily は副詞。
+maintain a balanced diet|バランスの取れた食生活を維持する|Cooking at home makes it easier to maintain a balanced diet.|自炊するとバランスの取れた食生活を維持しやすくなります。|eat healthily は一般的、balanced diet は栄養のバランス。
+incorporate exercise into one's routine|運動を日課に取り入れる|I try to incorporate exercise into my daily routine.|運動を日課に取り入れるようにしています。|work out は運動する、incorporate は習慣への組み込み。
+alleviate stress|ストレスを軽減する|Regular breaks can help alleviate stress during exam periods.|定期的な休憩は試験期間のストレス軽減に役立ちます。|eliminate は完全除去、alleviate は緩和。
+@topic.culture|email,discussion,interview|芸術・文化活動の価値と個人の経験を述べる。|好み→作品の特徴→個人/社会への価値。|music は不可算、a piece of music。|be interested in、be exposed to。
+preserve cultural heritage|文化遺産を保存する|Local festivals can help preserve cultural heritage.|地域の祭りは文化遺産保存に役立ちます。|maintain traditions は伝統の継続、preserve heritage は遺産の保存。
+be exposed to different perspectives|異なる視点に触れる|Reading fiction allows us to be exposed to different perspectives.|小説を読むと異なる視点に触れられます。|learn about は知識獲得、be exposed to は接触。
+appreciate artistic expression|芸術的表現を味わい理解する|Visiting galleries helps students appreciate artistic expression.|美術館訪問は学生が芸術的表現を味わう助けになります。|like は好み、appreciate は価値への理解も含む。
+@topic.travel|email,discussion,interview|交通手段・移動・旅行体験を説明する。|移動目的→手段→利便性・費用・体験。|travel は一般概念、trip は個別の旅行。|by train、on the train、get to a destination。
+rely on public transportation|公共交通に頼る|I rely on public transportation for my daily commute.|毎日の通勤は公共交通に頼っています。|use は利用、rely on は依存。
+reduce traffic congestion|交通渋滞を減らす|More reliable buses could reduce traffic congestion.|信頼性の高いバスは交通渋滞を減らせる可能性があります。|traffic は交通量一般、congestion は混雑。
+explore a destination at one's own pace|自分のペースで旅行先を探索する|I prefer independent trips because I can explore a destination at my own pace.|自分のペースで旅行先を探索できるので個人旅行を好みます。|sightsee は観光名所を見る、explore は幅広い探索。
+@topic.development|email,discussion,interview|目標・自己成長・時間管理を説明する。|目標→行動→障害→成果。|progress は不可算、make progress。|manage to do は成功、try to do は試み。
+set achievable goals|達成可能な目標を設定する|I set achievable goals to stay motivated.|意欲を維持するため達成可能な目標を設定します。|ambitious は野心的、achievable は実現可能。
+step outside one's comfort zone|慣れた安心領域から踏み出す|Studying abroad helped me step outside my comfort zone.|留学は慣れた安心領域から踏み出す助けになりました。|take a risk は危険を引き受ける、comfort zone は心理的な慣れ。
+make steady progress|着実に進歩する|Practicing a little every day helps me make steady progress.|毎日少しずつ練習することで着実に進歩できます。|rapid progress は急速、steady は安定した継続。
+@topic.relationships|email,discussion,interview|人間関係・交流・支援を説明する。|関係→具体的な交流→意味。|keep in touch with、get along with。|friendship は可算・不可算の両用。
+maintain close relationships|親密な関係を維持する|Regular calls help me maintain close relationships with friends abroad.|定期的な電話は海外の友人と親密な関係を維持する助けになります。|keep in touch は連絡を保つ、maintain relationships は関係全体。
+put oneself in someone else's shoes|相手の立場になって考える|Listening carefully helps us put ourselves in someone else's shoes.|注意深く聞くことで相手の立場になって考えられます。|sympathize は同情、put oneself in someone's shoes は視点取得。
+resolve disagreements constructively|意見の不一致を建設的に解決する|Good communication helps people resolve disagreements constructively.|良いコミュニケーションは意見の不一致を建設的に解決する助けになります。|avoid conflict は対立回避、resolve は解消。
+@topic.housing|email,discussion,interview|住居・設備・利用条件を説明する。|状況→問題/希望→利用者への影響。|accommodation は英では通常不可算、米では accommodations も一般的。|equipment/furniture は不可算。
+affordable housing|手頃な住宅|Affordable housing is essential for students on limited budgets.|手頃な住宅は限られた予算の学生に不可欠です。|cheap housing は安さ、affordable は負担可能性。
+carry out maintenance work|維持・修繕作業を行う|The landlord will carry out maintenance work next week.|大家は来週修繕作業を行います。|repair は故障修理、maintenance は維持管理全般。
+have access to shared facilities|共用設備を利用できる|Residents have access to shared laundry facilities.|居住者は共用洗濯設備を利用できます。|use は実際の使用、have access to は利用可能性。
+@topic.shopping|email,discussion,interview|商品選択・サービス・顧客対応を説明する。|購入目的→判断基準→体験/問題→対応。|purchase は名詞・動詞、refund は名詞・動詞。|pay for 商品、pay an amount。
+get good value for money|価格に見合う価値を得る|I compare reviews to make sure I get good value for money.|価格に見合う価値を得るためレビューを比較します。|cheap は低価格、good value は価格と品質の比。
+meet customer expectations|顧客の期待を満たす|Clear communication helps businesses meet customer expectations.|明確な連絡は企業が顧客の期待を満たす助けになります。|exceed expectations は期待を上回る。
+request a replacement or refund|交換または返金を求める|I would like to request a replacement or refund for the damaged item.|破損した商品について交換または返金を希望します。|return は返品、refund は代金の返還。
+@topic.media|email,discussion,interview|情報源・報道・メディア利用の影響を述べる。|情報の利便性→信頼性→利用上の判断。|news は不可算・単数扱い。|information も不可算、sources of information。
+verify the reliability of a source|情報源の信頼性を確認する|Readers should verify the reliability of a source before sharing an article.|読者は記事を共有する前に情報源の信頼性を確認すべきです。|check facts は事実確認、verify reliability は情報源の評価。
+spread misinformation|誤情報を広める|Social media can spread misinformation very quickly.|SNSは誤情報を非常に速く広め得ます。|disinformation は意図的な虚偽情報、misinformation は意図を問わない。
+stay informed about current events|時事問題について情報を得続ける|I listen to news podcasts to stay informed about current events.|時事問題について情報を得るためニュースのポッドキャストを聴きます。|keep up with the news はより日常的。
+@topic.ethics|email,discussion,interview|公平性・責任・価値判断を表現する。|原則→対立する価値→条件と判断。|responsibility for、accountability for。|ethical は倫理的、ethics は倫理学・倫理原則。
+ensure equal treatment|平等な扱いを確保する|Transparent criteria can help ensure equal treatment of applicants.|透明な基準は応募者の平等な扱いを確保する助けになります。|equal treatment は同一の扱い、equitable treatment は事情も考慮した公平さ。
+make an informed decision|情報に基づく判断を行う|Users should receive enough information to make an informed decision.|利用者は情報に基づく判断を行えるだけの情報を受けるべきです。|make a choice は選ぶ、informed は十分な情報を持つこと。
+take responsibility for one's actions|自分の行動に責任を持つ|Organizations must take responsibility for the decisions they make.|組織は自らの判断に責任を持つ必要があります。|accept blame は非を認める、take responsibility は対応も含む。
+@topic.science|email,discussion,interview|研究・科学的知識・不確実性を説明する。|問い→根拠→解釈→限界。|research/evidence は通常不可算。|conduct research on、investigate + 目的語。
+conduct independent research|独自の研究を行う|Students can conduct independent research on topics that interest them.|学生は関心のあるテーマについて独自研究を行えます。|do research は日常的、conduct は正式な実施。
+draw evidence-based conclusions|証拠に基づく結論を導く|Reliable data help researchers draw evidence-based conclusions.|信頼できるデータは研究者が証拠に基づく結論を導く助けになります。|assume は仮定、draw conclusions は情報から推論。
+communicate scientific findings|科学的知見を伝える|Scientists should communicate scientific findings in accessible language.|科学者は分かりやすい言葉で科学的知見を伝えるべきです。|results は結果一般、findings は研究で得られた知見。
+@argument.efficiency|discussion,interview|投入に対する成果と費用を論じる。|削減される資源と増える成果を具体化。|efficient は効率的、effective は効果的。|cost-effective は形容詞。
+make more efficient use of resources|資源をより効率的に活用する|Sharing equipment allows departments to make more efficient use of resources.|機材共有によって各部門は資源をより効率的に活用できます。|save resources は節約、efficient use は投入対成果を重視。
+improve productivity|生産性を高める|Better training can improve productivity without increasing working hours.|研修の改善は勤務時間を増やさず生産性を高められます。|increase output は産出増、productivity は投入当たりの産出。
+@argument.fairness|discussion,interview|機会や負担の公平な分配を論じる。|誰が不利益を受けるか、平等と公平の違いを示す。|discriminate against、disadvantage + 人。|inequality は可算・不可算の両用。
+level the playing field|競争条件を公平にする|Financial aid can help level the playing field for students from different backgrounds.|経済支援は異なる背景の学生の競争条件を公平にする助けになります。|equalize outcomes は結果を平等化、level the playing field は機会・条件。
+place a disproportionate burden on ...|～に不釣り合いな負担を課す|Higher fees may place a disproportionate burden on low-income families.|料金引き上げは低所得家庭に不釣り合いな負担を課す可能性があります。|impose a burden は負担を課す、disproportionate は偏りを強調。
+@argument.access|discussion,interview|サービスや機会の利用障壁を論じる。|費用・距離・障害などの障壁を特定する。|access to + 名詞、access + 目的語（動詞）。|accessible to 人、available to 人。
+broaden access to ...|～へのアクセスを拡大する|Digital materials can broaden access to education.|デジタル教材は教育へのアクセスを拡大できます。|improve access は改善一般、broaden は対象範囲の拡大。
+remove financial barriers|経済的障壁を取り除く|Free textbooks can remove financial barriers to participation.|無料教科書は参加への経済的障壁を取り除けます。|subsidize は費用補助、remove barriers は障壁の除去。
+@argument.freedom|discussion,interview|個人の選択と制約を論じる。|自由の対象→制約の理由→代替策。|freedom to do、freedom of choice。|restrict + 目的語、restrict someone from doing。
+preserve individual choice|個人の選択を守る|Optional courses preserve individual choice.|選択科目は個人の選択を守ります。|protect rights は権利保護一般、preserve choice は選択肢維持。
+impose unnecessary restrictions|不必要な制約を課す|A blanket ban could impose unnecessary restrictions on responsible users.|全面禁止は責任ある利用者に不必要な制約を課す可能性があります。|regulate は規制する、restrict は自由を制限する。
+@argument.welfare|discussion,interview|個人を超えた社会的利益を論じる。|受益者と生活の具体的変化を示す。|benefit + 人、benefit from + もの。|well-being は通常不可算。
+improve quality of life|生活の質を向上させる|Accessible parks can improve quality of life in urban areas.|利用しやすい公園は都市部の生活の質を向上させます。|raise living standards は物質的生活水準も強調。
+serve the public interest|公共の利益に資する|Transparent institutions are more likely to serve the public interest.|透明性のある機関は公共の利益に資する可能性が高いです。|serve customers は顧客に仕える、public interest は社会全体の利益。
+@argument.sustainability|discussion,interview|長期的な資源利用と環境影響を論じる。|短期費用と長期便益を区別。|sustainable は形容詞、sustainability は名詞。|in the long run は副詞句、long-term は形容詞。
+ensure long-term sustainability|長期的持続可能性を確保する|Investment in durable infrastructure can ensure long-term sustainability.|耐久性のあるインフラへの投資は長期的持続可能性を確保し得ます。|maintain は維持、ensure は実現を確実にする。
+minimize environmental impact|環境影響を最小限に抑える|Reusable packaging can help minimize environmental impact.|再利用包装は環境影響の最小化に役立ちます。|eliminate は完全除去、minimize は可能な限り小さくする。
+@argument.innovation|discussion,interview|新しい方法と価値創出を論じる。|現状の限界→新方法→便益。|innovative は形容詞、innovation は名詞。|encourage someone to do。
+foster innovation|イノベーションを促進する|Collaboration across departments can foster innovation.|部門間の協働はイノベーションを促進できます。|invent は発明、foster は環境を整え促進する。
+experiment with new approaches|新しい方法を試す|Flexible rules allow teachers to experiment with new approaches.|柔軟な規則は教師が新しい方法を試すことを可能にします。|adopt は採用、experiment with は試行。
+@argument.risk|discussion,interview|リスクの発生可能性と影響を論じる。|リスク→影響→予防策→残るリスク。|risk of + 動名詞、at risk of。|prevent A from doing、protect A against/from B。
+mitigate adverse effects|悪影響を緩和する|Clear guidelines can help mitigate adverse effects of new technologies.|明確な指針は新技術の悪影響を緩和する助けになります。|prevent は発生防止、mitigate は深刻さを軽減。
+put safeguards in place|安全対策を整備する|Companies should put safeguards in place before collecting personal data.|企業は個人データ収集前に安全対策を整備すべきです。|take precautions は予防措置、safeguards は制度・仕組みも指す。
+@argument.feasibility|discussion,interview|実行可能性と制約を論じる。|費用・時間・人員・運用可能性を確認。|feasible は実行可能、viable は持続的に成立し得る。|available resources は利用可能な資源。
+be feasible within existing constraints|既存の制約内で実行可能である|A pilot program may be feasible within existing budget constraints.|試験導入は既存の予算制約内で実行可能かもしれません。|possible は可能一般、feasible は実務上の実現性。
+take practical limitations into account|実務上の限界を考慮する|Administrators must take practical limitations into account.|管理者は実務上の限界を考慮する必要があります。|ignore limitations は無視、take into account は判断材料に含める。
+@argument.incentives|discussion,interview|動機づけと行動変化を論じる。|行動→誘因→反応→副作用。|incentive to do、incentive for + 名詞。|encourage 人 to do、motivate 人 to do。
+create incentives for responsible behavior|責任ある行動への誘因を作る|Refundable deposits create incentives for responsible behavior.|返金可能な保証金は責任ある行動への誘因を作ります。|force は強制、incentivize は利益等で促す。
+reward sustained effort|継続的な努力に報いる|Assessment should reward sustained effort rather than short-term performance alone.|評価は短期的成果だけでなく継続的努力に報いるべきです。|reward outcomes は結果に報いる、effort は努力。
+@argument.long_term|discussion,interview|短期と長期の結果を区別する。|初期費用→継続的便益→将来のリスク。|over time は時間とともに、in time は間に合う・やがて。|long-term effects と in the long term。
+yield lasting benefits|持続的な利益を生む|Investment in education can yield lasting benefits for society.|教育投資は社会に持続的な利益を生み得ます。|immediate gains は即時の利益、lasting は長く続く。
+come at a long-term cost|長期的な代償を伴う|Cutting maintenance budgets may come at a long-term cost.|維持費削減は長期的な代償を伴う可能性があります。|short-term savings は短期節約、long-term cost は将来の費用。
+@argument.unintended|discussion,interview|施策の意図しない結果を論じる。|意図→行動反応→予期せぬ結果→対策。|unintended は意図しない、unexpected は予期しない。|result in + 結果、result from + 原因。
+have unintended consequences|意図しない結果を招く|Strict attendance rules may have unintended consequences for working students.|厳格な出席規則は働く学生に意図しない結果を招き得ます。|side effects は副作用、unintended consequences は政策・行動の結果。
+create perverse incentives|逆効果の誘因を生む|Rewarding speed alone may create perverse incentives to ignore quality.|速度だけを評価すると品質を無視する逆効果の誘因を生み得ます。|unintended incentive は意図しない誘因一般、perverse は目的に反する。
+@register.Formal|email|教授・事務・取引先に丁寧かつ明確に連絡する。|目的を先に示し、依頼や期限を具体化する。|Dear Professor + 姓。肩書・姓が不明なら Dear Admissions Team など。|過度に遠回しにせず would/could + 原形で丁寧に。
+I would be grateful if you could ...|～していただけるとありがたいです|I would be grateful if you could confirm receipt of my application.|応募書類の受領をご確認いただけるとありがたいです。|Could you ...? は直接的な丁寧依頼、grateful if は感謝を先に示す。
+Please accept my apologies for ...|～についてお詫び申し上げます|Please accept my apologies for the delay in responding.|返信が遅れたことをお詫び申し上げます。|I'm sorry for ... は自然で幅広い。accept my apologies はより改まった謝罪。
+@register.Semi-formal|email|同僚・同級生に親しみと礼儀を両立させる。|Hi + 名前、簡潔な目的、協力的な提案。|let me know + if/whether 節。|縮約形は一般に可能。指示だけで終わらず理由や配慮を添える。
+Would you mind if ...?|～しても構いませんか|Would you mind if we moved the meeting to Wednesday?|会議を水曜日に変更しても構いませんか。|Can we ...? は直接的。Would you mind if ...? は相手の不都合を確認。
+Thanks in advance for your help.|ご協力にあらかじめ感謝します|Thanks in advance for your help with the presentation.|発表へのご協力、ありがとうございます。|Thanks for your help は既に得た助けにも使う。in advance は未実施の協力。
+@register.Informal|email,interview|友人との自然なやり取りを行う。|短い挨拶→用件→相手への気遣い。|短縮形 I'm/I've/I'd は自然。|文脈によって命令調を避ける。
+Any chance you could ...?|もしよければ～してくれない？|Any chance you could bring your laptop tomorrow?|もしよければ明日ノートPCを持ってきてくれない？|Would it be possible to ...? は改まった丁寧依頼。
+Let me know what works for you.|都合のいいものを教えて|I'm free Friday or Saturday. Let me know what works for you.|金曜か土曜なら空いてるよ。都合のいい方を教えて。|Please confirm your availability は業務的。
+@register.Academic|discussion|根拠に基づく明確な論述を行う。|断定の強さを根拠に合わせ、具体例を示す。|suggest that + 節、evidence suggests that ...。|名詞化を多用して文を不明瞭にしない。
+There is a strong case for ...|～を支持する有力な論拠がある|There is a strong case for investing in early education.|早期教育への投資を支持する有力な論拠があります。|It is obvious that は断定的で根拠を省きやすい。
+This suggests that ...|これは～を示唆する|This suggests that flexibility may improve access to education.|これは柔軟性が教育へのアクセスを改善し得ることを示唆します。|This proves は証明、suggests は留保ある解釈。
+@register.Conversational|interview|話し言葉で自然に答える。|短い節を使い、具体的な例を中心にする。|縮約形を自然に使用。|フィラーだけで時間を消費しない。
+To be more specific, ...|もう少し具体的に言うと～|To be more specific, I use the library twice a week.|もう少し具体的に言うと、週に2回図書館を利用します。|Namely は説明・列挙に向くが口語では硬くなり得る。
+That's one of the reasons why ...|それが～の理由の一つです|That's one of the reasons why I prefer working in a team.|それがチームで働く方を好む理由の一つです。|Therefore は書き言葉寄り。That's why は自然な因果接続。
+@register.Neutral|email,discussion,interview|幅広い場面に使える明瞭な表現を選ぶ。|過度な口語・専門語を避ける。|形容詞の比較級を正しく使う。|意味に合う助動詞で断定を調整する。
+The main issue is ...|主な問題は～です|The main issue is the lack of reliable information.|主な問題は信頼できる情報の不足です。|The fundamental issue は根本的問題を強調。
+It may be helpful to ...|～すると役立つかもしれません|It may be helpful to provide a short guide for new students.|新入生向けの簡単な案内を用意すると役立つかもしれません。|You should は直接的な助言、may be helpful は控えめな提案。
+@language.grammar|email,discussion,interview|主語・述語・節の整合性を保つ。|主節を確定してから従属節を追加する。|主語の単複に動詞を合わせる。|従属節だけで文を終えない。
+One of the main reasons is that ...|主な理由の一つは～です|One of the main reasons is that the service is affordable.|主な理由の一つはサービスが手頃なことです。|reasons は複数だが主語の中心 one は単数なので is。
+Not only does X ..., but it also ...|Xは～するだけでなく…もする|Not only does cycling reduce emissions, but it also improves fitness.|自転車は排出を減らすだけでなく体力向上にも役立ちます。|文頭 Not only では倒置。普通の X not only ... but also ... では倒置不要。
+@language.tense|email,discussion,interview|時点・継続・経験を区別して述べる。|いつ起きたか、今も続くかを確認。|yesterday/last year には通常過去形。|since は開始点、for は期間。
+I have been doing ... for ...|～の間ずっと…している|I have been studying English for several years.|数年間英語を勉強し続けています。|I studied ... は完了した過去、現在完了進行形は継続を強調。
+I had already ... when ...|～の時点ですでに…していた|I had already submitted the form when I noticed the error.|間違いに気づいた時にはすでに書類を提出していました。|過去完了は過去の基準時より前。単なる出来事の列挙なら過去形で十分な場合も多い。
+@language.articles|email,discussion,interview|既知・未知・一般概念を冠詞で区別する。|名詞が可算か、特定されているかを確認。|単数可算名詞には通常限定詞が必要。|一般論の複数・不可算には無冠詞が自然。
+a solution / the solution|一つの解決策／特定の解決策|We need a solution to this problem. The solution should be affordable.|この問題に何らかの解決策が必要です。その解決策は手頃であるべきです。|a は未特定、the は文脈で特定。
+access to education|教育へのアクセス|Access to education should not depend solely on income.|教育へのアクセスは所得だけに依存すべきではありません。|education 一般は無冠詞、the education provided by this school は特定。
+@language.prepositions|email,discussion,interview|語と前置詞の組合せを文脈ごとに覚える。|動詞・名詞・形容詞とセットで確認。|agree with 意見、agree to 提案、agree on 合意事項。|discuss + 目的語。discuss about としない。
+be responsible for ...|～を担当する／～に責任がある|I'm responsible for coordinating the group meeting.|グループ会議の調整を担当しています。|responsible to 人 はその人に対して責任を負う。
+benefit from ...|～から恩恵を受ける|Students can benefit from more flexible schedules.|学生はより柔軟な日程から恩恵を受けられます。|benefit + 人 は人に利益をもたらす、benefit from は利益を受ける。
+@language.countability|email,discussion,interview|可算・不可算を区別し自然な数量表現を使う。|名詞ごとの通常の用法を確認。|advice, information, equipment, knowledge は通常不可算。|many/few + 可算複数、much/little + 不可算。
+a piece of advice|一つの助言|She gave me a useful piece of advice before the interview.|面接前に役立つ助言を一つくれました。|an advice とはしない。a suggestion は可算。
+a great deal of information|多くの情報|The website provides a great deal of information about the program.|ウェブサイトはプログラムについて多くの情報を提供します。|many details は可算、much information は不可算。
+@language.conditionals|email,discussion,interview|現実的な条件と仮定を区別する。|実現可能性と時間軸を決める。|If I were ..., I would ... は仮定。|If it rains, we will ... の if 節は通常現在形。
+If I were in your position, I would ...|私があなたの立場なら～する|If I were in your position, I would ask for clarification.|私があなたの立場なら確認を求めます。|If you are ... は実際の状況を条件とする。
+Unless otherwise specified, ...|別途指定がない限り～|Unless otherwise specified, please submit your response as a PDF.|別途指定がない限り回答はPDFで提出してください。|unless = if not。否定を重ねると意味が変わる。
+@language.relative_clauses|email,discussion,interview|名詞を節で修飾し情報を整理する。|限定情報と補足情報を分ける。|非限定用法はコンマを使い that を使わない。|関係詞が主語なら通常省略不可。
+students who ...|～する学生|Students who work part-time may need flexible schedules.|アルバイトをする学生には柔軟な日程が必要かもしれません。|Students, who ... は全員について補足する読みになり得る。
+..., which ...|そしてそれは～|The library extended its hours, which made evening study easier.|図書館が開館時間を延長し、それによって夜間学習が容易になりました。|非限定の which は直前の節全体を受けることもある。
+@language.modals|email,discussion,interview|可能性・義務・提案の強さを調整する。|目的に合う助動詞を選ぶ。|助動詞の後は原形。should to とはしない。|must not は禁止、do not have to は義務がない。
+may contribute to ...|～の一因となる可能性がある|Social media may contribute to feelings of isolation.|SNSは孤立感の一因となる可能性があります。|must contribute は推測や義務の強い意味になり、may は可能性。
+should consider doing ...|～を検討すべきだ|Universities should consider offering evening courses.|大学は夜間授業の提供を検討すべきです。|must offer は強い義務、should consider は検討の提案。
+@language.word_order|email,discussion,interview|語順を自然に保ち間接疑問などを使う。|文の中心→修飾語→補足の順に整理。|間接疑問は疑問詞＋主語＋動詞。|頻度副詞は通常一般動詞の前、be の後。
+Could you tell me where ... is?|～がどこにあるか教えていただけますか|Could you tell me where the registration desk is?|受付がどこか教えていただけますか。|直接疑問 Where is ...? の倒置を埋め込み節に持ち込まない。
+I usually ...|私は普段～する|I usually review new vocabulary before going to bed.|通常、寝る前に新しい語彙を復習します。|I am usually tired のように be の後ろに置く場合もある。
+@language.word_form|email,discussion,interview|名詞・動詞・形容詞・副詞を使い分ける。|文中で必要な品詞を確認する。|economic/economical は意味も異なる。|effective/effectively の品詞に注意。
+improve efficiency|効率を向上させる|Shared tools can improve efficiency across departments.|共有ツールは部門間の効率を向上させ得ます。|efficient は形容詞、efficiency は名詞、efficiently は副詞。
+be beneficial to ...|～に有益である|Flexible deadlines may be beneficial to working students.|柔軟な締切は働く学生に有益かもしれません。|benefit は動詞・名詞、beneficial は形容詞。
+@language.vocabulary|email,discussion,interview|意味の精度を上げ、具体的な語を選ぶ。|一般語の代わりに文脈に合う語を選択。|affect は動詞、effect は通常名詞。|economic と economical を区別する。
+address a concern|懸念に対処する|The policy should address students' concerns about fairness.|政策は公平性に関する学生の懸念に対処すべきです。|solve a problem は解決を強く示す。address は取り組む。
+pose a challenge|課題をもたらす|Limited funding poses a challenge for small institutions.|限られた資金は小規模機関に課題をもたらします。|cause a problem は問題発生、pose a challenge は対処を要する課題。
+@language.collocation|email,discussion,interview|自然な語の組合せで英語を構成する。|単語ではなく動詞＋名詞等をまとめて覚える。|make a decision、do research。|strong evidence、heavy traffic のように慣用的な組合せを使う。
+reach a conclusion|結論に達する|We reached a conclusion after discussing both proposals.|両提案を議論した後、結論に達しました。|draw a conclusion は根拠から結論を導く。reach は到達。
+raise awareness of ...|～への認識を高める|Public campaigns can raise awareness of food waste.|広報活動は食品廃棄への認識を高め得ます。|increase knowledge は知識量、raise awareness は認知・関心。
+@language.phrasal_verbs|email,discussion,interview|句動詞を文脈と文体に応じて使う。|目的語の位置と意味を確認。|look into は分離不可。turn it down のように代名詞が間に入る句動詞もある。|フォーマルな論述では明瞭さを優先。
+look into ...|～を調査する|Could you look into the issue with my application?|応募に関する問題を調査していただけますか。|investigate は改まった表現。look into は日常的。
+come up with ...|～を思いつく|Our group came up with a practical solution.|私たちのグループは実用的な解決策を考え出しました。|develop は時間をかけて形成、come up with は案を思いつく。
+@language.sentence_patterns|email,discussion,interview|譲歩・条件・強調などの構文を使う。|論理関係を決めて構文を選択。|although + 節、despite + 名詞/動名詞。|The more ..., the more ... の語順を保つ。
+Despite ..., ...|～にもかかわらず…|Despite the higher initial cost, the equipment may save money over time.|初期費用が高いにもかかわらず、その設備は長期的に費用を節約し得ます。|Although the initial cost is higher は節を取る。
+The more ..., the easier ...|～すればするほど…が容易になる|The more people practice, the easier it becomes to speak spontaneously.|練習すればするほど即興で話すことが容易になります。|二つの変化を関連づける。単純比較級とは異なる。
+@language.nuance|email,discussion,interview|類義語の意味の強さ・含意を選び分ける。|意図を日本語で確認し、意味が近い英語を比較。|concern about + 名詞、concerned about。|possible と likely の確信度を区別。
+be concerned about ...|～について懸念している|I'm concerned about the impact of the new schedule on students.|新日程の学生への影響を懸念しています。|care about は重視・関心、worry about は心配をより感情的に表すことがある。
+exacerbate existing problems|既存の問題を悪化させる|Higher fees could exacerbate existing inequalities.|料金引き上げは既存の不平等を悪化させ得ます。|create は新しく生む、exacerbate は既にある問題を悪化させる。
+@language.register|email,discussion,interview|場面に合うフォーマルさと語調を調整する。|相手・目的に合わせて語を選ぶ。|縮約形は口語・親しいメールで自然。|形式性のために意味を変えない。
+Could you clarify ...?|～を明確にしていただけますか|Could you clarify the submission requirements?|提出要件を明確にしていただけますか。|What do you mean? は直接的で、文脈次第でぶっきらぼうに響く。
+I would suggest ...|～を提案します|I would suggest holding a short meeting before the deadline.|締切前に短い会議を開くことを提案します。|Let's ... は仲間への直接的提案、I would suggest は慎重な提案。
+@language.discourse|email,discussion,interview|論理関係を明確にして文をつなぐ。|追加・対比・因果・例示の区別。|However は接続副詞。コンマだけで二独立節をつながない。|On the contrary は前の主張を否定する対照、on the other hand は別側面。
+By contrast, ...|対照的に～|By contrast, smaller classes offer more opportunities for interaction.|対照的に、少人数授業は交流の機会をより多く提供します。|However は対立全般、by contrast は比較の差を示す。
+As a result, ...|その結果～|As a result, students have more time to focus on their studies.|その結果、学生は勉強に集中する時間をより多く持てます。|For this reason は判断理由としての接続にも使う。
+@language.pragmatics|email,discussion,interview|相手にどう受け取られるかを意識する。|依頼・断り・反論を配慮しながら明確化。|Would you mind + 動名詞、Would you mind if + 過去形。|丁寧な表現でも期限・希望を曖昧にしすぎない。
+I understand that ..., but ...|～は理解していますが…|I understand that the schedule is tight, but I would appreciate a short extension.|日程が厳しいことは理解していますが、短い延長をいただけるとありがたいです。|I know ... はより直接的。understand that は相手の事情を認める。
+If that is not possible, ...|それが難しければ～|If that is not possible, I would be happy to discuss another arrangement.|それが難しければ別の方法をご相談できればと思います。|instead は代替を直接提示、条件節は相手の選択余地を示す。
+@language.spoken|interview|自然な話し言葉で流れを保つ。|短い答え→説明→例。|フィラーを多用せず短く言い直す。|口頭でも文の意味を完成させる。
+What I mean is ...|つまり私が言いたいのは～|What I mean is that flexibility matters more than location.|つまり、場所より柔軟性が重要だということです。|In other words は言い換え、what I mean is は意図の明確化。
+Let me put it another way.|別の言い方をすると|Let me put it another way. It's more about saving time than saving money.|別の言い方をすると、お金を節約するより時間を節約することです。|言い直しに使う。理由なく何度も繰り返さない。
+@language.spelling|email,discussion|意味が変わる綴りや頻出語の綴りを確認する。|見直し時間で固有の誤綴りを重点確認。|its は所有格、it's は it is/has。|their/there/they're は同音でも異なる。
+receive confirmation|確認を受け取る|I hope to receive confirmation by Friday.|金曜日までに確認の連絡を受け取れればと思います。|receive の綴りに注意。confirm は動詞、confirmation は名詞。
+separate A from B|AをBから分ける|It is important to separate facts from opinions.|事実と意見を区別することが重要です。|separate の綴りは sep-a-rate。distinct は形容詞で区別された意味。

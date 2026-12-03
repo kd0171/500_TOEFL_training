@@ -9,6 +9,7 @@ ROOT=Path(__file__).resolve().parent
 DATA=Path(os.environ.get('TOEFL_DATA_DIR',ROOT/'data')); DATA.mkdir(parents=True,exist_ok=True)
 DB=DATA/'toefl.sqlite'; BACKUP=DATA/'backups'; BACKUP.mkdir(exist_ok=True)
 SITE=ROOT/'study_site'; SEED=json.loads((ROOT/'shared/seed.json').read_text(encoding='utf-8'))
+LEARNING=json.loads((SITE/'learning_modules.json').read_text(encoding='utf-8'))['modules']
 KINDS=['categories','questions','attempts','reflections','feedback','corrections','intention_analysis','revised_answers','model_answers','expressions','expression_occurrences','arguments','review_exercises','review_history','transcripts']
 AI_KINDS=['feedback','corrections','intention_analysis','revised_answers','model_answers','expressions','expression_occurrences','arguments','review_exercises']
 TIMES={'email':420,'discussion':600,'interview':45}
@@ -49,7 +50,7 @@ app.mount('/assets',StaticFiles(directory=ROOT/'app/static'),name='assets')
 def index():return FileResponse(ROOT/'app/static/index.html')
 @app.get('/api/library')
 def library():
- with conn() as c:return {k:allrows(c,k) for k in KINDS}
+ with conn() as c:return {**{k:allrows(c,k) for k in KINDS},'learning_modules':LEARNING}
 def attempt(c,id):
  a=get(c,'attempts',id)
  if not a:fail('Attempt not found',404)

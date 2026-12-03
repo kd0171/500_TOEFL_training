@@ -1,7 +1,12 @@
 /data/
-/study_site/data/
+/study_site/data/*
+!/study_site/data/study_data.json
 *.sqlite*
 __pycache__/
 .env*
 .vercel/
 .pytest_cache/
+/exchange/
+/backups/
+/logs/
+.venv/
