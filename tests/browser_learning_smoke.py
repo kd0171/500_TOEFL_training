@@ -54,6 +54,37 @@ with tempfile.TemporaryDirectory() as tmp:
                 page.locator('[data-lm="hide"]').uncheck()
                 page.locator('[data-lm="cat"]').select_option('email.request')
                 assert page.locator('[data-module="email.request"] .lm-format').count()==1
+                # Verify discussion/Interview examples in the shared topic module.
+                page.locator('[data-lm="task"]').select_option('discussion')
+                page.locator('[data-lm="cat"]').select_option('topic.education')
+                module=page.locator('[data-module="topic.education"]')
+                assert module.locator('.lm-study-format').count()==1
+                assert module.locator('.lm-discussion-post').count()==3
+                picker=module.locator('[data-study-band]');assert picker.input_value()=='6.0'
+                panel=module.locator('[data-study-panel]')
+                assert panel.locator('.lm-answer-part').count()==4
+                assert '166 words' in panel.locator('.lm-band-meta').inner_text()
+                picker.select_option('5.0')
+                assert panel.locator('.lm-answer-part').count()==3
+                assert '131 words' in panel.locator('.lm-band-meta').inner_text()
+                panel.locator('.lm-full').last.locator('summary').click()
+                assert '録画' in panel.locator('.lm-full-text').last.inner_text()
+                page.locator('[data-lm="task"]').select_option('interview')
+                page.locator('[data-lm="cat"]').select_option('topic.education')
+                module=page.locator('[data-module="topic.education"]')
+                panel=module.locator('[data-study-panel]');picker=module.locator('[data-study-band]')
+                assert panel.locator('.lm-interview-question').count()==4
+                q2=panel.locator('[data-study-question="Q2"]')
+                q2.locator('summary').first.click();assert q2.get_attribute('open') is not None
+                assert '82 words' in q2.locator('.lm-band-meta').inner_text()
+                picker.select_option('5.0');assert q2.get_attribute('open') is not None
+                assert '63 words' in q2.locator('.lm-band-meta').inner_text()
+                q2.locator('.lm-full summary').click();assert '自転車' in q2.locator('.lm-full-text').inner_text()
+                assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+                page.locator('[data-lm="cat"]').select_option('interview.experience')
+                assert page.locator('[data-module="interview.experience"] [data-study-panel] .lm-interview-question').count()==1
+                page.locator('[data-lm="hide"]').check()
+                assert not page.locator('[data-module="interview.experience"] .lm-model-en').first.is_visible()
                 assert not errors,errors
                 page.close()
             browser.close()

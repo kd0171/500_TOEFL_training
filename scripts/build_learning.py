@@ -88,5 +88,7 @@ for m in modules:
    assert hit,(key,part,example)
    matches.append(hit.group())
   e['example_highlights']=matches
+from study_models import attach_study_examples
+attach_study_examples(root, modules)
 (root/'study_site/learning_modules.json').write_text(json.dumps({'schema_version':1,'modules':modules},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(len(modules),'modules',sum(len(m['expressions']) for m in modules),'expressions')

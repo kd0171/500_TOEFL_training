@@ -22,6 +22,23 @@ class AppTests(unittest.TestCase):
    base,high=f['answer_levels'];self.assertEqual([base['target_band'],high['target_band']],['5.0','6.0']);self.assertGreater(high['word_count'],base['word_count']);self.assertTrue(110<=high['word_count']<=145)
    for level in [base,high]:
     self.assertEqual(level['word_count'],len(' '.join(p['en'] for p in level['parts']).split()));self.assertTrue(all(p['ja'] for p in level['parts']))
+  topics=[x for x in m['modules'] if x['dimension']=='topic'];self.assertEqual(len(topics),16)
+  for topic in topics:
+   de,ie=topic['study_examples'];self.assertEqual(de['task_type'],'discussion');self.assertEqual(ie['task_type'],'interview');self.assertEqual(len(ie['questions']),4)
+   self.assertEqual(len(de['students']),2)
+   for answer_holder in [de,*ie['questions']]:
+    levels=answer_holder['answer_levels'];self.assertEqual([a['target_band'] for a in levels],['5.0','6.0'])
+    for a in levels:
+     self.assertEqual(a['word_count'],len(a['english'].split()));self.assertTrue(a['japanese'])
+    self.assertGreater(levels[1]['word_count'],levels[0]['word_count'])
+    self.assertIn(answer_holder['key_expression']['expression'].lower(),levels[1]['english'].lower())
+   self.assertTrue(120<=de['answer_levels'][0]['word_count']<=150 and 150<=de['answer_levels'][1]['word_count']<=190)
+   self.assertTrue(all(60<=q['answer_levels'][0]['word_count']<=85 and 80<=q['answer_levels'][1]['word_count']<=100 for q in ie['questions']))
+  for module in m['modules']:
+   if module['dimension'] in ('discussion_function','interview_function','argument') or module['id'] in ('core.discussion','core.interview'):
+    self.assertTrue(module['study_examples'],module['id'])
+   if module['dimension']=='discussion_function':self.assertTrue(all(x['function_id']==module['id'] for x in module['study_examples']))
+   if module['dimension']=='interview_function':self.assertTrue(all(q['function_id']==module['id'] for x in module['study_examples'] for q in x['questions']))
   self.assertTrue(all(v==2 for v in collections.Counter((q['task_type'],q['primary_category']) for q in qs).values()))
   q=next(q for q in qs if q['task_type']=='email');a=C.post('/api/attempts',json={'question_id':q['id']}).json();aid=a['id'];self.assertEqual(a['time_limit_seconds'],420)
   self.assertEqual(C.post(f'/api/attempts/{aid}/save',json={'response':'I would like to ask.'}).json()['response'],'I would like to ask.')
